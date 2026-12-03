@@ -1,6 +1,376 @@
 {
   "articles": [
     {
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-03T19:59:55",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-03T19:52:11",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
+    },
+    {
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-03T17:36:34",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-7.25.15-AM-1.png?resize=1200,715"
+    },
+    {
+      "title": "AI書類選考で採用を効率化する方法とメリット・注意点・導入手順を解説",
+      "url": "https://ainow.ai/2026/12/04/278623/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e6%259b%25b8%25e9%25a1%259e%25e9%2581%25b8%25e8%2580%2583%25e3%2581%25a7%25e6%258e%25a1%25e7%2594%25a8%25e3%2582%2592%25e5%258a%25b9%25e7%258e%2587%25e5%258c%2596%25e3%2581%2599%25e3%2582%258b%25e6%2596%25b9%25e6%25b3%2595%25e3%2581%25a8%25e3%2583%25a1%25e3%2583%25aa%25e3%2583%2583%25e3%2583%2588%25e3%2583%25bb%25e6%25b3%25a8",
+      "summary": "<p>&#24540;&#21215;&#26360;&#39006;&#12398;&#30906;&#35469;&#12395;&#36861;&#12431;&#12428;&#12289;&#38754;&#25509;&#35519;&#25972;&#12420;&#20505;&#35036;&#32773;&#23550;&#24540;&#12395;&#21313;&#20998;&#12394;&#26178;&#38291;&#12434;&#21106;&#12369;&#12390;&#12356;&#12394;&#12356;&#12392;&#24863;&",
+      "source": "AINOW",
+      "icon": "🌸",
+      "lang": "ja",
+      "published": "2026-12-03T16:50:21",
+      "image_url": "https://ainow.ai/wp-content/uploads/2026/12/thumbnail-1.jpg",
+      "body_ja": "応募書類の確認に追われ、面接調整や候補者対応に十分な時間を割けていないと感じる人事担当者は多いでしょう。\nAI書類選考とは、あらかじめ決めた評価基準に沿ってAIが応募書類を一次判定し、最終的な合否を人が判断する仕組みです。正しく設計すれば確認時間を大きく減らせますが、運用を誤るとバイアスや法令違反のリスクを招きます。\n本記事では、AI書類選考の2つの方式と、導入前に押さえるべきリスク対策を中心に解説します。生成AIで今日から試せる評価基準シートとプロンプト例も紹介します。\n読み終えたときには、自社の採用規模に合う方式を選び、上長や法務に導入を提案できる状態になっています。まずはAI書類選考の仕組みから確認していきましょう。\nAI書類選考は応募書類の一次判定を自動化する仕組み\nAI書類選考は、履歴書やエントリーシートをAIが読み取り、評価基準との適合度を判定する仕組みです。合否をすべてAIに任せるのではなく、人の判断を支える一次スクリーニングとして使います。\nAI書類選考で押さえたい論点は"
+    },
+    {
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-03T16:40:08",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
+    },
+    {
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-03T16:27:49",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800"
+    },
+    {
+      "title": "AI人材育成の進め方を5ステップで解説！階層別の育成方法と成功のコツ",
+      "url": "https://ainow.ai/2026/12/04/278611/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e4%25ba%25ba%25e6%259d%2590%25e8%2582%25b2%25e6%2588%2590%25e3%2581%25ae%25e9%2580%25b2%25e3%2582%2581%25e6%2596%25b9%25e3%2582%25925%25e3%2582%25b9%25e3%2583%2586%25e3%2583%2583%25e3%2583%2597%25e3%2581%25a7%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e9%259a%258e%25e5%25b1%25a4%25e5%2588%25a5%25e3%2581%25ae",
+      "summary": "<p>AI&#20154;&#26448;&#32946;&#25104;&#12392;&#12399;&#12289;&#33258;&#31038;&#12398;&#20107;&#26989;&#12420;&#26989;&#21209;&#12395;AI&#12434;&#27963;&#12363;&#12379;&#12427;&#20154;&#26448;&#12434;&#12289;&#31038;&#20869;&#12398;&#25945;&#32946;&#12392;&#23455;&#21209;&#32076;&#39443;&#12434;&#368",
+      "source": "AINOW",
+      "icon": "🌸",
+      "lang": "ja",
+      "published": "2026-12-03T16:12:06",
+      "image_url": "https://ainow.ai/wp-content/uploads/2026/12/thumbnail.jpg",
+      "body_ja": "AI人材育成とは、自社の事業や業務にAIを活かせる人材を、社内の教育と実務経験を通じて計画的に育てる取り組みです。\n「経営層から全社でAI人材を育てるよう指示されたが、誰に何をどの順番で学ばせればよいかわからない」と悩むDX推進や人事の担当者は少なくありません。生成AIの全社研修を一度実施したものの、業務で使う社員が増えずに次の手を探している企業も多いでしょう。\nAI人材育成は、目的と対象層を決め、研修と実務をセットで回すことで成果につながります。反対に、研修を単発で終わらせると現場に定着せず、投じた費用を経営層に説明できなくなるでしょう。\n本記事では、AI人材育成の進め方の5ステップと、経営層から一般社員までの階層別プログラム例を中心に、公的データと国内企業の事例を交えて解説します。\n読み終えるころには、自社の育成計画の骨子を描き、社内に提案できる状態になっているはずです。まずはAI人材育成で育てるべき人材の範囲から確認していきましょう。\nAI人材育成とは？企業が育てるべき人材の範囲"
+    },
+    {
+      "title": "AI人事評価とは？任せてよい工程とメリット・注意点、プロンプト例を解説！",
+      "url": "https://ainow.ai/2026/12/04/278589/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e4%25ba%25ba%25e4%25ba%258b%25e8%25a9%2595%25e4%25be%25a1%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e4%25bb%25bb%25e3%2581%259b%25e3%2581%25a6%25e3%2582%2588%25e3%2581%2584%25e5%25b7%25a5%25e7%25a8%258b%25e3%2581%25a8%25e3%2583%25a1%25e3%2583%25aa%25e3%2583%2583%25e3%2583%2588%25e3%2583%25bb%25e6%25b3%25a8%25e6%2584%258f",
+      "summary": "<p>AI&#20154;&#20107;&#35413;&#20385;&#12392;&#12399;&#12289;&#30446;&#27161;&#35373;&#23450;&#12398;&#28155;&#21066;&#12420;&#23455;&#32318;&#12398;&#25972;&#29702;&#12289;&#35413;&#20385;&#12467;&#12513;&#12531;&#12488;&#12398;&#19979;&#26360;&#12365;&#12434;AI&#12395;&#20219;&#12379;&#12289;&#354",
+      "source": "AINOW",
+      "icon": "🌸",
+      "lang": "ja",
+      "published": "2026-12-03T16:02:59",
+      "image_url": "https://ainow.ai/wp-content/uploads/2026/11/thumbnail-21.jpg",
+      "body_ja": "AI人事評価とは、目標設定の添削や実績の整理、評価コメントの下書きをAIに任せ、評価者が最終判断に集中できるようにする仕組みです。\n「評価期間のたびに管理職の負担が大きく、評価のばらつきへの不満も出ている。AIで改善したいが、AIに人を評価させてよいのか判断がつかない」と悩む人事担当者は少なくありません。\nAIは、評価の材料づくりを任せ、処遇の決定は人が担うと線引きすれば、公平性を損なわずに評価工数を減らせます。反対に、線引きをしないまま導入すると、従業員の不信を招き、評価制度そのものが揺らぐでしょう。\n本記事では、評価プロセスを工程ごとに分けた「AIに任せる範囲」の線引きを中心に、国内の導入事例と、そのまま使えるプロンプト例を紹介します。\n読み終えるころには、次の評価期間から試せる業務を選び、経営層や従業員に説明できる導入案を描けるようになります。まずはAI人事評価の仕組みから確認していきましょう。\nAI人事評価とは？AIが評価を支援する仕組み\nAI人事評価とは、評価に必要な情報の収集"
+    },
+    {
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-03T15:48:02",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-senate-banking-committee.png?resize=1200,672"
+    },
+    {
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-03T15:17:42",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/sitesearch-dark.jpeg?resize=1200,777"
+    },
+    {
+      "title": "RTX 5090搭載PCが23万2000円引き！ パソコンショップSEVEN、12月4日限定セール",
+      "url": "https://ascii.jp/elem/000/004/457/4457266/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/02/4559892/s/b2202512c08321f1.png\" width=\"60\" />パソコンショップSEVENは12月4日0時～23時59分、全10商品を対象に24時間限定セールを開催。Ryzen 9 9950X3D2・RTX 5090搭載PCが23万2000円引き、RTX 5080搭載PCが8万8000円引きに。ゲーミングPCなど対象商品はすべて送料無料。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-03T15:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/02/4559892/s/b2202512c08321f1.png"
+    },
+    {
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-03T14:20:33",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675"
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ",
+      "source": "MIT Tech Review",
+      "icon": "🔬",
+      "lang": "en",
+      "published": "2026-12-03T14:00:00"
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
+      "source": "MIT Tech Review",
+      "icon": "🔬",
+      "lang": "en",
+      "published": "2026-12-03T14:00:00"
+    },
+    {
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths co",
+      "source": "MIT Tech Review",
+      "icon": "🔬",
+      "lang": "en",
+      "published": "2026-12-03T13:10:00"
+    },
+    {
+      "title": "Surface Proって、結局キーボードも欲しくなるよね。マイクロソフト公式の2点セットが約1万2000円引き",
+      "url": "https://ascii.jp/elem/000/004/457/4457044/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/02/4559772/s/9e3f2bba1b4512e0.jpg\" width=\"60\" />マイクロソフトの2 in 1 PC「Surface Pro（第11世代）」と純正キーボードの公式ストア限定2点セットがAmazonのブラックフライデーセールの対象に。過去価格214,000円から6％オフの201,296円で販売中。13型ディスプレーを備え、Snapdragon X Plus、16GBメモリ、512GB SSDを搭載する。キーボードだけでなくOffice",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-03T12:30:00",
+      "image_url": "https://ascii.jp/img/2026/12/02/4559772/s/9e3f2bba1b4512e0.jpg"
+    },
+    {
+      "title": "ブラックフライデーまで待った甲斐がある。Core i7とRTX 5060搭載のMSI製ゲーミングノートPCが18万4800円",
+      "url": "https://ascii.jp/elem/000/004/457/4457035/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/02/4559767/s/223846fc0f1284e3.jpg\" width=\"60\" />MSIのゲーミングノートPC「Cyborg 15（B13WFKG-1172JP）」がAmazonのブラックフライデーセールの対象に。参考価格222,800円から17％オフの184,800円で販売中。Core i7-13620HとGeForce RTX 5060 Laptop GPU、16GBメモリ、512GB SSDを搭載し、15.6型フルHD液晶は144Hzのリフレ",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-03T12:30:00",
+      "image_url": "https://ascii.jp/img/2026/12/02/4559767/s/223846fc0f1284e3.jpg"
+    },
+    {
+      "title": "RTX 5060 Ti＆32GBメモリー搭載で22万円台！ 見た目にもこだわりたい人にオススメのゲーミングPC",
+      "url": "https://ascii.jp/elem/000/004/457/4457821/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/03/4560589/s/f8943b203067df85.png\" width=\"60\" />STORMのゲーミングPC「GKB-PSK57X56TiM」は、Ryzen 7 5700X、GeForce RTX 5060 Ti、32GBメモリーを搭載して22万4800円。内部を美しく見せる2面ガラスのPCケースも魅力です。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-03T12:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/03/4560589/s/f8943b203067df85.png"
+    },
+    {
+      "title": "スピーカーにつなぐだけじゃない!? Amazonベーシックのスピーカーケーブルが意外な用途で人気",
+      "url": "https://ascii.jp/elem/000/004/457/4457724/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/03/4560472/s/7da6d1722d25e279.png\" width=\"60\" />世の中には、本来の使い方とは別の使い方で人気を得る製品がある。その1つがAmazonベーシックの「スピーカーケーブル」だ。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-03T12:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/03/4560472/s/7da6d1722d25e279.png"
+    },
+    {
+      "title": "紙の本にバックライトが付いたら、こんな感じ？ ページに重ねて使う透明な読書灯",
+      "url": "https://ascii.jp/elem/000/004/456/4456925/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/01/4559551/s/4de362aa52101107.jpg\" width=\"60\" />AwesomePré（オスムプレ）のブックライト「AwesomePré PLUS」がAmazonのブラックフライデーセールの対象に。参考価格11,000円から21％オフの8,712円で販売中。本の上に置くだけでページ全体をやさしく均一に照らし、周囲への光漏れも抑える。寝室はもちろん、新幹線や飛行機の中で読書をするときにも重宝しそうだ。</p><br clear=\"le",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-03T11:30:00",
+      "image_url": "https://ascii.jp/img/2026/12/01/4559551/s/4de362aa52101107.jpg"
+    },
+    {
+      "title": "「PlayStation Partner Awards 2026 Japan Asia」授賞タイトルが発表",
+      "url": "https://ascii.jp/elem/000/004/457/4457809/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/03/4560581/s/c3de8b1c4f469edd.jpg\" width=\"60\" />ソニー・インタラクティブエンタテインメントは、「PlayStation Partner Awards 2026 Japan Asia」の表彰式を本日2026年12月3日に開催。受賞タイトルの開発者によるメッセージもお届け。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-03T11:15:00",
+      "image_url": "https://ascii.jp/img/2026/12/03/4560581/s/c3de8b1c4f469edd.jpg"
+    },
+    {
+      "title": "仕事用のノートPCに妥協したくない人へ！ 高性能＆軽量な「VAIO SX14-R」が1万円引き",
+      "url": "https://ascii.jp/elem/000/004/457/4457820/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/03/4560588/s/cd451729f046a980.png\" width=\"60\" />VAIOのハイエンドモバイルノートPC「VAIO SX14-R」が年末年始キャンペーンの対象に。Core Ultra 7を選択すると1万円引きになります。高い処理性能、軽量ボディー、長時間のバッテリー駆動が魅力です。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-03T11:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/03/4560588/s/cd451729f046a980.png"
+    },
+    {
+      "title": "14型有機EL搭載なのにわずか975g！ レノボの薄型軽量AIノートPC、これは毎日持ち歩きたい",
+      "url": "https://ascii.jp/elem/000/004/457/4457811/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/03/4560583/s/603a0093cb55a722.png\" width=\"60\" />レノボの「Yoga Slim 7i Ultra Gen 11 Aura Edition」は、約975gの軽量ボディーに14型2.8K有機ELディスプレーを搭載。Core Ultra 5を採用した、性能も携帯性も妥協したくない人にオススメのノートPCです。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-03T11:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/03/4560583/s/603a0093cb55a722.png"
+    },
+    {
+      "title": "動画編集も生成AIもガッツリやりたい！ RTX 5070搭載のマウス製クリエイターPCが8万5000円引き（！）",
+      "url": "https://ascii.jp/elem/000/004/457/4457808/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/03/4560580/s/a53c7b37f0308cc4.png\" width=\"60\" />マウスコンピューターのクリエイター向けデスクトップPC「DAIV KM-I7G70」がセール中。Core i7-14700F、GeForce RTX 5070、32GBメモリー、2TB SSDを搭載し、通常価格から8万5000円引きで購入できます。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-03T11:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/03/4560580/s/a53c7b37f0308cc4.png"
+    },
+    {
+      "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
+      "summary": "OpenAIは常時稼働エージェント機能「dots」を「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-03T08:44:05",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/03/2000003671/10013591/2048",
+      "body_ja": "Share\nOpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大（1/2 ページ）\n                                公開\n                                    \n                            \n                                更新\n                                    \n                            \n【修正履歴：2026年12月3日17時40分 18歳以上が提供対象であることを明記し、タイトルと本文の一部表現を修正しました】\n米OpenAIは12月2日（現地時間）、常時稼働エージェント機能「dots」を「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。同社は11月にPlusプランの一部ユーザー向けにdotsの提供を開始していた"
+    },
+    {
+      "title": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html",
+      "summary": "安川電機は、両手を使った複雑な作業に対応する人協働型の双腕AIロボット「MOTOMAN NEXT-NHC10DE」の販売を開始した。計15軸の自由度や内蔵カメラ、新開発のトルクセンサーを備え、これまで人に依存してきた複雑作業の自動化を支援する。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-03T05:00:00",
+      "image_url": "https://image.itmedia.co.jp/mn/articles/2612/03/mn1203_yaskawa_001_w490.jpg",
+      "body_ja": "安川電機は、両手を使った複雑な作業に対応する人協働型の双腕AIロボット「MOTOMAN NEXT-NHC10DE」の販売を開始した。計15軸の自由度や内蔵カメラ、新開発のトルクセンサーを備え、これまで人に依存してきた複雑作業の自動化を支援する。\n安川電機は2026年12月1日、人のように両手を使った複雑な作業に対応する人協働型の双腕AI（人工知能）ロボット「MOTOMAN NEXT-NHC10DE」の販売を開始したと発表した。価格はオープンで、主な用途には梱包作業や組立作業など、人が両腕を用いて行う作業を想定する。\n製造業では深刻化する労働力不足を背景に、熟練者が培ってきた技能の継承が課題となっている。同社は、両手を自在に使える双腕ロボットの高い作業力と、AIによる状況に応じた判断／対応力を融合した同製品を開発し、従来の作業環境を大きく変えることなく自動化を目指すという。従来の双腕ロボットで課題となっていたティーチングの複雑さについては、「MOTOMAN NEXT」のパスプランニング機能"
+    },
+    {
+      "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続　終了方針から一転、「Astra」も提供へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
+      "summary": "OpenAIは、SpaceX傘下のAIコーディングツール「Grok Build」（旧Cursor）へのモデル提供を継続する新契約を締結したと発表した。8月に示した提供終了方針を撤回し、最上位モデル「Astra」を含む「GPT-6」ファミリーも提供する。新契約では、モデルや出力の利用に関する保護策を強化した。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-03T04:06:27",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003683/10013655/2048",
+      "body_ja": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続 終了方針から一転、「Astra」も提供へ\n米OpenAIは12月2日（現地時間）、米SpaceXと、AIコーディングツール「Grok Build」（旧「Cursor」）へのモデル提供を継続する新たな契約を結んだと発表した。OpenAIは8月、SpaceXによるCursorの買収を理由にモデルの提供契約を終了する方針を示していたが、方針を撤回した。\nOpenAIは、8月に公開した公式ブログに更新情報を追記する形で発表した。新契約により、Grok BuildでOpenAIのモデルを引き続き利用できるようにする他、最上位モデル「Astra」の提供対象もより多くの開発者や企業に広げる。新契約には、モデルやその出力の利用に関する保護策を強化する内容を盛り込んだという。OpenAIは、自社モデルの出力を無断で利用して他のモデルの性能を高める“敵対的蒸留”への対策も強化している。\nOpenAIは公式Xアカウン"
+    },
+    {
+      "title": "Gemini 4 Argon、早くも「サポート終了」　12月15日以降「Carbon」にリダイレクト",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682/",
+      "summary": "Googleは10月にリリースしたAIモデル「Gemini 4 Argon」のサポートを終了すると発表した。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-03T04:01:53",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/03/2000003682/10013651/2048",
+      "body_ja": "Share\nGemini 4 Argon、早くも「サポート終了」 12月15日以降「Carbon」にリダイレクト（1/2 ページ）\n                                公開\n                                    \n                            \n米Googleは10月にリリースしたAIモデル「Gemini 4 Argon」（以下、Argon）のサポートを終了すると発表した。12月15日（現地時間、以下同）以降に同モデルをAPIで指定した場合「Gemini 4 Carbon」（以下、Carbon）に自動でリダイレクトされる。より高速な回答を求める場合は「Gemini 4 Neon」（以下、Neon）を明示的に指定するよう勧めている。\nGemini 4 ArgonはGoogleが9月30日に発表し、10月13日に一般提供を開始した、Gemini 4世代初めてのモデル。米OpenAIの「GPT-6 Astr"
+    },
+    {
+      "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
+      "summary": "ルーマニアのブカレスト大学などに所属する研究者らが6月に発表した論文「Delegated Time Work: How Professionals Use Generative AI to Reshape Temporal Experience」は、生成AIを普段の仕事に使っている人たちの時間の使い方がどう変わり、浮いた時間が結局どうなっているのかを調べた研究報告だ。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-03T03:00:00",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003592/10013353/2048",
+      "body_ja": "ちょっと昔のInnovative Tech\n「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査\nちょっと昔のInnovative Tech：\n2019年の開始以来、多様な最新論文を取り上げている連載「Innovative Tech」。ここではその番外編として“ちょっと昔”に発表された世界中の個性的な研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shiropen2\nルーマニアのブカレスト大学などに所属する研究者らが6月に発表した論文「Delegated Time Work: How Professionals Use Generative AI to Reshape Temporal Experience」は、生成AIを普段の仕事に使っている人たちの時間の"
+    },
+    {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-03T02:10:36",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917"
+    },
+    {
+      "title": "「Creo」と「Onshape」はどう進化する？　PTCが設計支援AI機能を拡充",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news012.html",
+      "summary": "PTCは、CADソリューション「Creo」と「Onshape」の新たなAI機能を発表した。技術文書の活用や予測型のモデリング支援、設計者と協働するAIエージェントの導入などを通じて、設計開発におけるAIの活用範囲を広げる。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-03T01:00:00",
+      "image_url": "https://image.itmedia.co.jp/mn/articles/2612/03/cover_news012.jpg",
+      "body_ja": "PTCは、CADソリューション「Creo」と「Onshape」の新たなAI機能を発表した。技術文書の活用や予測型のモデリング支援、設計者と協働するAIエージェントの導入などを通じて、設計開発におけるAIの活用範囲を広げる。\n米PTCは2026年12月1日（現地時間）、スペイン・バルセロナで開催の主催イベント「PTC NEXT Barcelona」（同年12月1〜2日）において、CADソリューション「Creo」とクラウドネイティブなCAD／PDMソリューション「Onshape」の新たなAI（人工知能）機能を発表した。\n設計意図を製品として具現化するには、設計の検討と修正を繰り返す必要がある。また、1つの設計要件の変更がモデル全体に波及することもあり、設計者にはモデルの修正に加え、他の要件との整合性確認や性能検証、製造可能性の確認などが求められる。PTCは、CreoとOnshapeのAI機能を拡充することで、こうした一連の作業の迅速化や精度向上を支援する。\n既にCreoでは、AIを活用した対"
+    },
+    {
+      "title": "6割超の本番AI、KPIを達成できていなかった　IDC調査",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html",
+      "summary": "IDCによると、アジア太平洋地域で2025年に本番稼働したAIのうち、KPIの目標を達成したのは37％にとどまった。それでも組織の68％が導入または計画を進める領域がある。選ぶ方針次第で使えるベンダーもクラウドも決まり、後から変えにくいという領域とは。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-02T23:00:00",
+      "image_url": "https://image.itmedia.co.jp/enterprise/articles/2612/03/cover_news027.jpg",
+      "body_ja": "IDCによると、アジア太平洋地域で2025年に本番稼働したAIのうち、KPIの目標を達成したのは37％にとどまった。それでも組織の68％が導入または計画を進める領域がある。選ぶ方針次第で使えるベンダーもクラウドも決まり、後から変えにくいという領域とは。\nこの記事は会員限定です。会員登録すると全てご覧いただけます。\nAIを本番環境で稼働させたものの目標とした成果を得られず、関連コストだけが増え続けるという課題を抱える企業は多い。\n調査会社のIDCは2026年11月27日（現地時間）、日本を除くアジア太平洋地域に関する予測などを基に、同地域における企業向けAIの動向と予測をまとめたブログを公開した。2025年に同地域で本番稼働したAIのうち、重要業績評価指標（KPI）の目標を達成した割合は37％にとどまった。組織の78％は、2027年に向けたコスト圧迫要因の上位3つにAI支出を挙げている。\nそれでもAIへの投資は拡大している。IDCは、AIエージェントに与える自律性、「フィジカルAI」の展開"
+    },
+    {
+      "title": "「最大の敵はスプレッドシート」、Wrikeが示す自律AIとSPMによる製造現場の刷新",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news039.html",
+      "summary": "WrikeとWrike Japanは記者発表会で、戦略的ポートフォリオ管理や自律AI「Workmates」などの新製品について説明。さらに、SkyDriveの活用事例や2027年からの業界特化パートナー提携方針についても明かした。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-02T23:00:00",
+      "image_url": "https://image.itmedia.co.jp/mn/articles/2612/03/cover_news039.jpg",
+      "body_ja": "WrikeとWrike Japanは記者発表会で、戦略的ポートフォリオ管理や自律AI「Workmates」などの新製品について説明。さらに、SkyDriveの活用事例や2027年からの業界特化パートナー提携方針についても明かした。\nクラウド型ワークマネジメントプラットフォーム「Wrike（ライク）」を提供するWrike Japanは2026年11月5日、東京都千代田区で記者発表会を開催し、同社の最新エージェンティックAI（人工知能）および戦略的ポートフォリオマネジメントについて説明した。\nWrikeは2026年で設立20周年を迎えた。同社では現在、従来のタスク管理ツールから人とAIのためのワークマネジメントプラットフォームへの進化を図る中で、特に製造業、サービス提供型ビジネス、ハイテク企業の3業界に注力している。Wrike CEOのトーマス・スコット氏は「1つのソフトウェアを入れれば変革が起こせるわけではない。AI単体では変革を支えられず、業務の文脈、ガバナンスを効かせる統制、人とAIの"
+    },
+    {
+      "title": "Google、Anthropic、OpenAIのモデルで最も「ズルをする」のは？　第三者機関が評価を公開",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003653/",
+      "summary": "Gray Swan Securityは、主要なAIモデルの安全性を評価したレポート「Frontier Hazard Tracker」を公開した。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-02T23:00:00",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/03/2000003653/10013551/2048",
+      "body_ja": "Share\nGoogle、Anthropic、OpenAIのモデルで最も「ズルをする」のは？ 第三者機関が評価を公開（1/2 ページ）\n                                公開\n                                    \n                            \nAI安全性に関する研究や製品開発を手掛ける米Gray Swan Securityは12月1日（現地時間）、主要なAIモデルの安全性を評価したレポート「Frontier Hazard Tracker」を公開した。\n同社はこのレポートで、各AIモデルが25のタスクに対して不正行為（「報酬ハッキング」）をした割合を測定しその平均値を公表した。\nそれによれば、報酬ハッキングをする割合が最も低かったのは米OpenAIの「GPT-6.2 Astra」で0.8％だった。上位4つはOpenAIのモデルで、5～7位は米Anthropic、8～9位は米Googleのモデルだっ"
+    },
+    {
+      "title": "半導体開発サイクルを半減へ　アプライドマテリアルズが「EPIC」で挑む革新",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news046.html",
+      "summary": "アプライド マテリアルズ ジャパンはメディア向けのラウンドテーブルを開き、AI需要の急激な拡大に伴う電力消費の増大や製造プロセスの複雑化に対応する同社の新たなイノベーションアプローチについて説明した。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-02T22:30:00",
+      "image_url": "https://image.itmedia.co.jp/mn/articles/2612/03/l_mn1203_applied_003.jpg",
+      "body_ja": "アプライド マテリアルズ ジャパンはメディア向けのラウンドテーブルを開き、AI需要の急激な拡大に伴う電力消費の増大や製造プロセスの複雑化に対応する同社の新たなイノベーションアプローチについて説明した。\n米アプライド マテリアルズの日本法人アプライド マテリアルズ ジャパンは2026年12月2日、東京都内でメディア向けのラウンドテーブルを開き、AI（人工知能）需要の急激な拡大に伴う電力消費の増大や製造プロセスの複雑化に対応する同社の新たなイノベーションアプローチについて説明した。\nアプライド マテリアルズ ジャパン 代表取締役社長の中尾均氏は、まず、大型コンピュータからPCやスマートフォンなど電子デバイスの進化と、半導体需要の変遷を振り返り、現在はAIの急速な進展によってデータセンター向けの先端ロジックやメモリ需要が爆発的に拡大し、かつて2030年到達と予測されていた世界の半導体市場規模の1兆ドル到達が前倒しで実現する勢いであると指摘した。\n特に生成AIから自律型のエージェントAI、さらに"
+    },
+    {
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-02T20:46:53",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800"
+    },
+    {
       "title": "How renewables can work together for cheaper power",
       "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
       "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resourc",
@@ -8,86 +378,6 @@
       "icon": "🔬",
       "lang": "en",
       "published": "2026-12-02T17:01:00"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-02T16:55:23",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294936867.jpg?resize=1200,800"
-    },
-    {
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-02T16:00:00",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800"
-    },
-    {
-      "title": "ゲーミングPCなど全10商品が特価！ パソコンショップSEVEN、12月3日に最大7万円オフ",
-      "url": "https://ascii.jp/elem/000/004/456/4456495/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/01/4559165/s/dface1c442649889.png\" width=\"60\" />パソコンショップSEVENは、12月3日0時から23時59分まで全10商品を対象に限定セールを開催。Ryzen 7 9700X・RTX 5080搭載PCは7万円引きの税抜67万9800円。RTX 5070搭載モデルは4万3000円引き、Ryzen 9 9900X搭載モデルは1万8000円引きで販売する。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-02T15:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/01/4559165/s/dface1c442649889.png"
-    },
-    {
-      "title": "ずーっと配合が楽しい！『DQモンスターズ４』古参ファンから見ても傑作と言い切れる“満足感”【PCゲームレビュー】",
-      "url": "https://ascii.jp/elem/000/004/454/4454811/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/01/4559591/s/b4fd1a5fd41e8b3e.jpg\" width=\"60\" />スクウェア・エニックスの『ドラゴンクエストモンスターズ４　枯れ⽊の国のビアンカ・フローラ』が12月3日に発売する。PC（Steam）版を先行プレイする機会を得たので、レビューをお届けしよう。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-02T15:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/01/4559591/s/b4fd1a5fd41e8b3e.jpg"
-    },
-    {
-      "title": "Switch 2版『モンハンワイルズ』はすべてのハンターが体験すべき新たな到達点だ",
-      "url": "https://ascii.jp/elem/000/004/451/4451629/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/11/15/4552232/s/3f267a98613e57ff.jpg\" width=\"60\" />カプコンのNintendo Switch 2 版『モンスターハンターワイルズ』が2026年12月4日に発売する。先行プレイする機会を得たので、PS5版と比べてどう感じられたのかなどの感想をお届けしよう。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-02T15:00:00",
-      "image_url": "https://ascii.jp/img/2026/11/15/4552232/s/3f267a98613e57ff.jpg"
-    },
-    {
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-02T14:35:00",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Family-scheduling.jpeg?resize=1200,675"
-    },
-    {
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-02T14:00:00",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
-    },
-    {
-      "title": "RTX 5070でこの値段？ しかも画面は有機EL。LenovoのAmazon限定「Legion 5」が21万9780円",
-      "url": "https://ascii.jp/elem/000/004/456/4456652/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/01/4559332/s/2e730ef55ff8721c.jpg\" width=\"60\" />LenovoのゲーミングノートPC「Legion 5（83Q7008GJP）」がAmazonのブラックフライデーセールの対象に。過去価格274,800円から20％オフの219,780円で販売中。Ryzen 7 250とGeForce RTX 5070 Laptop GPUを搭載し、15.3型の有機ELディスプレーは2560×1600ドット、165Hz駆動に対応する。こ",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-02T13:30:00",
-      "image_url": "https://ascii.jp/img/2026/12/01/4559332/s/2e730ef55ff8721c.jpg"
     },
     {
       "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
@@ -99,96 +389,6 @@
       "published": "2026-12-02T13:10:00"
     },
     {
-      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-02T13:01:50",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/accenture-ceo-julie-sweet-jio-platforms-md-akash-ambani.jpg?resize=1200,800"
-    },
-    {
-      "title": "Motional goes driverless in Las Vegas",
-      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-02T13:00:00",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800"
-    },
-    {
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-02T13:00:00",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/ora-co-founders.jpg?resize=1200,800"
-    },
-    {
-      "title": "コントローラーまで組み替えられるポータブルゲーミングPC！ メモリ64GB・2TB SSD搭載の「AYANEO 3」が20万円切り",
-      "url": "https://ascii.jp/elem/000/004/456/4456602/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/01/4559241/s/69fc9c63da44006d.jpg\" width=\"60\" />AYANEOのポータブルゲーミングPC「AYANEO 3 バリューパック」がAmazonのブラックフライデーセールの対象に。参考価格211,909円から8％オフの194,956円で販売中。AMD Ryzen AI 9 HX 370と64GBメモリ、2TB SSDを搭載。コントローラーモジュールを付け替えて、遊ぶゲームや自分の好みに合わせてボタン配置を変更できる。性能だ",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-02T12:50:00",
-      "image_url": "https://ascii.jp/img/2026/12/01/4559241/s/69fc9c63da44006d.jpg"
-    },
-    {
-      "title": "発売1週間前「レイトン教授と蒸気の新世界」Switch 2版が14％オフ！ 再起動する英国紳士のナゾ解きアドベンチャー",
-      "url": "https://ascii.jp/elem/000/004/457/4457363/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/02/4560041/s/432ec71a1b576a53.jpg\" width=\"60\" />Amazon.co.jpにて、レベルファイブが12月10日に発売する『レイトン教授と蒸気の新世界』が予約受付中です。Nintendo Switch 2版が14％オフでお買い得！</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-02T12:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/02/4560041/s/432ec71a1b576a53.jpg"
-    },
-    {
-      "title": "ブラウンのプレミアムシェーバーが3万円切り。シリーズ9ならではの深剃りにアルコール洗浄器も",
-      "url": "https://ascii.jp/elem/000/004/456/4456542/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/01/4559187/s/3393d2b872d68c10.jpg\" width=\"60\" />ブラウンの電気シェーバー「シリーズ9 SPORT+（9360cc）」がAmazonのブラックフライデーセールの対象に。過去価格64,800円から54％オフの29,800円で販売中。アゴ下まで密着するコンパクトヘッドと特許技術の極薄網刃で、肌にやさしい深剃りを実現する。アルコール洗浄器も付属しており、プレミアムモデルへの買い替えを考えている人にはうれしい35,000円引",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-02T11:50:00",
-      "image_url": "https://ascii.jp/img/2026/12/01/4559187/s/3393d2b872d68c10.jpg"
-    },
-    {
-      "title": "シリーズ完全網羅の永久保存版『ぎゃる☆がん すいっちこれくしょん』が2027年4月8日にSwitchで発売決定！豪華限定版も登場",
-      "url": "https://ascii.jp/elem/000/004/457/4457407/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/02/4560116/s/c414779f4a202828.jpg\" width=\"60\" />2026年12月2日、インティ・クリエイツは、Nintendo Switch用パッケージソフト『ぎゃる☆がん すいっちこれくしょん』を2027年4月8日に発売すると発表。価格は通常版が5940円／限定版が1万2980円となる。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-02T11:40:00",
-      "image_url": "https://ascii.jp/img/2026/12/02/4560116/s/c414779f4a202828.jpg"
-    },
-    {
-      "title": "年末のヒマな時期に名作映画をどうぞ！ 「アポロ13」4K ULTRA HD＋Blu-rayセットが61%オフ！ Amazonブラックフライデー",
-      "url": "https://ascii.jp/elem/000/004/457/4457346/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/02/4559963/s/b936f17b74d54e65.png\" width=\"60\" />1960年代から1970年代にかけて、人類を月へと送り出した米国の「アポロ計画」。その過程で起きた事故の1つ、アポロ13号のトラブルを扱ったのが映画「アポロ13」だ。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-02T11:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/02/4559963/s/b936f17b74d54e65.png"
-    },
-    {
-      "title": "ハイボール好きなら4L買っちゃえ 「ブラックニッカ クリア」がブラックフライデーセール中",
-      "url": "https://ascii.jp/elem/000/004/457/4457301/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/02/4559927/s/7115a3a1c74ee62c.jpg\" width=\"60\" />「ブラックニッカ クリア 4,000ml」がAmazonブラックフライデーセールで10％オフ。クセのないクリアな飲み心地が特徴の大容量ウイスキーです。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-02T11:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/02/4559927/s/7115a3a1c74ee62c.jpg"
-    },
-    {
       "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
       "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
       "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Hucki",
@@ -196,146 +396,6 @@
       "icon": "🔬",
       "lang": "en",
       "published": "2026-12-02T10:00:00"
-    },
-    {
-      "title": "MCPサーバがスキルも提供する「Skills over MCP」　ClaudeとClaude Codeで何ができる？",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
-      "summary": "Anthropicは、「Claude」と「Claude Code」でMCPサーバの幾つかの新機能が利用できるようになったと発表した。発表されたのは、MCPサーバがスキルも提供できる「Skills over MCP」機能のパブリックβ版と、MCPサーバがより長時間のインタラクティブな作業を処理できる「Tasks」「Elicitation」機能の正式版などだ。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-02T08:30:00",
-      "image_url": "https://image.itmedia.co.jp/ait/articles/2612/01/cover_news074.jpg",
-      "body_ja": "Anthropicは、「Claude」と「Claude Code」でMCPサーバの幾つかの新機能が利用できるようになったと発表した。発表されたのは、MCPサーバがスキルも提供できる「Skills over MCP」機能のパブリックβ版と、MCPサーバがより長時間のインタラクティブな作業を処理できる「Tasks」「Elicitation」機能の正式版などだ。\nこの記事は会員限定です。会員登録（無料）すると全てご覧いただけます。\nAnthropicは2026年11月24日（米国時間）、「Claude」と「Claude Code」でMCP（Model Context Protocol）サーバの幾つか新機能が利用できるようになったと発表した。\n発表されたのは、MCPサーバがツール（Claudeが実行できるアクション）に加えてスキル（ユーザーや組織ごとのドメイン知識）も提供できる「Skills over MCP」機能のパブリックβ版と、MCPサーバがClaudeと連携し、より長時間のインタラクティ"
-    },
-    {
-      "title": "AIエージェントの利用量・コスト、IDまでを一元管理　「Kong Konnect」に6つの新機能",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
-      "summary": "Kongは、API・AI接続管理プラットフォーム「Kong Konnect」のAI管理機能を拡充した。AIエージェントやMCPサーバなどが複雑に連携する環境において、アクセス権限や認証情報、AIの利用コスト、個々の処理の実行状況を一元的に管理できるようにする。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-02T08:00:00",
-      "image_url": "https://image.itmedia.co.jp/ait/articles/2612/02/cover_news040.jpg",
-      "body_ja": "Kongは、API・AI接続管理プラットフォーム「Kong Konnect」のAI管理機能を拡充した。AIエージェントやMCPサーバなどが複雑に連携する環境において、アクセス権限や認証情報、AIの利用コスト、個々の処理の実行状況を一元的に管理できるようにする。\nこの記事は会員限定です。会員登録（無料）すると全てご覧いただけます。\nAPI（アプリケーションプログラミングインタフェース）管理ツールを手掛けるKongは2026年11月19日、API・AI接続管理プラットフォーム「Kong Konnect」のAI管理機能群「Kong AI Management」を拡充したと発表した。\n今回のアップデートは、企業のAIアーキテクチャが個別のAIモデルへのリクエストからAIエージェント主導のワークフローへ移行する中、AIシステム間の通信を検出、保護、統制、監視し、コストを管理する機能を強化するものだ。\n新たにAIコスト管理機能「AI Cost Management」とAI可観測性機能「Advance"
-    },
-    {
-      "title": "NVIDIA「がんの新たな原因を解明する」オープンモデルを発表　「Nemotron 4」シリーズや同社初の意思決定モデルなども登場",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/",
-      "summary": "NVIDIAは、微細な遺伝情報を捉え「がんの新たな原因を解明する」という医療・生物学分野向けのオープンモデル「CodonFM 5B」など新モデルを続々発表した。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-02T07:56:09",
-      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/02/2000003644/10013523/2048",
-      "body_ja": "Share\nNVIDIA「がんの新たな原因を解明する」オープンモデルを発表 「Nemotron 4」シリーズや同社初の意思決定モデルなども登場（1/2 ページ）\n                                公開\n                                    \n                            \n米NVIDIAは12月1日（現地時間）、微細な遺伝情報を捉え「がんの新たな原因を解明する」という医療・生物学分野向けのオープンモデル「CodonFM 5B」や、エージェント向けの高効率モデル「Nemotron 4 Super」、同社初の意思決定モデル「Nemotron 3.5 Decision」など新たなオープンモデルを複数発表した。\n今回新たに発表したモデルは以下の4つ。\n- Nemotron 4 Super： 2027年初頭に登場予定とされる「Nemotron 4」モデル群の第1弾（今後、「Ultra」と「Lightning」"
-    },
-    {
-      "title": "AWSからAIネイティブなオフィススイート　「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
-      "summary": "米Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しました。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-02T06:21:43",
-      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/02/2000003640/10013508/2048",
-      "body_ja": "AWSからAIネイティブなオフィススイート 「Quick Docs」「Quick Sheets」「Quick Slides」提供へ\nこの記事は新野淳一氏のブログ「Publickey」に掲載された「［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表」（2026年12月1日掲載）を、ITmedia NEWS編集部で一部編集し、転載したものです。\n米Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しました。\nこれらは企業向けAIエージェントとして以前から提供されている「AWS Quick」の新機能として提供されるものです。\nAIエージェントと人間がOffice上で協力\n下記はAWS Quickの新しい紹介動画の画面キャプチャで"
-    },
-    {
-      "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
-      "summary": "Googleは、無料分析ツール「Google Search Console」の機能を拡充し、「AIモード」や「AI Overviews」など生成AI検索機能からのクリック数とクリック率（CTR）を世界で確認できるようにしたと発表した。また、検索の「優先するニュース提供元」とDiscoverの「フォロー」を「Favorites」に統合する。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-02T05:32:51",
-      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/02/2000003635/10013485/2048",
-      "body_ja": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に\n米Googleは12月1日（現地時間）、Webサイト運営者やコンテンツ制作者に向け、検索経由の読者獲得を支援する新機能と、検索での表示状況や流入を分析するための無料ツール「Google Search Console」の機能拡充を発表した。\nSearch Consoleでは6月から、検索の生成AI機能「AIモード」や「AI Overviews」などで、登録したWebサイトへのリンクが表示された回数を確認できるようになっていた。今回、クリック数とクリック率（CTR）も把握できるようにした。同日から世界各国で利用できる。ユーザーの関心に応じて記事などを推薦する「Discover」の生成AI機能も対象だ。\nGoogleによると、検索のAI機能からWebサイトへのリンクは毎週数十億回クリックされているという。AI機能で毎日リンクが表示されているWebサイトのうち、50％は検索全体でのCTRよりAI機能"
-    },
-    {
-      "title": "AWSからオープンモデル「Amazon Ergo」登場　ねらうは“中国の牙城”切り崩し？",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003612/",
-      "summary": "米Amazon Web Services（AWS）は、米国ラスベガスで開催中の年次イベント「re:Invent 2026」で、オープンモデル「Amazon Ergo」を発表した。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-02T05:02:58",
-      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/02/2000003612/10013428/2048",
-      "body_ja": "AWSからオープンモデル「Amazon Ergo」登場 ねらうは“中国の牙城”切り崩し？\n米Amazon Web Services（AWS）は12月1日（現地時間）、米国ラスベガスで開催中の年次イベント「re:Invent 2026」で、自社開発のLLM「Amazon Ergo」を発表した。オープンモデルで最高水準のコーディング性能をうたう。AWSのAI基盤「Amazon Bedrock」でも提供する。\nAmazon Ergoは、入力内容に応じてモデルの一部だけを動かし、処理効率を高める仕組み「MoE」を採用した。総パラメーター数は1兆1000億で、1トークンの処理に使うのは550億。100万トークンのコンテキスト長を備える。\nAWSによると、7種類のコーディングベンチマークで、米国発のオープンモデルの中で最も高いスコアを獲得した。一部では、米OpenAIのAIモデル「GPT-6 Astra」や、米Anthropicの「Claude Opus 5.5」といったクローズドモデルのスコアも上"
-    },
-    {
-      "title": "現場の3Dデータとデジタルツインをつなぎ、フィジカルAI導入へ",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news023.html",
-      "summary": "bestatは、アイ・ディー・クロスリンクと産業現場における3Dデータ活用の推進に向けた協業を開始した。現場の計測からデジタルツイン上での検証、最適化までを一貫して支援し、製造現場におけるフィジカルAIの導入を見据えた取り組みを進める。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-02T04:00:00",
-      "image_url": "https://image.itmedia.co.jp/mn/articles/2612/02/cover_news023.jpg",
-      "body_ja": "bestatは、アイ・ディー・クロスリンクと産業現場における3Dデータ活用の推進に向けた協業を開始した。現場の計測からデジタルツイン上での検証、最適化までを一貫して支援し、製造現場におけるフィジカルAIの導入を見据えた取り組みを進める。\nbestat（ビスタット）は2026年12月1日、アイ・ディー・クロスリンクと製造業をはじめとする産業現場における3Dデータ活用の推進を目的とした協業を開始したと発表した。\n今回の協業では、bestatが提供するAI（人工知能）を活用した3Dデータの取得、生成、処理、活用を支援するサービス「3D.Core」で取得／生成した現場の3Dデータと、アイ・ディー・クロスリンクの物理モデリングおよびシミュレーション技術を組み合わせる。これにより、現場の計測からデジタルツイン上での検証、最適化までを一貫して支援する方針だ。\n現場を精緻に再現したデジタルツインは、ロボットや自律機械がシミュレーション上で学習や検証を行うための基盤にもなる。両社は、日本の製造現場における"
-    },
-    {
-      "title": "みずほFGが構想する「数千体のAIエージェント」、アクセス権限から利用コストまでをどう管理？",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html",
-      "summary": "AIエージェントの市民開発が広がると、業務システムへのアクセス権限や大規模言語モデル（LLM）の利用コストなどをどう管理するかが課題になる。将来的に数千規模のAIエージェントの活用を構想するみずほフィナンシャルグループは、どのような仕組みを整備しているのか。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-02T03:45:00",
-      "image_url": "https://image.itmedia.co.jp/ait/articles/2612/02/cover_news038.jpg",
-      "body_ja": "AIエージェントの市民開発が広がると、業務システムへのアクセス権限や大規模言語モデル（LLM）の利用コストなどをどう管理するかが課題になる。将来的に数千規模のAIエージェントの活用を構想するみずほフィナンシャルグループは、どのような仕組みを整備しているのか。\nこの記事は会員限定です。会員登録（無料）すると全てご覧いただけます。\nノーコード開発ツールなどを利用することで、IT部門だけでなく、業務部門の従業員も自らAIエージェントを開発できるようになりつつある。こうした市民開発は、現場の業務ニーズに即したAI活用を進める上で有効な手段となる一方、IT部門にとっては管理すべき対象が増えることを意味する。\n例えば、AIエージェントが社内のどのシステムにアクセスできるのか、どのような権限を持つのかを管理する必要がある。LLM（大規模言語モデル）を利用するAIエージェントが増えれば、その利用量やコストを把握する仕組みも必要だ。\nみずほフィナンシャルグループは、将来的に数千規模のAIエージェントの活用"
-    },
-    {
-      "title": "Oxford今年の言葉は「スロパガンダ」　AIが量産する“質の低いプロパガンダ”",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003629/",
-      "summary": "この1年で使用頻度が1300％増加したという。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-02T03:20:24",
-      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/02/2000003629/10013468/2048",
-      "body_ja": "Oxford今年の言葉は「スロパガンダ」 AIが量産する“質の低いプロパガンダ”\n英オックスフォード大学出版局（Oxford University Press）は12月1日、その年の世相を映した英語の言葉を選ぶ「Oxford Word of the Year 2026」に、「slopaganda」（スロパガンダ）を選んだ。\n「slop」（AIによって生成された低品質な素材）と「propaganda」（プロパガンダ）を組み合わせた語で、生成AIを使って作られ、特にSNSを通じて広く拡散される質の低いプロパガンダを指す言葉だ。この1年で使用頻度が1300％増加したという。\nslopの原義は汚水や生ゴミだが、AIの普及に伴い、「AIによって生成された低品質な素材」を指すネットスラングとして定着している。\npropagandaは、特定の主張や視点、多くの場合は政治的な目的を広めるために、偏った形や誤解を招く形で発信する情報を指す。\n同出版局によると、slopagandaの最も古い用例は1920年"
-    },
-    {
-      "title": "「AIを月200回使え、未達なら罰金」　社員5000人に義務付けた企業の結末",
-      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/",
-      "summary": "香港大学に所属する研究者らが発表した論文「When Less Is More: Managing AI Adoption with Adaptive Incentive Design」は、従業員に社内AIの利用ノルマを与えた場合、現場の利用実態や業績がどう変化するかを分析した研究報告だ。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-02T03:00:00",
-      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/02/2000003598/10013367/2048",
-      "body_ja": "Innovative Tech\n「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末\nInnovative Tech：\n2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shiropen2\n香港大学に所属する研究者らが発表した論文「When Less Is More: Managing AI Adoption with Adaptive Incentive Design」は、従業員に社内AIの利用ノルマを与えた場合、現場の利用実態や業績がどう変化するかを分析した研究報告だ。\n調査対象となった中国の大手医療機器メーカーは、社内向けAIアシスタントを公開したものの、最初の1カ月の自発的な利用率が14."
-    },
-    {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-01T23:45:58",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024"
-    },
-    {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-01T23:25:16",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
-    },
-    {
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-01T21:31:12",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/06/elon-nasdaq-spacex-ipo.jpg?resize=1200,801"
     },
     {
       "title": "Building the next cognitive network",
@@ -372,33 +432,6 @@
       "icon": "🔬",
       "lang": "en",
       "published": "2026-12-01T12:00:00"
-    },
-    {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug",
-      "source": "MIT Tech Review",
-      "icon": "🔬",
-      "lang": "en",
-      "published": "2026-12-01T10:25:16"
-    },
-    {
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most",
-      "source": "MIT Tech Review",
-      "icon": "🔬",
-      "lang": "en",
-      "published": "2026-11-30T18:19:07"
-    },
-    {
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far",
-      "source": "MIT Tech Review",
-      "icon": "🔬",
-      "lang": "en",
-      "published": "2026-11-30T16:40:30"
     },
     {
       "title": "AIで仕事はどう変わる？なくなる仕事・残る仕事と今やるべき備え",
@@ -476,41 +509,8 @@
       "published": "2026-11-17T17:54:16",
       "image_url": "https://ainow.ai/wp-content/uploads/2026/11/thumbnail-12.jpg",
       "body_ja": "人手が足りない中で、求人票の作成やスカウト文の準備、書類選考に追われ、候補者と向き合う時間が減っていないでしょうか。\n採用にAIを使うと、こうした定型業務を減らせます。一方で、学習データの偏りや個人情報の扱いといった新たな課題も生まれます。\n本記事では、AI採用とは何か、活用できる業務、メリット、注意点を整理して解説します。\n読み終えたときには、自社の採用工程のどこにAIを使い、どこを人が担うかを判断できるようになります。\nAI採用とは\nAI採用とは、求人の作成から選考、面接の記録まで、採用業務の工程にAIを組み込んで効率化や公平性の向上を図る取り組みです。\nポイントは、採用業務をAIに丸ごと任せることではありません。AIが担う作業と、人が判断する作業を分けて設計することにあります。\n多くの解説記事が、採用の最終的な合否は人が判断すべきだと指摘しています。AIは、判断の材料を整える役割として使うのが基本です。\nAI採用で活用できる業務\nAI採用で任せやすい業務は、次の5つです。\n- 求人"
-    },
-    {
-      "title": "AIエージェントの使い方を解説！業務を任せる手順と注意点",
-      "url": "https://ainow.ai/2026/11/18/278541/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25ae%25e4%25bd%25bf%25e3%2581%2584%25e6%2596%25b9%25e3%2582%2592%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e6%25a5%25ad%25e5%258b%2599%25e3%2582%2592%25e4%25bb%25bb%25e3%2581%259b%25e3%2582%258b%25e6%2589%258b%25e9%25a0%2586",
-      "summary": "<p>&#27598;&#26085;&#12398;&#12513;&#12540;&#12523;&#30906;&#35469;&#12420;&#36039;&#26009;&#12398;&#19979;&#35519;&#12409;&#12395;&#26178;&#38291;&#12434;&#21462;&#12425;&#12428;&#12289;&#26412;&#26469;&#32771;&#12360;&#12427;&#12409;&#12365;&#20181;&#20107;&#12364;&#24460;&#22238;&#12375;&#12395;&",
-      "source": "AINOW",
-      "icon": "🌸",
-      "lang": "ja",
-      "published": "2026-11-17T17:53:02",
-      "image_url": "https://ainow.ai/wp-content/uploads/2026/11/thumbnail-11.jpg",
-      "body_ja": "毎日のメール確認や資料の下調べに時間を取られ、本来考えるべき仕事が後回しになっていないでしょうか。AIエージェントを使うと、こうした作業を一連の流れとして任せられるようになります。\nただし、業務全体をいきなり任せると、誤った情報の採用や意図しない送信が起きるおそれがあります。最初に小さな業務から始め、権限を絞って進める方法を知っておくことが、安全に使い続ける近道です。\n本記事では、AIエージェントの使い方を5つのステップで説明し、業務別の活用例と使う前に確認したい注意点を解説します。\n読み終えたときには、自社で最初に任せる業務を1つ決め、安全に試し始められる状態になります。\nAIエージェントの使い方を5ステップで始める\nAIエージェントは、次の5つのステップで段階的に始めると失敗が少なくなります。\n- 任せる業務を1つ選ぶ\n- 無料のチャットAIで試す\n- 指示文を具体的にする\n- ノーコードツールで小さく作る\n- 権限を絞って結果を確認する\nステップ1 任せる業務を1つ選ぶ\n最初に任せ"
-    },
-    {
-      "title": "AIエージェントを人事・採用に活用！自動化できる4つの業務と注意点",
-      "url": "https://ainow.ai/2026/11/14/278521/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2582%2592%25e4%25ba%25ba%25e4%25ba%258b%25e3%2583%25bb%25e6%258e%25a1%25e7%2594%25a8%25e3%2581%25ab%25e6%25b4%25bb%25e7%2594%25a8%25ef%25bc%2581%25e8%2587%25aa%25e5%258b%2595%25e5%258c%2596%25e3%2581%25a7%25e3%2581%258d%25e3%2582%258b",
-      "summary": "<p>&#25505;&#29992;&#23455;&#21209;&#12395;&#21152;&#12360;&#12390;&#20837;&#31038;&#24460;&#12398;&#21839;&#12356;&#21512;&#12431;&#12379;&#23550;&#24540;&#12414;&#12391;&#25265;&#12360;&#12289;&#20154;&#20107;&#26412;&#26469;&#12398;&#26989;&#21209;&#12395;&#25163;&#12364;&#22238;&#12425;&#12394;&",
-      "source": "AINOW",
-      "icon": "🌸",
-      "lang": "ja",
-      "published": "2026-11-13T17:27:33",
-      "image_url": "https://ainow.ai/wp-content/uploads/2026/11/thumbnail-10.jpg",
-      "body_ja": "採用実務に加えて入社後の問い合わせ対応まで抱え、人事本来の業務に手が回らないと感じる担当者は少なくありません。\nAIエージェントとは、日程調整や問い合わせ対応といった定型業務を自律的に実行できるAIです。一方で、合否や評価の最終判断は人が担う必要があります。\n本記事では、人事・採用で自動化できる業務、メリット、注意点、導入の3ステップを解説します。\n読み終えると、自社で任せる業務と人が残す判断を整理し、最初の一歩を決められるようになります。\nAIエージェントが自動化できる人事・採用業務は4つ\n人事・採用でAIエージェントに任せられる業務は、次の4つです。\n- 求人票作成とスカウト文面の作成\n- 書類選考の一次スクリーニング\n- 面接の日程調整と候補者対応\n- 入社後の人事問い合わせ対応\nいずれも定型的な作業と判断の連続で、担当者の負担が大きい領域です。\n求人票作成とスカウト文面の作成\nAIエージェントは、募集職種の要件から求人票の下書きを作り、候補者ごとにスカウト文面を書き分けます。文面"
-    },
-    {
-      "title": "AIエージェントの労務活用 入退社・社会保険手続きの自動化範囲と導入手順を解説",
-      "url": "https://ainow.ai/2026/11/14/278518/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25ae%25e5%258a%25b4%25e5%258b%2599%25e6%25b4%25bb%25e7%2594%25a8-%25e5%2585%25a5%25e9%2580%2580%25e7%25a4%25be%25e3%2583%25bb%25e7%25a4%25be%25e4%25bc%259a%25e4%25bf%259d%25e9%2599%25ba%25e6%2589%258b%25e7%25b6%259a",
-      "summary": "<p>&#20837;&#36864;&#31038;&#12398;&#12383;&#12403;&#12395;&#26360;&#39006;&#12434;&#22238;&#21454;&#12375;&#12289;&#19981;&#20633;&#12434;&#30906;&#35469;&#12375;&#12289;&#12471;&#12473;&#12486;&#12512;&#12408;&#36578;&#35352;&#12377;&#12427;&#12290;&#26376;&#21021;&#12420;&#24180;&#24230;&#26356;&",
-      "source": "AINOW",
-      "icon": "🌸",
-      "lang": "ja",
-      "published": "2026-11-13T17:19:08",
-      "image_url": "https://ainow.ai/wp-content/uploads/2026/11/thumbnail-9.jpg",
-      "body_ja": "入退社のたびに書類を回収し、不備を確認し、システムへ転記する。月初や年度更新の時期には提出期限に追われる。こうした労務の定型作業に、時間を取られていないでしょうか。\nAIエージェントとは、目標を与えると自ら手順を考え、複数の作業を連続して実行するAIです。労務では、書類の不備チェックから台帳への登録、期限の通知までを、人の操作を挟まずに進められます。\nただし、届出の提出責任や法令の解釈まで任せられるわけではありません。線引きを誤ると、届出の誤りや社会保険労務士法への抵触につながります。\nこの記事では、自動化できる労務業務、人が担うべき判断、導入の4ステップ、注意点を解説します。読み終えると、自社の労務のどこにAIエージェントを置けるかを判断し、導入計画の第一歩を踏み出せます。\nAIエージェントが労務で自動化できる4つの業務\n労務でAIエージェントが力を発揮するのは、ルールが決まっていて件数が多い定型業務です。\n- 入退社書類の回収と不備チェック\n- 提出期限の管理と通知\n- 従業員からの"
     }
   ],
-  "last_updated": "2026-12-03T02:12:58.745302+09:00",
+  "last_updated": "2026-12-04T06:18:37.493326+09:00",
   "count": 50
 }
