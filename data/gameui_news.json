@@ -1,314 +1,444 @@
 {
   "articles": [
     {
-      "title": "禁断の海域で釣りをしながら漁師の暗い過去に迫る短編ホラー「Mourning Tide」，Steamで配信開始。発売記念セールも実施中",
-      "url": "https://www.4gamer.net/games/067/G106723/20261214029/",
-      "summary": "BlackLanternCollectiveは2026年12月12日，フィッシングホラーゲーム「MourningTide」をSteamで発売した。罪の意識に苦しむ漁師となり，禁断の海域で釣りをしながら，自らの過去に向き合う作品で，プレイ時間は約60〜90分だ。",
-      "source": "4Gamer",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-14T09:46:59",
-      "image_url": "https://www.4gamer.net/games/067/G106723/20261214029/SS/002.jpg",
-      "body_ja": "Black Lantern Collectiveは2026年12月12日，Liquid Squidが手掛けるフィッシングホラーゲーム「Mourning Tide（モーニング・タイド）」をPC（Steam）向けに発売した。価格は1150円。発売記念セールで12月26日まで10％オフの1035円（いずれも税込）で購入できる。\n本作は，釣りを通じて主人公の過去をひもといていく短編ホラーゲームだ。プレイヤーは罪の意識を抱えた漁師となり，人々が近づかない禁断の海域で釣り糸を垂らす。\n当初は穏やかだった海も，日が傾くにつれて荒れ始める。やがて釣り上げた獲物にも異変が現れ，不気味なクリーチャーの姿や，主人公が抱える暗い記憶が少しずつ明らかになっていく。\n釣りには，獲物の動きに応じて釣り竿を操作する独自のシステムが採用されている。魚の種類によって行動パターンが異なるため，釣り上げるには素早い判断が求められる。ゲームの進行に伴って新たな仕掛けが登場し，船の甲板に現れたカニに作業を妨害されることもあるという"
+      "title": "30 Years Later, Vince Gilligan Revisits His Most Disturbing 'X-Files' Episode",
+      "url": "https://www.polygon.com/x-files-paper-hearts-interview-vince-gilligan-30th-anniversary/",
+      "summary": "Breaking Bad creator Vince Gilligan reflects on his X-Files episode \"Paper Hearts\"",
+      "source": "Polygon",
+      "icon": "🕹",
+      "lang": "en",
+      "published": "2026-12-15T15:30:17",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-15-at-7-43-28-am.jpg"
     },
     {
-      "title": "Creating Intricate & Lifelike Texturing on a Sad Ogre Using ZBrush & Substance 3D Painter",
-      "url": "https://80.lv/articles/creating-intricate-lifelike-texturing-on-a-sad-ogre-using-zbrush-substance-3d-painter/",
-      "summary": "<p>Gino Kolling talks about how he came up with the idea behind a sad ogre, explains how he used PolyPaint and Smart Materials for texturing, and comments on why he prefers to avoid the 3-point lighting rule and find more unconventional ways to light characters instead.</p>",
+      "title": "Opinion: Why it's hard to estimate the budget of Grand Theft Auto VI",
+      "url": "https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi",
+      "summary": "Rockstar's financial reports cloak many of the game's costs.",
+      "source": "Game Developer",
+      "icon": "🎮",
+      "lang": "en",
+      "published": "2026-12-15T15:11:02",
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt12863efe007e1513/6b1c5d5fdce80c6191a93bb1/vicecitygtabudgetfeatured.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "Everything We Know About The Witcher 4",
+      "url": "https://www.polygon.com/the-witcher-4-everything-we-know-geralt-ciri-story-where-when/",
+      "summary": "Explore how The Witcher 4 follows The Witcher 3, with Ciri, Cintra, the Scoia'tael, and new lore.",
+      "source": "Polygon",
+      "icon": "🕹",
+      "lang": "en",
+      "published": "2026-12-15T15:00:18",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2026/12/the-witcher-4-press-image-6.jpg"
+    },
+    {
+      "title": "Hulu's Action Thriller Series Is So Good, Even Its Weakest Episode Is a Masterpiece",
+      "url": "https://www.polygon.com/buffy-the-vampire-slayer-seeing-red-tara-death/",
+      "summary": "One of Buffy's most divisive episodes still hits hard. Here's why Tara's death and Spike's lowest moment earn their place.",
+      "source": "Polygon",
+      "icon": "🕹",
+      "lang": "en",
+      "published": "2026-12-15T15:00:18",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/buffy.jpg"
+    },
+    {
+      "title": "Narnia: The Magician’s Nephew Officially Gets New Trailer as Fans Debate Meryl Streep’s Aslan Performance",
+      "url": "https://www.polygon.com/chronicles-of-narnia-the-magicians-nephew-new-trailer-meryl-streep-aslan/",
+      "summary": "Narnia: The Magician’s Nephew got its latest trailer showcasing more of Aslan.",
+      "source": "Polygon",
+      "icon": "🕹",
+      "lang": "en",
+      "published": "2026-12-15T14:58:31",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/narnia-netflix-poster.jpg"
+    },
+    {
+      "title": "Build a Massive Castle & Customize Your Cozy Beach in This Relaxing Sandbox Sim",
+      "url": "https://80.lv/articles/build-a-massive-castle-customize-your-cozy-beach-in-this-relaxing-sandbox-sim/",
+      "summary": "<p>Sandcastle is tropical bliss where you get to make a whole sand estate in the middle of turquoise sea waters.</p>",
       "source": "80 Level",
       "icon": "🔥",
       "lang": "en",
-      "published": "2026-12-14T09:35:00",
-      "image_url": "https://cdn.80.lv/api/upload/post/42600/images/6b1c1f8f0302c/cover_800x800.jpg"
+      "published": "2026-12-15T14:55:00",
+      "image_url": "https://cdn.80.lv/api/upload/post/42638/images/6b2154dd6b43f/cover_800x800.jpg"
     },
     {
-      "title": "「三國志」40周年とシブサワ・コウ45周年を記念したオーケストラコンサートをレポート。「三國志15」が鋭意開発中との発表も",
-      "url": "https://www.4gamer.net/games/067/G106722/20261214026/",
-      "summary": "コーエーテクモゲームスは2026年12月12日，「『三國志』40周年記念コンサート〜シブサワ・コウ45周年のしらべ〜」を，KTZeppYokohamaにて開催した。「三國志」シリーズが2025年12月に40周年を迎えたこと，そしてシブサワ・コウ氏の活動が2027年に45周年を迎えることを記念して企画されたものだ。",
+      "title": "Nintendo Officially Announces First Nintendo Direct of 2027",
+      "url": "https://www.polygon.com/nintendo-direct-metroid-ravenous-announced-january-2027/",
+      "summary": "Nintendo is finally feeding Metroid Ravenous fans with a new Direct all about Samus’ next game in January 2027",
+      "source": "Polygon",
+      "icon": "🕹",
+      "lang": "en",
+      "published": "2026-12-15T14:54:32",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/metroid-ravenous.png"
+    },
+    {
+      "title": "All Buckskin Swamp standout vehicles in GTA 6",
+      "url": "https://www.polygon.com/gta-6-standout-vehicles-buckskin-swamp-locations-list-grand-theft-auto/",
+      "summary": "This is a guide listing all of the standout vehicles in the Buckskin Swamp region in GTA 6 and where to find them.",
+      "source": "Polygon",
+      "icon": "🕹",
+      "lang": "en",
+      "published": "2026-12-15T14:48:38",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-buckskin-swamp-header.jpg"
+    },
+    {
+      "title": "All Capri standout vehicles in GTA 6",
+      "url": "https://www.polygon.com/gta-6-standout-vehicles-capri-locations-list-grand-theft-auto/",
+      "summary": "This is a guide listing all of the standout vehicles that can be found in Capri in GTA 6 and their locations.",
+      "source": "Polygon",
+      "icon": "🕹",
+      "lang": "en",
+      "published": "2026-12-15T14:30:16",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-capri-header.jpg"
+    },
+    {
+      "title": "「メトロイド ラヴェナス Direct 2027.1.7」，2027年1月7日23：00に配信予定。約15分にわたって2Dメトロイド最新作の情報をお届け",
+      "url": "https://www.4gamer.net/games/041/G104106/20261215046/",
+      "summary": "任天堂は本日，情報番組「メトロイドラヴェナスDirect2027.1.7」を2027年1月7日23：00に配信すると発表した。番組では，1月28日発売予定の「メトロイドラヴェナス」について約15分にわたって紹介する。",
       "source": "4Gamer",
       "icon": "🇯🇵",
       "lang": "ja",
-      "published": "2026-12-14T09:31:19",
-      "image_url": "https://www.4gamer.net/games/067/G106722/20261214026/SS/009.jpg",
-      "body_ja": "コーエーテクモゲームスは2026年12月12日，「『三國志』40周年記念コンサート 〜シブサワ・コウ45周年のしらべ〜」を，KT Zepp Yokohamaにて開催した。このコンサートは，「三國志」シリーズが2025年12月に40周年を迎えたこと，そしてシブサワ・コウ氏の活動が2027年に45周年を迎えることを記念して企画されており，氏が手がけた数々のゲームタイトルから，その楽曲がフルオーケストラの生演奏で披露された。\nまたアンコールでは，「三國志15」の開発が進められていることも発表された。\n■「『三國志』40周年記念コンサート 〜シブサワ・コウ45周年のしらべ〜」概要（敬称略）\n●指揮\n志村健一\n●演奏\n三國志40周年記念管弦楽団\nコンサートマスター：物集女純子\n●編曲\n穴沢弘慶・山下康介\n●司会\nニッポン放送アナウンサー：箱崎みどり\n●トークゲスト\n浜村弘一\n●エグゼクティブプロデューサー\nシブサワ・コウ\n●演奏楽曲\n01. 桃園の誓い「三國志」 1985年 作曲：菅野よう子\n02"
+      "published": "2026-12-15T14:17:03",
+      "image_url": "https://www.4gamer.net/games/041/G104106/20261215046/SS/002.png",
+      "body_ja": "任天堂は本日（2026年12月15日），スマートフォン向けアプリ「Nintendo Today!」で，情報番組「メトロイド ラヴェナス Direct 2027.1.7」を2027年1月7日23：00に配信すると発表した。配信時間は約15分。\n「メトロイド ラヴェナス」（Nintendo Switch 2）は，2Dメトロイドシリーズとして約5年ぶりとなる完全新作。本作で主人公のサムス・アランは，不時着先の衛星で謎の集団に襲われ，満身創痍のまま地下深くへと落下してしまう。\nこうしてメトロイドの力を宿したサムスは，自らの能力を高めながら，未知の生態系が広がる地下世界からの生還を目指す。“喰うか、喰われるか”というキャッチコピーのとおり，敵を喰ってでも生き延びなければならないのだ。"
     },
     {
-      "title": "The Witcher 4 Borrows Ideas From Cyberpunk 2077",
-      "url": "https://80.lv/articles/the-witcher-4-borrows-ideas-from-cyberpunk-2077/",
-      "summary": "<p>The Witcher 4 narrative director Philipp Weber explained how Cyberpunk 2077's character building and interactive scenes influence the new installment of the fantasy series.</p>",
+      "title": "Epic Games Exec Believes AI Could Make GTA 6 in 'a Few Months'",
+      "url": "https://www.polygon.com/epic-games-daniel-vogel-gta-6-ai-controversy/",
+      "summary": "Epic Games stands by its pro-AI beliefs despite extensive fan backlash, and its COO might've just made its most polemical statement yet.",
+      "source": "Polygon",
+      "icon": "🕹",
+      "lang": "en",
+      "published": "2026-12-15T14:15:14",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_stock_305_04.jpg"
+    },
+    {
+      "title": "How To Implement Basic Shallow Water Simulation In Unity",
+      "url": "https://80.lv/articles/how-to-implement-basic-shallow-water-simulation-in-unity/",
+      "summary": "<p>Jan Mróz shared a step-by-step guide to building a simple and performant setup.</p>",
       "source": "80 Level",
       "icon": "🔥",
       "lang": "en",
-      "published": "2026-12-14T09:31:00",
-      "image_url": "https://cdn.80.lv/api/upload/post/42606/images/6b1fb78255286/cover_800x800.jpg"
+      "published": "2026-12-15T13:51:00",
+      "image_url": "https://cdn.80.lv/api/upload/post/42637/images/6b2145e71ac50/cover_800x800.jpg"
     },
     {
-      "title": "「プロジェクトセカイ」，リズムゲーム楽曲「ミューテーション」を追加",
-      "url": "https://www.4gamer.net/games/476/G047609/20261214028/",
+      "title": "10 Incredible Fantasy TV Shows That Are 10/10 Masterpieces",
+      "url": "https://www.polygon.com/10-incredible-fantasy-tv-shows-that-are-masterpieces/",
+      "summary": "You can’t call yourself a fantasy fan until you’ve watched all the episodes of these 10 fantasy masterpieces.",
+      "source": "Polygon",
+      "icon": "🕹",
+      "lang": "en",
+      "published": "2026-12-15T13:00:18",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/morgana-bbc-merlin.jpg"
+    },
+    {
+      "title": "Explore This Beautiful The Witcher-Inspired Fantasy Market Town In UE5",
+      "url": "https://80.lv/articles/explore-this-beautiful-the-witcher-inspired-fantasy-market-town-in-ue5/",
+      "summary": "<p>Julian Cutrone unveiled his 3D environment, along with a detailed breakdown of it.</p>",
+      "source": "80 Level",
+      "icon": "🔥",
+      "lang": "en",
+      "published": "2026-12-15T12:50:00",
+      "image_url": "https://cdn.80.lv/api/upload/post/42635/images/6b2137837edc5/cover_800x800.jpg"
+    },
+    {
+      "title": "Divinity’s First Live Gameplay Reveal Will Let Audience Make Big Decisions",
+      "url": "https://80.lv/articles/divinity-s-first-live-gameplay-reveal-will-let-audience-make-big-decisions/",
+      "summary": "<p>Divinity fans who visit Larian’s booth at PAX East will get an exclusive look at different ways the gameplay can unfold.</p>",
+      "source": "80 Level",
+      "icon": "🔥",
+      "lang": "en",
+      "published": "2026-12-15T12:20:00",
+      "image_url": "https://cdn.80.lv/api/upload/post/42624/images/6b212e7c61e0d/cover_800x800.jpg"
+    },
+    {
+      "title": "DNEG Released a VFX Breakdown for Season 3 of The Lord of the Rings: The Rings of Power",
+      "url": "https://80.lv/articles/dneg-released-a-vfx-breakdown-for-season-3-of-the-lord-of-the-rings-the-rings-of-power/",
+      "summary": "<p>The team handled CG environments, complex lava FX, army simulations, and more.</p>",
+      "source": "80 Level",
+      "icon": "🔥",
+      "lang": "en",
+      "published": "2026-12-15T12:17:00",
+      "image_url": "https://cdn.80.lv/api/upload/post/42633/images/6b212fefe66fc/cover_800x800.jpg"
+    },
+    {
+      "title": "「Path of Exile 2」の同時接続プレイヤーが95万8000人に到達。正式リリースから数日で同接100万人に迫る勢いへ",
+      "url": "https://www.4gamer.net/games/486/G048642/20261215044/",
+      "summary": "GrindingGearGamesは2026年12月14日，アクションRPG「PathofExile2」の同時接続プレイヤー数が95万8000人に達したと発表した。本作は，2013年にリリースされた「PathofExile」の続編だ。2026年12月12日に大規模アップデートとともに正式リリースとなった。",
+      "source": "4Gamer",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-15T12:14:04",
+      "image_url": "https://www.4gamer.net/games/486/G048642/20261215044/SS/001.jpg",
+      "body_ja": "Grinding Gear Gamesは2026年12月14日，アクションRPG「Path of Exile 2」（PC / PS5 / Xbox Series X|S / Mac）の同時接続プレイヤー数が95万8000人に達したと発表した。\n本作は，2013年にリリースされたヒットタイトル「Path of Exile」の続編だ。2024年12月にアーリーアクセス版が公開され，2026年12月12日に大規模アップデートとともに正式リリースとなった。\n正式版ではアクト5と6が追加され，キャンペーンが完結した。両アクトでは合わせて24のエリアが登場し，歪んだスラム街や豪華な邸宅など，個性豊かなマップを探索できる。このほかにも，強力なアビリティを持つ18体のユニークなボス，新クラス「シャドウ」「デュエリスト」，新リーグ「Conquerors of Wraeclast」など，さまざまな新要素を楽しめる。\nさらに，70種類以上のユニークアイテムの刷新，新スキルの追加やサポートジェムのリワーク，既存"
+    },
+    {
+      "title": "‘Not Revisiting Nostalgia’: Star Wars: Starfighter Director Officially Sets the Tone for a New Era",
+      "url": "https://www.polygon.com/star-wars-starfighter-director-slams-nostalgia/",
+      "summary": "The new direction of Star Wars seems promising, with the 'Starfighter' director promising not to rely on nostalgia.",
+      "source": "Polygon",
+      "icon": "🕹",
+      "lang": "en",
+      "published": "2026-12-15T12:13:42",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/star-wars-starfighter-ryan-gosling.jpeg"
+    },
+    {
+      "title": "Path Of Exile 2 Animator Shows His Tentacle Animation Work",
+      "url": "https://80.lv/articles/path-of-exile-2-animator-shows-his-tentacle-animation-work/",
+      "summary": "<p>All of these are created manually.</p>",
+      "source": "80 Level",
+      "icon": "🔥",
+      "lang": "en",
+      "published": "2026-12-15T11:51:00",
+      "image_url": "https://cdn.80.lv/api/upload/post/42634/images/6b2129ce890d0/cover_800x800.jpg"
+    },
+    {
+      "title": "ティアー表を作るパーティゲーム「みんなでダンダンティアー！」，Steam版を本日発売。主催者が購入すれば，ほかに最大111人が無料で参加できる",
+      "url": "https://www.4gamer.net/games/067/G106734/20261215040/",
+      "summary": "Qdanは本日，「みんなでダンダンティアー！」のSteam版を発売した。本作は，お題に沿って言葉や画像をS，A，Bなどのランクに分け，みんなで1枚のティアー表を作るパーティゲームだ。メインモードでは，仲間の答えを手がかりに，その人の画面にだけ表示されたランクを推理する。",
+      "source": "4Gamer",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-15T11:38:30",
+      "image_url": "https://www.4gamer.net/games/067/G106734/20261215040/SS/001.jpg",
+      "body_ja": "Qdanは本日（2026年12月15日），「みんなでダンダンティアー！」のSteam版を発売した。通常価格は700円（税込）だが，発売記念のセール中は10％オフの630円（税込）で購入できる。\n本作は，お題に沿って言葉や画像をS，A，Bなどのランクに分け，みんなで1枚のティアー表を作るパーティゲームだ。主催者がSteam版を購入すれば，ほかに最大111人が無料で参加できる。参加者は，主催者の画面に表示されたロビーコードをスマホやPCのブラウザで入力すればいい。\nメインモードでは，仲間の答えを手がかりに，その人の画面にだけ表示されたランクを推理する。回答者は，指定されたランクにふさわしいと思うものを1つ，言葉や画像で示す。\nたとえば，「深夜に食べると特に美味しいもの」というお題で，Bランクを指定された回答者が，ランクを伏せて「卵かけご飯」と答えたとしよう。ほかのプレイヤーが相談して「B」を選べば正解だ。推理が外れても，「卵かけご飯」はティアー表のBの欄に加わる。こうして表を埋めていき，設定"
+    },
+    {
+      "title": "Warner Released The Lord of the Rings: The Hunt for Gollum Trailer",
+      "url": "https://80.lv/articles/warner-released-the-lord-of-the-rings-the-hunt-for-gollum-trailer/",
+      "summary": "<p>Jamie Dornan looks brilliant as Aragorn.</p>",
+      "source": "80 Level",
+      "icon": "🔥",
+      "lang": "en",
+      "published": "2026-12-15T11:12:00",
+      "image_url": "https://cdn.80.lv/api/upload/post/42632/images/6b2120a515676/cover_800x800.jpg"
+    },
+    {
+      "title": "「圧倒的に好評」の砲撃支援シミュレーション「IRON NEST」，北アフリカを舞台にした新たな拡張コンテンツを発表。2027年3月に配信予定",
+      "url": "https://www.4gamer.net/games/017/G101791/20261215038/",
+      "summary": "インディー開発者のNickTalmers氏とDominikLatos氏は本日，砲撃支援シミュレーション「IRONNEST:HeavyTurretSimulator」の拡張コンテンツ「NorthAfricanCampaign」を発表した。2027年3月に配信予定で，北アフリカを舞台に全10ミッションが展開される。コンソール版との同時発売も目指しているという。",
+      "source": "4Gamer",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-15T11:04:01",
+      "image_url": "https://www.4gamer.net/games/017/G101791/20261215038/SS/002.png",
+      "body_ja": "インディー開発者のNick Talmers氏とDominik Latos氏は本日（2026年12月15日），両氏が手掛ける「IRON NEST: Heavy Turret Simulator」（PC）の新たな拡張コンテンツ「North African Campaign」を発表した。2027年3月に配信予定だ。\n本作は，2026年8月7日に発売された砲撃支援シミュレーションゲームだ。現時点でSteamには約1万7900件のユーザーレビューが寄せられており，そのうち97％が肯定的で，「圧倒的に好評」の評価を獲得している。\n舞台は1920年代後半，架空のスペインだ。プレイヤーは5000トン級巨大砲塔のオペレーターとなり，最高司令部の命令に従って支援砲撃を行う。一人称視点で描かれた砲塔内部で，さまざまな機器のダイヤルやレバーを一つずつ手動で操作するのが特徴だ。\n今回発表された「North African Campaign」では，舞台がスペインから北アフリカへと移る。プレイヤーは，ジブラルタル海峡"
+    },
+    {
+      "title": "ゲームに映画スターや芸能人って必要？：#513 しゃべりすぎGAMER",
+      "url": "https://jp.ign.com/gamer-1/84818/513-gamer",
+      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/screenshot/default/513_fujg.640.png\" vspace=\"5\" width=\"120\" />\n『ウィッチャー4』におけるレディー・ガガの出演が発表された。これをきっかけに、ゲームにおける映画スターやアーティストなどの有名人の登場についてどう思うか語り合った。",
+      "source": "IGN Japan",
+      "icon": "⚔️",
+      "lang": "ja",
+      "published": "2026-12-15T11:00:34",
+      "image_url": "https://sm.ign.com/ign_jp/screenshot/default/513_fujg.png"
+    },
+    {
+      "title": "ゲームに映画スターや芸能人って必要？：#513 しゃべりすぎGAMER",
+      "url": "https://jp.ign.com/shaberisugi-gamer/84815/513-gamer",
+      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/screenshot/default/podcast-logo-2025_3dxk.640.jpg\" vspace=\"5\" width=\"120\" />\n『ウィッチャー4』におけるレディー・ガガの出演が発表された。これをきっかけに、ゲームにおける映画スターやアーティストなどの有名人の登場についてどう思うか語り合った。",
+      "source": "IGN Japan",
+      "icon": "⚔️",
+      "lang": "ja",
+      "published": "2026-12-15T11:00:32",
+      "image_url": "https://sm.ign.com/ign_jp/screenshot/default/podcast-logo-2025_3dxk.jpg"
+    },
+    {
+      "title": "公式情報番組「日本一ソフトウェア UNTITLED//Lite」，12月17日20：00から配信。発表済み作品の続報や，アプデ＆DLC情報などが紹介される",
+      "url": "https://www.4gamer.net/games/999/G999905/20261212010/",
+      "summary": "日本一ソフトウェアは本日（2026年12月15日），情報番組「日本一ソフトウェアUNTITLED//Lite」を，公式YouTubeチャンネル「日本一チャンネル」で12月17日20：00から配信すると発表した。発表済みタイトルの続報が中心となり，大型アップデートやDLCの情報，最新PVなどが紹介される予定だ。",
+      "source": "4Gamer",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-15T11:00:00",
+      "image_url": "https://www.4gamer.net/games/999/G999905/20261212010/SS/001.jpg",
+      "body_ja": "日本一ソフトウェアは本日（2026年12月15日），情報番組「日本一ソフトウェア UNTITLED//Lite」を，公式YouTubeチャンネル「日本一チャンネル」で12月17日20：00から配信すると発表した。\n| 「日本一ソフトウェア UNTITLED//Lite」 配信概要 |  | \n|---|---|\n| 配信日 | 2026年12月17日（木）20：00〜 | \n| 配信チャンネル | YouTube公式チャンネル：日本一チャンネル URL：https://nippon1.jp/s/?zYkE5ETh | \n| 配信内容 | ・ゲーム紹介 ・セール情報など | \n| 公式ハッシュタグ | #日本一UNTITLED | \n番組の中心となるのは，発表済みタイトルの続報だ。大型アップデートやDLCの情報，最新PVのほか，セール情報も紹介されるとのことなので，期待しておこう。"
+    },
+    {
+      "title": "鬼殺隊と鬼に分かれて戦う「鬼滅の刃 血風剣戟モバイル」，2027年春に配信。ゲームの概要や事前登録など最新情報も公開に",
+      "url": "https://www.4gamer.net/games/067/G106732/20261215034/",
+      "summary": "アニプレックスは2026年12月15日，アニメ「鬼滅の刃」として初のスマホ向けゲームアプリ「鬼滅の刃血風剣戟モバイル」を来春配信すると発表した。今回の情報解禁に伴い，ゲームの概要や「クローズドネットワークテスト」の開催，事前登録なども明らかにされた。",
+      "source": "4Gamer",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-15T10:45:00",
+      "image_url": "https://www.4gamer.net/games/067/G106732/20261215034/SS/002.jpg",
+      "body_ja": "アニプレックスは本日（2026年12月15日），スマートフォンアプリ「鬼滅の刃 血風剣戟モバイル」（iOS / Android）を来春配信すると発表した。\n本作は，アニメ「鬼滅の刃」として初のスマホ向けゲームアプリだ。ジャンルは血風剣戟アクションで，基本プレイ無料（一部有料アイテムあり）で提供される。\nゲームモードには，さまざまな条件を達成して報酬の獲得を目指す「任務」，鬼殺隊側と鬼側に分かれて4人対1人で戦う「対人戦」，自身のアバターを設定し，ほかのプレイヤーや，「鬼滅の刃」のキャラクターのねじまき人形と交流できる「広場」などが用意される。プロモーションムービーも公開されたので掲載しよう。\nさらに，アプリの配信に先駆けて，「クローズドネットワークテスト」が2027年1月14日から17日まで実施されることも決定した。これは，テスターが同時にアクセスした際のサーバー負荷や通信の安定性の確認などを目的としたものだ。参加申し込みの受付は，後日特設サイトでスタートする。\nまた，事前登録の受付がA"
+    },
+    {
+      "title": "「STRANGER THAN HEAVEN」，城田 優さんらキャスト陣のインタビュー映像第1弾を公開",
+      "url": "https://www.4gamer.net/games/865/G086590/20261215035/",
       "summary": "",
       "source": "4Gamer",
       "icon": "🇯🇵",
       "lang": "ja",
-      "published": "2026-12-14T09:25:52",
-      "image_url": "https://www.4gamer.net/games/476/G047609/20261214028/SS/001.jpg",
-      "body_ja": "| プロジェクトセカイ カラフルステージ！ feat. 初音ミク プロジェクトセカイ カラフルステージ！ feat. 初音ミク |  |  |  | \n| 配信元 | セガ | 配信日 | 2026/12/14 | \n＜以下，メーカー発表文の内容をそのまま掲載しています＞\n「ミューテーション」をリズムゲーム楽曲として追加！\n株式会社セガ（本社：東京都品川区、代表取締役 社長執行役員COO：内海州史）と株式会社Colorful Palette（本社：東京都目黒区、代表取締役社長：近藤裕一郎）は、iOS/Android向けリズム&アドベンチャー『プロジェクトセカイ カラフルステージ！ feat. 初音ミク（以下、プロジェクトセカイ）』について、2026年12月14日（月）より、新たに「ミューテーション」（作詞・作曲：もくろ）をリズムゲーム楽曲に追加いたしました。\n本楽曲は、「一緒に作ろう！第36回楽曲コンテストプロセカNEXT」の採用作品です。\n「音楽ショップ」で「ミュージックカード」と交換"
+      "published": "2026-12-15T10:35:01",
+      "image_url": "https://www.4gamer.net/games/865/G086590/20261215035/SS/002.jpg",
+      "body_ja": "| STRANGER THAN HEAVEN STRANGER THAN HEAVEN STRANGER THAN HEAVEN |  |  |  | \n| 配信元 | セガ | 配信日 | 2026/12/15 | \n＜以下，メーカー発表文の内容をそのまま掲載しています＞\n株式会社セガは、2027年1月15日（金）発売予定の『STRANGER THAN HEAVEN』について、出演キャスト陣のインタビュー映像・第一弾をYouTubeにて公開しました。\n第一弾では、主人公・大東真役の城田優さんをはじめ、松本タエ役の穂志もえかさん、八島平吾役の大塚明夫さん、岩木源造役および畑岡正役の宇梶剛士さんが登場します。\nインタビューでは、出演発表時の反響や出演オファー時の気持ち、『STRANGER THAN HEAVEN』ならではの魅力などを語っていただきました。さらに、本作を楽しみにしている皆さんへのメッセージもお届けします。ぜひご覧ください。\n城田優（大東真役）インタビュー映像\nhttps://"
     },
     {
-      "title": "「異世界のんびり農家 ドリーミーライフ」，サービス開始日が12月17日に決定",
-      "url": "https://www.4gamer.net/games/939/G093966/20261214027/",
+      "title": "スマホ向けマージパズル「初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge」，本日リリース。星々の「オト」を取り戻す旅へ",
+      "url": "https://www.4gamer.net/games/026/G102652/20261215028/",
+      "summary": "クリプトン・フューチャー・メディアは本日，スマートフォンアプリ「初音ミクぐらふぃコレクションなぞの音楽すい星Re:Merge」をリリースした。本作は，初音ミクたちが星々を巡るマージパズルだ。プレイヤーは盤面で同じ絵柄のピースを重ね，惑星の住人が欲しがるアイテムを作っていく。",
+      "source": "4Gamer",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-15T10:23:41",
+      "image_url": "https://www.4gamer.net/games/026/G102652/20261215028/SS/001.jpg",
+      "body_ja": "クリプトン・フューチャー・メディアは本日（2026年12月15日），スマートフォンアプリ「初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge」（iOS / Android）をリリースした。\n本作は，初音ミクたちが星々を巡るマージパズルだ。突然現れた「なぞのすい星」の影響で，さまざまな惑星の「オト」が壊れてしまった。初音ミク，鏡音リン，鏡音レン，巡音ルカ，MEIKO，KAITOの6人は「オト」を取り戻すため，不思議な仲間「メロピィ」とともに宇宙へ旅立つ。\nプレイヤーは盤面で同じ絵柄のピースを重ね，惑星の住人が欲しがるアイテムを作っていく。パズルで獲得した「カードパック」を開けると，初音ミクたちのイラストカードが手に入る。\nまた，パズルを進めると，惑星ごとに異なるテーマソングが少しずつ本来の形に戻っていくという。「はじまりの惑星」では，のぼる↑氏が書き下ろした本作のメインテーマ「Mystery」が流れる。"
+    },
+    {
+      "title": "『ARMORED CORE PRISONER’S VIGIL』ファーストスクリーンショット",
+      "url": "https://jp.ign.com/armored-core-prisoners-vigil/84813/armored-core-prisoners-vigil",
+      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/gallery/a/armored-co/armored-core-prisoners-vigil-first-screenshots_9qa4.640.jpg\" vspace=\"5\" width=\"120\" />",
+      "source": "IGN Japan",
+      "icon": "⚔️",
+      "lang": "ja",
+      "published": "2026-12-15T10:23:38",
+      "image_url": "https://sm.ign.com/ign_jp/gallery/a/armored-co/armored-core-prisoners-vigil-first-screenshots_9qa4.jpg"
+    },
+    {
+      "title": "『ARMORED CORE PRISONER'S VIGIL』開発者インタビュー 新たな世界設定、武器、協力マルチプレイなどフロム・ソフトウェアが明かした最新作の全貌",
+      "url": "https://jp.ign.com/armored-core-prisoners-vigil/84812/armored-core-prisoners-vigil",
+      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/interview/a/armored-co/armored-core-prisoners-vigil-everything-fromsoftware-told-us_42mw.640.jpg\" vspace=\"5\" width=\"120\" />（人工）太陽を称えよ\n<p><a href=\"https://jp.ign.com/armored-core-prisoners-vigil/84775/2027the-game-awards-2026\">The G",
+      "source": "IGN Japan",
+      "icon": "⚔️",
+      "lang": "ja",
+      "published": "2026-12-15T10:23:38",
+      "image_url": "https://sm.ign.com/ign_jp/interview/a/armored-co/armored-core-prisoners-vigil-everything-fromsoftware-told-us_42mw.jpg"
+    },
+    {
+      "title": "「Moonlighter 2: The Endless Vault」，ショップ経営情報を公開",
+      "url": "https://www.4gamer.net/games/863/G086399/20261215031/",
       "summary": "",
       "source": "4Gamer",
       "icon": "🇯🇵",
       "lang": "ja",
-      "published": "2026-12-14T09:16:15",
-      "image_url": "https://www.4gamer.net/games/939/G093966/20261214027/SS/001.jpg",
-      "body_ja": "| 異世界のんびり農家 ドリーミーライフ |  |  |  | \n| 配信元 | CTW(G123) | 配信日 | 2026/12/14 | \n＜以下，メーカー発表文の内容をそのまま掲載しています＞\n12月17日より正式サービス開始！\nカウントダウンキャンペーン実施決定！\nCTW株式会社は、ゲームプラットフォームG123の新作ゲーム「異世界のんびり農家 ドリーミーライフ」のサービス開始日を2026年12月17日に決定しました。\n本作は、人気アニメ「異世界のんびり農家」を題材とした、異世界での農業や村づくりを楽しめるシミュレーションゲームです。プレイヤーは主人公・ヒラクとともに、作物の栽培や施設の建設を進めながら、個性豊かな仲間たちと村を発展させていきます。\n現在、正式サービス開始に向けて事前登録を受付中です。事前登録をしておくと、サービス開始情報をいち早く受け取ることができますので、ぜひこの機会にご登録ください。\n【事前登録方法】\n1.公式LINEの友だち追加で登録：https://p"
+      "published": "2026-12-15T10:16:34",
+      "image_url": "https://www.4gamer.net/games/863/G086399/20261215031/SS/002.png",
+      "body_ja": "| Moonlighter 2: The Endless Vault Moonlighter 2: The Endless Vault Moonlighter 2: The Endless Vault Moonlighter 2: The Endless Vault |  |  |  | \n| 配信元 | セガ | 配信日 | 2026/12/15 | \n＜以下，メーカー発表文の内容をそのまま掲載しています＞\n株式会社セガは、スペインの開発スタジオ・Digital Sun Gamesが開発する、アクションRPGと経営シミュレーション要素が融合した『Moonlighter 2: The Endless Vault（ムーンライター2：エンドレス・ヴォルト）』について、新たにショップ経営に関する情報を公開しました。\n『Moonlighter 2: The Endless Vault』公式サイト\nhttps://moonlighter2.sega.jp/\n『Moonlighter 2』は、昼はア"
     },
     {
-      "title": "Magic's Leaked Nauctis Commander Deck Includes a $200 Reprint",
-      "url": "https://www.polygon.com/magic-mtg-leaked-nauctis-commander-decks-jaws-reprint-spawn-of-kalekao/",
-      "summary": "One of the MTG Commander decks for the upcoming Nauctis set includes a Secret Lair-only card currently worth around $200.",
-      "source": "Polygon",
-      "icon": "🕹",
-      "lang": "en",
-      "published": "2026-12-14T09:13:42",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/7560755/jaws.jpg"
-    },
-    {
-      "title": "「ブルーイのハッピースナップ」，クリスマスイベントを1月6日まで開催",
-      "url": "https://www.4gamer.net/games/993/G099378/20261214025/",
-      "summary": "",
-      "source": "4Gamer",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-14T09:10:24",
-      "image_url": "https://www.4gamer.net/games/993/G099378/20261214025/SS/001.jpg",
-      "body_ja": "| ブルーイのハッピースナップ ブルーイのハッピースナップ ブルーイのハッピースナップ ブルーイのハッピースナップ ブルーイのハッピースナップ ブルーイのハッピースナップ ブルーイのハッピースナップ |  |  |  | \n| 配信元 | セガ | 配信日 | 2026/12/14 | \n＜以下，メーカー発表文の内容をそのまま掲載しています＞\n『ブルーイのハッピースナップ』\nクリスマスイベント開催中！\n株式会社セガは、Gameloft Brisbaneが手掛けるアドベンチャー『ブルーイのハッピースナップ』について、期間限定のクリスマスイベントを実施していることをお知らせいたします。\nイベントでは、ブルーイの家のデコレーションや限定クリスマス衣装など、この時期ならではの特別なコンテンツをお楽しみいただけます。すでに『ブルーイのハッピースナップ』をお持ちの方は、最新アップデートを適用するだけで本イベントを無料でプレイいただけます。イベント開催期間は2027年1月6日（水）までです。\nまた、本"
-    },
-    {
-      "title": "8 Perfect 'Peanuts' Comics That Made Snoopy and Woodstock a Christmas Tradition",
-      "url": "https://www.polygon.com/best-christmas-day-peanuts-comics-starring-snoopy-and-woodstock/",
-      "summary": "Throughout his 50-year on Peanuts, the most memorable Christmas Day comics always starred Snoopy and Woodstock.",
-      "source": "Polygon",
-      "icon": "🕹",
-      "lang": "en",
-      "published": "2026-12-14T09:01:17",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/vs-youtube-snoopypresents12daysofsnoopyofficialtrailerappletv-youtube-0-02.jpg"
-    },
-    {
-      "title": "Artists Showed How They Made Part 2 of the Adorable Animation About a Kind Wolf – Unloved 2",
-      "url": "https://80.lv/articles/artists-showed-how-they-made-part-2-of-the-adorable-animation-about-a-kind-wolf-unloved-2/",
-      "summary": "<p>French supermarket chain Intermarché released the new chapter of the wolf's adventures just before the Christmas holidays.</p>",
+      "title": "Commander Shepard Actor Mark Meer Didn't Finish Mass Effect 3 Because The Saves Were at BioWare",
+      "url": "https://80.lv/articles/commander-shepard-actor-mark-meer-didn-t-finish-mass-effect-3-because-the-saves-were-at-bioware/",
+      "summary": "<p>In a Reddit AMA, Meer also shared that he initially hoped to play a different character in the series.</p>",
       "source": "80 Level",
       "icon": "🔥",
       "lang": "en",
-      "published": "2026-12-14T08:42:00",
-      "image_url": "https://cdn.80.lv/api/upload/post/42605/images/6b1fabda7b52b/cover_800x800.jpg"
+      "published": "2026-12-15T10:14:00",
+      "image_url": "https://cdn.80.lv/api/upload/post/42630/images/6b2113044442c/cover_800x800.jpg"
     },
     {
-      "title": "「Intel Arc G3」シリーズ搭載の携帯型ゲームPC「Predator Atlas 8」が12月21日に国内発売",
-      "url": "https://www.4gamer.net/games/127/G012747/20261214022/",
-      "summary": "2026年12月14日，Acerは，携帯型ゲームPC「PredatorAtlas8」を12月21日に発売すると発表した。SoCに，Intelの「IntelArcG3」シリーズを採用するのが見どころだ。",
-      "source": "4Gamer",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-14T08:16:24",
-      "image_url": "https://www.4gamer.net/games/127/G012747/20261214022/SS/001.jpg",
-      "body_ja": "2026年12月14日，Acerの日本法人である日本エイサーは，ゲーマー向け製品ブランド「Predator」の携帯型ゲームPC「Predator Atlas 8」を12月21日に国内発売すると発表した。\nSoC（System on a Chip）に，Intelの「Intel Arc G3」シリーズを採用するのが見どころだ。\n| Predator Atlas 8 | \n|---|\nスペックが異なる3モデルをラインナップしており，いずれもすでに予約の受付が始まっている。Amazon.co.jpにおける税込価格は以下のとおり。\n- PA08-I51-A76Y（型番），SoC：Intel Arc G3，メインメモリ容量：16GB，内蔵ストレージ容量：512GB，19万9800円\n- PA08-I51-A74Y（型番），SoC：Intel Arc G3，メインメモリ容量：24GB，内蔵ストレージ容量：512GB，専用ケース付属，24万9800円\n- PA08-I51-A94Z（型番），SoC：In"
-    },
-    {
-      "title": "リメイク版「BioShock」では20年前にできなかった要素もすべて実現。シリーズの今後について語るメッセージ動画が公開に",
-      "url": "https://www.4gamer.net/games/067/G106715/20261214021/",
-      "summary": "2Kは2026年12月12日，動画「AmessagetoBioShockfans.」を公開した。動画には，最新作「BioShockMementoMori」や，2028年に発売予定のリメイク版「BioShock」のスタッフが出演し，シリーズの今後について語っている。",
-      "source": "4Gamer",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-14T08:06:42",
-      "image_url": "https://www.4gamer.net/games/067/G106715/20261214021/SS/001.jpg",
-      "body_ja": "2Kは2026年12月12日，ホラーFPS「BioShock」シリーズの今後について語る動画「A message to BioShock fans.」を公開した。\n動画には，先日発表された最新作「BioShock Memento Mori」の開発を手掛けるLightkeeperの責任者であり，「BioShock」シリーズ全般を統括するRod Fergusson氏，「BioShock Memento Mori」のクリエイティブディレクターであるJonathan 'Jono' Pelling氏，リメイク版「BioShock」のアートディレクターであるLaura Davila氏が出演している。\n動画によると，「BioShock Memento Mori」の発売時期は未定で，リメイク版「BioShock」が先行してリリースされる予定だという。なお，リメイク版についての続報は，シリーズ20周年となる2028年8月ごろに発表される予定だ。\nリメイク版「BioShock」は，初代「BioShock」の"
-    },
-    {
-      "title": "「Escape from Tarkov」，サーバーメンテナンスを無期限に延長。当初は約6時間の予定だったが，追加の対策が必要に",
-      "url": "https://www.4gamer.net/games/375/G037564/20261214020/",
-      "summary": "BattlestateGamesは本日，「EscapefromTarkov」のサーバーメンテナンスを無期限に延長すると発表した。サービス再開後の安定した動作を確保するため，追加の対策が必要になったという。",
-      "source": "4Gamer",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-14T07:47:50",
-      "image_url": "https://www.4gamer.net/games/375/G037564/20261214020/SS/002.jpg",
-      "body_ja": "Battlestate Gamesは本日（2026年12月14日），PC向け脱出シューター「Escape from Tarkov」のサーバーメンテナンスを無期限に延長すると発表した。\n同社は日本時間の本日2：02に，技術的なメンテナンスを実施するため，サーバーを一時停止すると告知した。当初は約6時間で終了する予定だったが，同日6：28にメンテナンスの無期限延長を発表した。海外コミュニティでは，長くプレイしてきたユーザーからも異例の対応だという声が上がっており，さまざまな推測が飛び交っている。\nDear Players!\nWe would like to inform you that maintenance on the Escape from Tarkov servers has been extended indefinitely. During the maintenance, it became necessary to implement additional measures"
-    },
-    {
-      "title": "「バニーガーデン」の緊急生放送を12月17日20：00に配信。花奈役の星谷美緒さん，英梨紗役の首藤志奈さんが出演し，新情報を発表",
-      "url": "https://www.4gamer.net/games/767/G076707/20261214019/",
-      "summary": "qureateは本日，恋愛アドベンチャーゲーム「バニーガーデン」の公式生放送「生バニーガーデン緊急で配信枠を取りました〜集まれお紳士〜」を12月17日20：00から配信すると発表した。花奈役の星谷美緒さんと英梨紗役の首藤志奈さんが出演し，特別な発表も行われる予定だ。",
-      "source": "4Gamer",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-14T07:25:23",
-      "image_url": "https://www.4gamer.net/games/767/G076707/20261214019/SS/001.png",
-      "body_ja": "タイトル/ワード名\nタイトル/ワード名\nメディアパートナー\nニュース\n編集部：簗島\nキーワード\n【今週のモチベ】「白銀の城」が正式リリースされる 2026年12月14日〜12月20日\n料理を盛り付け，器を選んで食卓を彩ろう。「Food Stylist - デザインゲーム+」（今日から始めろApple Arcade #92）\nAccess Accepted第882回：AIによる模倣作品の台頭で変わるゲームの売り込み方\n4Gamerの1週間を振り返る「Weekly 4Gamer」，2026年12月7日〜12月13日\nゲーマーにとって今の「iPhone Duo」はどうなの？ デイリーの同時進行には便利だが，大画面の活用は物足りない\nNVIDIA独自SoC「RTX Spark」のゲームにおける実力は？ ASUSのノートPC「ProArt P16」で検証してみた\nムダ毛，焼いてますか？ 意外と現代の脱毛事情を抉ってくる，ワンオペ地獄から悪徳経営まで味わえる「脱毛サロンシミュレーター」［レビュー］"
-    },
-    {
-      "title": "5×5の盤面にカードを置き，ポーカーの役で敵を迎え撃つタワーディフェンス「Ante Coven: Poker Defense」，Steamで体験版を公開",
-      "url": "https://www.4gamer.net/games/067/G106700/20261214014/",
-      "summary": "KenChan氏は2026年12月12日，PC用ソフト「AnteCoven:PokerDefense」の体験版をSteamで公開した。本作は，カードを引いて5×5の盤面に置き，ポーカーの役で敵を迎え撃つタワーディフェンスゲームだ。",
-      "source": "4Gamer",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-14T06:23:33",
-      "image_url": "https://www.4gamer.net/games/067/G106700/20261214014/SS/004.jpg",
-      "body_ja": "KenChan氏は2026年12月12日，PC用ソフト「Ante Coven: Poker Defense」の体験版をSteamで公開した。\n本作は，カードを引いて5×5の盤面に置き，ポーカーの役で敵を迎え撃つタワーディフェンスゲームだ。\n普通のポーカーと違って盤面が5×5のため，1枚のカードが2つの役に関わることがある。\nたとえば，横一列に「10」「J」「空きマス」「K」「A」が並んでいるとき，空きマスと同じ縦列に「Q」が1枚あるとする。空きマスにもう1枚「Q」を置くと，横のストレートと縦のワンペアが同時に成立し，置いた「Q」には2つの役の効果が重なって適用される。\n体験版では，最初のマップと，ショップでの強化の一部をプレイできる。"
-    },
-    {
-      "title": "GTA 6 Is N「GTA6」は「GTA5」とはまったくの別物だ――だからこそ最高に面白い",
-      "url": "https://jp.ign.com/grand-theft-auto-vi/84785/gta-6-is-ngta6gta5othing-like-gta-5-and-i-love-it-for-that",
-      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/feature/g/gta-6-is-n/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that_kcxb.640.jpg\" vspace=\"5\" width=\"120\" />ロックスターは再び成功の方程式を書き換えた。そしてそれは、間違いなく良い方向への変化だ。\n<p><strong>本稿はライターのティム・ブリンクホフによるオピニオン記事である。IGNのオピニオンコラムでは、ライター自身の経験や調査に基づき、",
-      "source": "IGN Japan",
-      "icon": "⚔️",
-      "lang": "ja",
-      "published": "2026-12-14T05:59:43",
-      "image_url": "https://sm.ign.com/ign_jp/feature/g/gta-6-is-n/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that_kcxb.jpg"
-    },
-    {
-      "title": "GOTYを獲得した「GTA6」のさらなる伸びしろ──それは有能で空虚な存在「ジェイソン」にある",
-      "url": "https://jp.ign.com/grand-theft-auto-vi/84783/gotygta6",
-      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/screenshot/default/01_x8vc.640.jpg\" vspace=\"5\" width=\"120\" />優秀で黙々と仕事をこなす空虚でよくわからない男、ジェイソン\n<p>The Game Awardで『グランド・セフト・オートVI』（以下、GTA6）がゲーム・オブ・ザ・イヤーを獲得した。素晴らしいと同時に容易に想像できた結果で、かつこの作品はそうなるのも必然といえるほど作り込まれている。</p> <p>しかし、ゲーム・オブ・ザ・イヤーを獲得",
-      "source": "IGN Japan",
-      "icon": "⚔️",
-      "lang": "ja",
-      "published": "2026-12-14T03:58:55",
-      "image_url": "https://sm.ign.com/ign_jp/screenshot/default/01_x8vc.jpg"
-    },
-    {
-      "title": "Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027",
-      "url": "https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027/",
-      "summary": "Rainbow Six Mobile is shutting down in 2027, Ubisoft announced just months after the Android and iOS R6 game officially launched.",
-      "source": "Polygon",
-      "icon": "🕹",
-      "lang": "en",
-      "published": "2026-12-14T03:23:16",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg"
-    },
-    {
-      "title": "Star Wars Officially Bringing Back Ezra and Thrawn for New 2027 Release",
-      "url": "https://www.polygon.com/star-wars-ahsoka-escape-from-thrawn-2027/",
-      "summary": "Star Wars to tell Ezra's story during Ahsoka season 1 in new comic Escape From Thrawn coming in 2027",
-      "source": "Polygon",
-      "icon": "🕹",
-      "lang": "en",
-      "published": "2026-12-14T03:11:17",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21852109/thrawn_treason_interview_tall.jpg"
-    },
-    {
-      "title": "Cyberpunk 2077 Is Getting an Official Sci-fi Movie Adaptation",
-      "url": "https://www.polygon.com/cyberpunk-2077-movie-adaptation-paramount-cd-projekt-red/",
-      "summary": "CD Projekt Red and Paramount Pictures are making a Cyberpunk 2077 live-action movie with Transformers producer on board.",
-      "source": "Polygon",
-      "icon": "🕹",
-      "lang": "en",
-      "published": "2026-12-14T02:35:17",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22233661/Cyberpunk2077.jpg"
-    },
-    {
-      "title": "Pokémon Horizons Officially Returns to Netflix in 2027",
-      "url": "https://www.polygon.com/pokemon-horizons-season-4-netflix-2027-release-date/",
-      "summary": "The Pokémon anime Pokémon Horizons officially returns with season 4 on Netflix in February 2027 ahead of Pokémon Winds and Waves.",
-      "source": "Polygon",
-      "icon": "🕹",
-      "lang": "en",
-      "published": "2026-12-14T02:05:17",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25119859/Pokemon_Horizons_The_Series_Key_Art_Vertical.jpg"
-    },
-    {
-      "title": "5 Sci-Fi Book Trilogies Where Every Entry Is Perfect",
-      "url": "https://www.polygon.com/sci-fi-book-perfect-trilogies/",
-      "summary": "Not all sci-fi trilogies are made equal, as some are impeccable from start to finish.",
-      "source": "Polygon",
-      "icon": "🕹",
-      "lang": "en",
-      "published": "2026-12-14T01:08:17",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/aaaaqsvwbmutuyygxfebvcswpskx9vscutyezcvln4bmjy5p2d4pwu51_oflom3na20dbxxonxrs7ee9kr-qdczlqzr0ize-yjcjafijzt4_yyl15aopiprohh05jfdl7plobqbnyjhxiyqv8fy8qlhtl9dn.jpg"
-    },
-    {
-      "title": "10 X-Men Movie Scenes That Are 10/10 Masterpieces",
-      "url": "https://www.polygon.com/best-x-men-franchise-movie-scenes/",
-      "summary": "From Quicksilver's incredible rescues to Magneto's brutal revenge, these X-Men movie scenes are superhero cinema at its best.",
-      "source": "Polygon",
-      "icon": "🕹",
-      "lang": "en",
-      "published": "2026-12-14T01:01:17",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/08/maxresdefault.jpg"
-    },
-    {
-      "title": "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer",
-      "url": "https://www.polygon.com/fortnite-avengers-doomsday-trailer/",
-      "summary": "Fortnite reveals exclusive sneak peek at Avengers: Doomsday ahead of new in-game crossover event with Marvel.",
-      "source": "Polygon",
-      "icon": "🕹",
-      "lang": "en",
-      "published": "2026-12-13T22:07:36",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday.jpg"
-    },
-    {
-      "title": "28 Years Later, The X-Files’ Best Christmas Episode Is Still a Perfect Ghost Story",
-      "url": "https://www.polygon.com/x-files-how-the-ghosts-stole-christmas-special-28th-anniversary/",
-      "summary": "Revisit The X-Files’ “How the Ghosts Stole Christmas,” a holiday ghost story starring Lily Tomlin and Ed Asner.",
-      "source": "Polygon",
-      "icon": "🕹",
-      "lang": "en",
-      "published": "2026-12-13T21:00:17",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/xfiles-how-the-ghost.jpg"
-    },
-    {
-      "title": "【コラム】『Springs, Eternal』、『Gone Home』作者が描く失意の温泉旅行。プレイヤーは作者と作品をどこまで切り離すべきなのか？",
-      "url": "https://jp.ign.com/games/84781/springs-eternalgone-home",
-      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/screenshot/default/image10_8mep.640.jpg\" vspace=\"5\" width=\"120\" />作者と作品をわかつもの\n<p>『Springs, Eternal』は「人里離れた温泉保養施設」を訪ねた主人公が、あちこちに湧いている温泉に浸かることで失った恋人を想い、瞑想し、出くわした個性豊かな温泉客たちと対話を重ねていく探索型ウォーキングシミュレーターである。</p> <p>……と概要を聞いても、「何それ？」と訝しがる人もい",
-      "source": "IGN Japan",
-      "icon": "⚔️",
-      "lang": "ja",
-      "published": "2026-12-13T09:21:55",
-      "image_url": "https://sm.ign.com/ign_jp/screenshot/default/image10_8mep.jpg"
-    },
-    {
-      "title": "『白銀の城』は12月14日リリースへ。開発チームが語る探偵体験へのこだわりと、ヨコオタロウとの対談など日本独自の展開",
-      "url": "https://jp.ign.com/android/84780/1214",
-      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/screenshot/default/02_3jcf.640.png\" vspace=\"5\" width=\"120\" />42日周期の大型アップデートを計画。国内でも多数のリアルイベントやコラボレーションを実施\n<p>ヴィクトリア朝をモチーフとした都市を舞台に、探偵として事件を解き明かすミステリーアクションRPG『白銀の城』が、2026年12月14日にリリースされる。</p> <p>筆者は12月1日に開催された本作の試遊会に参加し、ゲームを体験するとともに、",
-      "source": "IGN Japan",
-      "icon": "⚔️",
-      "lang": "ja",
-      "published": "2026-12-13T01:00:30",
-      "image_url": "https://sm.ign.com/ign_jp/screenshot/default/02_3jcf.png"
-    },
-    {
-      "title": "Recreating Chinese Residential Architecture With Houdini & Unreal Engine 5",
-      "url": "https://80.lv/articles/recreating-chinese-residential-architecture-with-houdini-unreal-engine-5/",
-      "summary": "<p>Learn how Andrea Riccardi approached his ambitious project.</p>",
+      "title": "Unity 7 Beta Is Here",
+      "url": "https://80.lv/articles/unity-7-beta-is-here/",
+      "summary": "<p>CoreCLR support is the main highlight of this release, but there's plenty more packed into it.</p>",
       "source": "80 Level",
       "icon": "🔥",
       "lang": "en",
-      "published": "2026-12-12T14:00:00",
-      "image_url": "https://cdn.80.lv/api/upload/post/42569/images/6b1ab57daa2d4/cover_800x800.jpg"
+      "published": "2026-12-15T10:02:00",
+      "image_url": "https://cdn.80.lv/api/upload/post/42629/images/6b21101adb8db/cover_800x800.jpg"
     },
     {
-      "title": "This Local Co-Op Game Challenges You To Draw Platforms In Real-Time",
-      "url": "https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time/",
-      "summary": "<p>Work together to reach the exit in Linebound.</p>",
+      "title": "3COINS，12月19日発売予定の新作ボードゲーム全16種の発売を中止。既存作品との類似性の指摘を受けて",
+      "url": "https://www.4gamer.net/games/991/G999106/20261215029/",
+      "summary": "パルは本日（2026年12月15日），雑貨ブランド「3COINS」の新作ボードゲームシリーズ全16種の発売中止を発表した。",
+      "source": "4Gamer",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-15T09:56:05",
+      "image_url": "https://www.4gamer.net/games/991/G999106/20261215029/SS/001.jpg",
+      "body_ja": "パルは本日（2026年12月15日），雑貨ブランド「3COINS」（スリーコインズ）の新作ボードゲームシリーズ全16種の発売中止を発表した。\nこのシリーズは，12月19日に全国の3COINS店舗と公式通販サイトで発売される予定だった。\n新作ボード ゲーム商品の発売中止に関するお詫びとお知らせ\n2026年12月19日(土)より全国の3COINS店舗および公式通販サイトにて発売を予定しておりました新作ボードゲームシリーズにつきまして、お客様および関係者の皆様より、既存のボードゲーム作品との類似性に関するご指摘をいただいております。\n事態を重く受け止め、社内にて緊急の事実確認を行いました結果、商品の企画?選定プロセスにおける既存作品の考案者様、クリエイターの皆様への配慮が不十分であったと判断し、ご指摘の有無にかかわらず、新作ボードゲームシリーズ全商品の発売を中止することを決定いたしました。\n詳細はニュースページにてご確認いただきますようお願いいたします。\nhttps://t.co/zTNKZK"
+    },
+    {
+      "title": "Check Out This Unreal Engine Plug-In That Adds Real-Time Eye Reflections to MetaHumans",
+      "url": "https://80.lv/articles/check-out-this-unreal-engine-plug-in-that-adds-real-time-eye-reflections-to-metahumans/",
+      "summary": "<p>Ezio EyeCast adds live corneal reflections to MetaHuman characters and lets artists control what their eyes reflect.</p>",
       "source": "80 Level",
       "icon": "🔥",
       "lang": "en",
-      "published": "2026-12-12T13:00:00",
-      "image_url": "https://cdn.80.lv/api/upload/post/42568/images/6b1aa43a1ad41/cover_800x800.jpg"
+      "published": "2026-12-15T09:42:00",
+      "image_url": "https://cdn.80.lv/api/upload/post/42628/images/6b210b6879430/cover_800x800.jpg"
     },
     {
-      "title": "Wii発売から20年、今なお任天堂にとってもっとも重要なゲーム機",
-      "url": "https://jp.ign.com/games/84616/wii20",
-      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/feature/2/20-years-l/20-years-later-the-wii-remains-nintendos-most-important-cons_3cdz.640.jpg\" vspace=\"5\" width=\"120\" />ゲーム業界を動かした革新者\n<p><strong>本記事は、ライターのライアン・ガウルによるオピニオン記事だ。IGNのオピニオン記事では、執筆者個人の見解を示すものであり、それぞれの経験や調査をもとに、ビデオゲームの魅力",
+      "title": "レグザの43V型4K液晶テレビ「43E770S」がAmazonにて28%オフでタイムセール中",
+      "url": "https://jp.ign.com/gaming-device/84806/43v4k43e770samazon28",
+      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/screenshot/default/1_1p45.640.png\" vspace=\"5\" width=\"120\" />新開発Mini LEDパネルとレグザエンジンZR搭載で鮮やかな映像\n<p><a href=\"https://www.amazon.co.jp/dp/B0HPFS9Z85?tag=zdintlignjp-22&amp;ascsubtag=c%7C84806\" rel=\"noopener\" target=\"_blank\">レグザの43V型4K液",
       "source": "IGN Japan",
       "icon": "⚔️",
       "lang": "ja",
-      "published": "2026-12-12T03:00:33",
-      "image_url": "https://sm.ign.com/ign_jp/feature/2/20-years-l/20-years-later-the-wii-remains-nintendos-most-important-cons_3cdz.jpg"
+      "published": "2026-12-15T09:23:16",
+      "image_url": "https://sm.ign.com/ign_jp/screenshot/default/1_1p45.png"
+    },
+    {
+      "title": "『ファイナルファンタジーVII リベレーション』のPC版動作環境が公開 容量はGTA6を上回る250GB",
+      "url": "https://jp.ign.com/final-fantasy-vii-remake-part-3/84816/vii-pc-gta6250gb",
+      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/news/a/at-250gb-f/at-250gb-final-fantasy-7-revelation-is-bigger-than-gta-6-pc_szs4.640.jpg\" vspace=\"5\" width=\"120\" />ストレージの空き容量を確保しておこう\n<p>『ファイナルファンタジーVII リベレーション』は、リメイク3部作で初めて、PC版がコンソール版と同日に発売される作品となる。動作環境はかなり控えめだが、プレイするには大容量のストレー",
+      "source": "IGN Japan",
+      "icon": "⚔️",
+      "lang": "ja",
+      "published": "2026-12-15T05:53:41",
+      "image_url": "https://sm.ign.com/ign_jp/news/a/at-250gb-f/at-250gb-final-fantasy-7-revelation-is-bigger-than-gta-6-pc_szs4.jpg"
+    },
+    {
+      "title": "ソクラテスがバスケコートでラップしたりするリズムゲーム『ドタバタホテル』、2027年1月21日にSwitch/PCで配信決定【PR】",
+      "url": "https://jp.ign.com/games/84807/2027121switchpcpr",
+      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/screenshot/default/vlcsnap-2026-12-15-12h00m00s423_a5tm.640.jpg\" vspace=\"5\" width=\"120\" />一足先にSteamで配信中の体験版がSwtichteamでは体験版が配信中、Switchでも後日配信予定\n<p>ワンボタンで楽しめるリズムゲーム『ドタバタホテル』が、2027年1月21日に<a href=\"https://store-jp.nintendo.com/item/sof",
+      "source": "IGN Japan",
+      "icon": "⚔️",
+      "lang": "ja",
+      "published": "2026-12-15T03:02:46",
+      "image_url": "https://sm.ign.com/ign_jp/screenshot/default/vlcsnap-2026-12-15-12h00m00s423_a5tm.jpg"
+    },
+    {
+      "title": "Xiaomiの24インチゲーミングモニター「G24i」がAmazonにて20%オフでセール中",
+      "url": "https://jp.ign.com/gaming-device/84778/xiaomi24g24iamazon20",
+      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/screenshot/default/1_tjrd.640.png\" vspace=\"5\" width=\"120\" />リフレッシュレート200Hz・応答速度1ms対応のFast IPS搭載\n<p><a href=\"https://www.amazon.co.jp/dp/B0FY16MSY8/?tag=zdintlignjp-22&amp;ascsubtag=c%7C84778\" rel=\"noopener\" target=\"_blank\">Xiaomiの2",
+      "source": "IGN Japan",
+      "icon": "⚔️",
+      "lang": "ja",
+      "published": "2026-12-15T02:39:10",
+      "image_url": "https://sm.ign.com/ign_jp/screenshot/default/1_tjrd.png"
+    },
+    {
+      "title": "FF7 Revelation PC Specs Confirm It's Bigger Than GTA 6 (In Storage) - IGN Daily Fix",
+      "url": "https://jp.ign.com/the-witcher-4-polaris/84817/ff7-revelation-pc-specs-confirm-its-bigger-than-gta-6-in-storage-ign-daily-fix",
+      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/video/f/ff7-revela/ff7-revelation-pc-specs-confirm-its-bigger-than-gta-6-in-sto_22uk.640.jpg\" vspace=\"5\" width=\"120\" />In today&#x27;s Daily Fix:Final Fantasy 7 Revelation&#x27;s PC specs have been revealed, and they&#x27;re pretty",
+      "source": "IGN Japan",
+      "icon": "⚔️",
+      "lang": "ja",
+      "published": "2026-12-14T22:15:01",
+      "image_url": "https://sm.ign.com/ign_jp/video/f/ff7-revela/ff7-revelation-pc-specs-confirm-its-bigger-than-gta-6-in-sto_22uk.jpg"
+    },
+    {
+      "title": "Power Rangers: Battle for the Grid developer nWay is shutting down",
+      "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
+      "summary": "Shortly after announcing it is delisting its two Power Rangers titles, nWay has revealed that it is closing down completely.",
+      "source": "Game Developer",
+      "icon": "🎮",
+      "lang": "en",
+      "published": "2026-12-14T16:31:00",
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt83be029a0729a6ca/6b200cd385f62c2ff579bb53/powerrangersbattle.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "Nintendo appears to update eShop guidelines to ban low-effort copycat games",
+      "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
+      "summary": "Nintendo is cracking down on low-quality games that suffer from 'an apparent lack of sufficient review and quality control.'",
+      "source": "Game Developer",
+      "icon": "🎮",
+      "lang": "en",
+      "published": "2026-12-14T14:57:15",
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt540724e911d274c4/6a74a04c5335bd66218dbfb3/Nintendo-Switch-2-rebajada.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "2026年GOTY ビジュアル賞",
+      "url": "https://jp.ign.com/goty2026/84791/2026goty",
+      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/screenshot/default/with-gta-6-rockstar-is-ready-to-prove-it-can-do-romance-xzej_86ra.640.jpg\" vspace=\"5\" width=\"120\" />",
+      "source": "IGN Japan",
+      "icon": "⚔️",
+      "lang": "ja",
+      "published": "2026-12-14T11:05:31",
+      "image_url": "https://sm.ign.com/ign_jp/screenshot/default/with-gta-6-rockstar-is-ready-to-prove-it-can-do-romance-xzej_86ra.jpg"
     },
     {
       "title": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
@@ -321,26 +451,6 @@
       "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt564a472d34890af9/6b1c5803135f72be1f4d3eba/househousebdsfeatured.jpg?width=720&quality=80&disable=upscale"
     },
     {
-      "title": "Best New Game Reveals From The Game Awards 2026",
-      "url": "https://80.lv/articles/best-new-game-reveals-from-the-game-awards-2026/",
-      "summary": "<p>BioShock Memento Mori, Injustice 3, Ace Attorney: Next Chapter, It Takes Another Two, and so much more.</p>",
-      "source": "80 Level",
-      "icon": "🔥",
-      "lang": "en",
-      "published": "2026-12-11T19:40:00",
-      "image_url": "https://cdn.80.lv/api/upload/post/42601/images/6b1c51a001533/cover_800x800.jpg"
-    },
-    {
-      "title": "You're Missing Money: Non-Paying Players Can Still Be a Revenue Stream",
-      "url": "https://80.lv/articles/you-re-missing-money-non-paying-players-can-still-be-a-revenue-stream/",
-      "summary": "<p class=\"alx-p\">For years, in-game ads meant interruption. Done right, they turn your non-paying players into a new revenue stream, and players actually enjoy the experience.</p>",
-      "source": "80 Level",
-      "icon": "🔥",
-      "lang": "en",
-      "published": "2026-12-11T18:10:00",
-      "image_url": "https://cdn.80.lv/api/upload/post/42366/images/6b1a660249966/cover_800x800.jpg"
-    },
-    {
       "title": "Grand Theft Auto VI dominates the 2026 Game Awards",
       "url": "https://www.gamedeveloper.com/console/untitled",
       "summary": "Rockstar's latest title walked away as the winner in almost every category it was nominated in, leaving the rest of the industry to fight over scraps.",
@@ -351,16 +461,6 @@
       "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt3ee3fae644ddfd7b/6a43b5a9327edd6b0d6abe0e/GTA_VI.png?width=720&quality=80&disable=upscale"
     },
     {
-      "title": "Tutorial: Animation In Blender For Complete Beginners",
-      "url": "https://80.lv/articles/tutorial-animation-in-blender-for-complete-beginners/",
-      "summary": "<p>Learn about keyframes, timeline, Graph Editor, and more with Ryan King Art.</p>",
-      "source": "80 Level",
-      "icon": "🔥",
-      "lang": "en",
-      "published": "2026-12-11T15:32:00",
-      "image_url": "https://cdn.80.lv/api/upload/post/42599/images/6b1c17a434cb5/cover_800x800.jpg"
-    },
-    {
       "title": "End-of-year reflections on 2026, ft. Mark DeLoura",
       "url": "https://www.gamedeveloper.com/business/end-of-year-reflections-on-2026-ft-mark-deloura",
       "summary": "Let's look back at 2026.",
@@ -369,76 +469,6 @@
       "lang": "en",
       "published": "2026-12-11T15:30:00",
       "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt551adeec2d4527ac/6b1b08a0dce80c668da936bf/markdeloura.png?width=720&quality=80&disable=upscale"
-    },
-    {
-      "title": "How to Build Game-Ready 3D Model of WWII RAF Pilot in Unreal Engine",
-      "url": "https://80.lv/articles/how-to-build-game-ready-3d-model-of-wwii-raf-pilot-in-unreal-engine/",
-      "summary": "<p>Anton Komarov explained how he shaped RAF Pilot's life preserver and parachute with cloth pressure in Marvelous Designer and blended intact and worn canvas in Unreal Engine.</p>",
-      "source": "80 Level",
-      "icon": "🔥",
-      "lang": "en",
-      "published": "2026-12-11T14:17:00",
-      "image_url": "https://cdn.80.lv/api/upload/post/42573/images/6b1bfb513b384/cover_800x800.jpg"
-    },
-    {
-      "title": "Recreating a Painterly Arcane Environment in Unreal Engine",
-      "url": "https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine/",
-      "summary": "<p>Juyeon Lee explained how hand-painted diffuse maps helped capture Arcane’s painterly look and how the sun’s angle moves the scene from daylight to sunset, down to when the tram’s lights come on.</p>",
-      "source": "80 Level",
-      "icon": "🔥",
-      "lang": "en",
-      "published": "2026-12-11T14:13:00",
-      "image_url": "https://cdn.80.lv/api/upload/post/42570/images/6b1bfb3c801cc/cover_800x800.jpg"
-    },
-    {
-      "title": "『Star Wars: Knights of the Old Republic』リメイク版の最新映像が公開！ 名作「スター・ウォーズ」RPGが復活へ【The Game Awards 2026】",
-      "url": "https://jp.ign.com/games/84777/star-wars-knights-of-the-old-republic-rpgthe-game-awards-2026",
-      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/screenshot/default/maxresdefault-13_qcp5.640.jpg\" vspace=\"5\" width=\"120\" />フルボイス化\n<p>日本時間2026年12月11日に開催された「The Game Awards 2026」にて、『Star Wars: Knights of the Old Republic』のリメイク版の最新映像が公開された。</p> <div class=\"vplayer\"></div> <p>オリジナル版",
-      "source": "IGN Japan",
-      "icon": "⚔️",
-      "lang": "ja",
-      "published": "2026-12-11T04:00:44",
-      "image_url": "https://sm.ign.com/ign_jp/screenshot/default/maxresdefault-13_qcp5.jpg"
-    },
-    {
-      "title": "対戦格闘ゲーム『Injustice 3』が2027年4月27日に発売決定！【The Game Awards 2026】",
-      "url": "https://jp.ign.com/games/84776/injustice-32027427the-game-awards-2026",
-      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/screenshot/default/maxresdefault-12_2xda.640.jpg\" vspace=\"5\" width=\"120\" />ジョン・コンスタンティンも登場\n<p>日本時間2026年12月11日に開催された「The Game Awards 2026」にて、DCコミックスのキャラクターたちが激突する対戦格闘ゲームの最新作『Injustice 3』が発表された。2027年4月27日に発売予定だ。</p> <div class=\"vplay",
-      "source": "IGN Japan",
-      "icon": "⚔️",
-      "lang": "ja",
-      "published": "2026-12-11T03:54:02",
-      "image_url": "https://sm.ign.com/ign_jp/screenshot/default/maxresdefault-12_2xda.jpg"
-    },
-    {
-      "title": "「アーマード・コア」シリーズ最新作がサプライズ発表！ シリーズ初のクロスプレイ対応で2027年発売へ【The Game Awards 2026】",
-      "url": "https://jp.ign.com/games/84775/2027the-game-awards-2026",
-      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/screenshot/default/maxresdefault-11_97dg.640.jpg\" vspace=\"5\" width=\"120\" />サプライズ！\n<p>日本時間2026年12月11日に開催された「The Game Awards 2026」にて、バンダイナムコエンターテインメントとフロム・ソフトウェアは「アーマード・コア」シリーズの新作を発表した。2027年に発売予定だ。<a href=\"https://youtu.be/QrUS2_Hki0",
-      "source": "IGN Japan",
-      "icon": "⚔️",
-      "lang": "ja",
-      "published": "2026-12-11T03:29:05",
-      "image_url": "https://sm.ign.com/ign_jp/screenshot/default/maxresdefault-11_97dg.jpg"
-    },
-    {
-      "title": "『サイバーパンク2077』の世界を舞台とする新作アニメ「Cyberpunk: Night City Stories」が発表！ 【The Game Awards 2026】",
-      "url": "https://jp.ign.com/cyberpunk-2077/84774/2077cyberpunk-night-city-stories-the-game-awards-2026",
-      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/screenshot/default/maxresdefault-10_mk81.640.jpg\" vspace=\"5\" width=\"120\" />キアヌ・リーブスも登壇\n<p>日本時間2026年12月11日に開催された「The Game Awards 2026」にて、『サイバーパンク2077』の世界を舞台とする新作アニメーションシリーズ「Cyberpunk: Night City Stories」が発表された。2027年に公開予定だ。</p> <div ",
-      "source": "IGN Japan",
-      "icon": "⚔️",
-      "lang": "ja",
-      "published": "2026-12-11T03:20:07",
-      "image_url": "https://sm.ign.com/ign_jp/screenshot/default/maxresdefault-10_mk81.jpg"
-    },
-    {
-      "title": "自由なモノづくりとハチャメチャな協力プレイが好きな人にオススメ？最大4人で城を攻め落とす『Besiege Together』が発表【PR】",
-      "url": "https://jp.ign.com/games/84763/4besiege-together",
-      "summary": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_jp/screenshot/default/screenshot-001_f3mk.640.jpg\" vspace=\"5\" width=\"120\" />2027年末にPCへやってくる\n<p>仲間と一緒に巨大な攻城兵器を作り、実際に乗り込んで城を攻め落とす。自由なモノづくりとハチャメチャな協力プレイが好きな人に刺さりそうな新作『Besiege Together』が「The Game Awards 2026」にて発表された。PC向けに2027年末の発売を予定している。",
-      "source": "IGN Japan",
-      "icon": "⚔️",
-      "lang": "ja",
-      "published": "2026-12-11T03:00:32",
-      "image_url": "https://sm.ign.com/ign_jp/screenshot/default/screenshot-001_f3mk.jpg"
     },
     {
       "title": "The ESA calls for a US video game tax credit",
@@ -479,38 +509,8 @@
       "lang": "en",
       "published": "2026-12-09T15:29:36",
       "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt392a2cf3db926345/6b19899aac89dc2933a2d04b/halbarwoodfeatured.jpg?width=720&quality=80&disable=upscale"
-    },
-    {
-      "title": "Biddy Blas rides high in Grand Theft Auto VI-heavy BAFTA nominations",
-      "url": "https://www.gamedeveloper.com/business/biddy-blas-rides-high-in-grand-theft-auto-vi-heavy-bafta-nominations",
-      "summary": "&quot;Skrib doon,&quot; indeed.",
-      "source": "Game Developer",
-      "icon": "🎮",
-      "lang": "en",
-      "published": "2026-12-08T21:42:35",
-      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltdb8a31d37f5406d0/6ada5e4716268baa793646d9/biddyblasfeatured.jpg?width=720&quality=80&disable=upscale"
-    },
-    {
-      "title": "Camouflaj rises from the ashes after near-shutdown at Meta",
-      "url": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta",
-      "summary": "'I just felt like we had unfinished business.'",
-      "source": "Game Developer",
-      "icon": "🎮",
-      "lang": "en",
-      "published": "2026-12-08T19:25:48",
-      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blta0b621bcaa1ab069/6968f26c43f6fbd76ed89eee/batman_arkham_shadow.jpg?width=720&quality=80&disable=upscale"
-    },
-    {
-      "title": "Ubisoft developers sneak anti-AI message into new Rayman title",
-      "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
-      "summary": "Rayman Legends: Retold features a hidden code to activate some lines of text that protest the use of AI in games over human developers.",
-      "source": "Game Developer",
-      "icon": "🎮",
-      "lang": "en",
-      "published": "2026-12-08T19:16:10",
-      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt41902b81da0887d4/6b183bb7b4fd7e1f542a7bdb/raymanlegendsretold.jpg?width=720&quality=80&disable=upscale"
     }
   ],
-  "last_updated": "2026-12-14T18:49:30.756365+09:00",
+  "last_updated": "2026-12-16T00:54:56.539854+09:00",
   "count": 50
 }
