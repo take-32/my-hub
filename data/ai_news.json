@@ -1,303 +1,350 @@
 {
   "articles": [
     {
-      "title": "おにぎりが100円！ 資さんうどんで本日から7日間、ツナマヨも明太子も",
-      "url": "https://ascii.jp/elem/000/004/461/4461759/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/17/4566665/s/8df1ca733384b53e.jpg\" width=\"60\" />資さんうどんでおにぎり100円です。通常140円の「ツナマヨおにぎり」「明太子おにぎり」が40円引きの特別価格に。本日から7日間限定のセールです。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-17T01:59:00",
-      "image_url": "https://ascii.jp/img/2026/12/17/4566665/s/8df1ca733384b53e.jpg"
-    },
-    {
-      "title": "6000円台で任天堂の公式ライセンス取得。ZUIKIの「Switch 2用コントローラー」がかなり使える！",
-      "url": "https://ascii.jp/elem/000/004/460/4460312/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/14/4565109/s/67b88b8cfbfab437.png\" width=\"60\" />この記事では、展示するゲーミングガジェットの中から、カスタマイズ性と価格のバランスが魅力のゲームパッド「EVOTOP Axis Wired for Nintendo Switch 2」をご紹介します。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-17T01:30:00",
-      "image_url": "https://ascii.jp/img/2026/12/14/4565109/s/67b88b8cfbfab437.png"
-    },
-    {
-      "title": "「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
-      "summary": "5月に正式公開したExcel、PowerPoint、Wordとあわせ、4サービスで正式版がそろった。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-17T01:26:43",
-      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/17/2000004108/10015027/2048",
-      "body_ja": "Share\n「Claude for Outlook」正式提供 Excel、PowerPoint、Wordと出そろう\n                                公開\n                                    \n                            \n米Anthropicは12月16日、AIサービス「Claude」をMicrosoftのOutlook上で使えるアドイン「Claude for Outlook」を正式提供したと発表した。パブリックβから正式版に移行し、すべての有料プランで使える。\n5月にパブリックβとして公開していたサービスを11月17日に正式提供し、12月16日に告知した。Excel、PowerPoint、Wordとあわせ、4サービスで正式版がそろった。\nClaude for Outlookでは、OutlookのサイドバーからClaudeと会話し、未読メールの整理やメール要約・返信案の作成、空き時間の確認など"
-    },
-    {
-      "title": "Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
-      "summary": "Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIなどで提供を開始した。Video 2は4?30秒の音声付き動画を生成でき、人物や画風の一貫性を保った長編制作にも対応する。API料金は動画が1秒0.08ドル、画像は1枚0.01ドル。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-17T01:20:39",
-      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004107/10015026/2048",
-      "body_ja": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応\n米Metaは12月16日（現地時間）、動画生成AIモデル「Muse Video 2」と画像生成AIモデル「Muse Image 2」を発表した。同社史上最も高性能な動画・画像生成モデルとして、パーソナルAIエージェント「Muse」などへの提供を同日から開始した。映像と同期したせりふや効果音を生成できる他、登場人物や画風の一貫性を保ちながら複数のシーンで構成する長編動画を制作できる。\nいずれも同社のAI研究組織Meta Superintelligence Labs（MSL）が7月に発表したモデルの後継に当たる。先代のMuse Videoはプレビューとしての発表だった。\nMuse Video 2は、テキストによる指示に加え、画像、動画、音声を参照素材として利用できる。1回の生成で4～30秒、解像度720p、24fpsの音声付き動画を生成可能だ。アスペクト比は縦長の9："
-    },
-    {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
       "source": "TechCrunch AI",
       "icon": "🤖",
       "lang": "en",
-      "published": "2026-12-17T01:09:22",
+      "published": "2026-12-18T01:02:00",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675"
+    },
+    {
+      "title": "劇場アニメ『ひゃくえむ。』POP UP SHOP、スーツとお正月の描き下ろしグッズが登場",
+      "url": "https://ascii.jp/elem/000/004/462/4462110/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/18/4567265/s/8eb9a73c05f0e127.png\" width=\"60\" />劇場アニメ『ひゃくえむ。』のPOP UP SHOPが12月18日〜2027年1月11日に開催。「SUIT2 ver.」「お正月 ver.」の描き下ろしグッズが登場する。ぬいぐるみキーチェーンは受注販売で、対象商品を1会計で税込1650円購入するごとに、全11種の特典ポストカードからランダムで1枚もらえる。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-18T01:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/18/4567265/s/8eb9a73c05f0e127.png"
+    },
+    {
+      "title": "『ソードアート・オンライン』の描き下ろしグッズ、12月18日から先行販売",
+      "url": "https://ascii.jp/elem/000/004/461/4461872/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/17/4566797/s/8f6efef77190e165.jpg\" width=\"60\" />『ソードアート・オンライン』の描き下ろしグッズを12月18日〜2027年1月5日に先行販売。「カントリーコレクション」のアクリルスタンドや缶バッジ、ラメタペストリーが登場する。1会計で対象商品を税込2000円購入するごとに、全6種の特典ポストカードからランダムで1枚もらえる。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-18T01:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/17/4566797/s/8f6efef77190e165.jpg"
+    },
+    {
+      "title": "DVDも再生できる最先端AI内蔵の16型自宅用ノートパソコン＝「FMV A77-L3W」実機レビュー～スペック、使い勝手解説編～",
+      "url": "https://ascii.jp/elem/000/004/461/4461710/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/17/4566559/s/bff2d1a477af6a7b.jpg\" width=\"60\" />富士通の16型ノートパソコン「FMV A77-L3W」の機能満載ぶりを実機でチェックしました</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-18T01:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/17/4566559/s/bff2d1a477af6a7b.jpg"
+    },
+    {
+      "title": "あなたの出身大学、何問でバレる？　無料ゲーム「大学アキネーター」が話題",
+      "url": "https://ascii.jp/elem/000/004/462/4462116/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/18/4567280/s/03d944bfda97a5b9.png\" width=\"60\" />いくつかの質問に答えるだけで、出身大学を当てられるというゲームが登場した。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-18T00:50:00",
+      "image_url": "https://ascii.jp/img/2026/12/18/4567280/s/03d944bfda97a5b9.png"
+    },
+    {
+      "title": "「洗濯するたびに衣類が破れる」ドラム式洗濯機を調べてわかった意外な原因とは？",
+      "url": "https://ascii.jp/elem/000/004/462/4462114/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/18/4567275/s/ba6525ac4bcfa561.png\" width=\"60\" />ドラム式洗濯乾燥機を使っているうちに、衣類やタオルが破れるようになった。そんな相談を受け、国民生活センターが洗濯機を調べたところ、日頃の手入れ不足が影響している可能性がわかったという。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-18T00:30:00",
+      "image_url": "https://ascii.jp/img/2026/12/18/4567275/s/ba6525ac4bcfa561.png"
+    },
+    {
+      "title": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
+      "summary": "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-18T00:00:00",
+      "image_url": "https://image.itmedia.co.jp/ait/articles/2612/18/cover_news055.jpg",
+      "body_ja": "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。\nこの記事は会員限定です。会員登録（無料）すると全てご覧いただけます。\n目前の課題解決、緊急の障害対応など、IT部門の日常は非常に多忙。そうした中で、「中長期的な視点を持とう」「攻めと守りを両立せよ」「ビジネスに貢献せよ」「漏えいしていないのか」などと言われても、なかなか難しいものです。それならば、せめて年末年始の間だけでも今年の振り返りをしてみてはいかがでしょうか。ここでは、この冬にもう一度読みたい「ヒットニュース」をピックアップ。働いている人もそうでない人も、温かい飲み物片手に追えていなかった情報を見返してみてはいかがでしょうか。\n初出：2026年07月23日 文中の記述は掲載当時のママ\nGoogle Cloudは2026年6月12日（米国時間）"
+    },
+    {
+      "title": "セキュアでガバナンスの効いたAX基盤をスモールスタートで構築できる「HULFT Square」",
+      "url": "https://ascii.jp/elem/000/004/460/4460582/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/14/4565033/s/7d26d1a3b3c49e58.jpg\" width=\"60\" />社内データをAIエージェントで活用したいと考える企業は多い。しかし、そのためにはAIエージェント不正なデータアクセスや暴走、誤作動などを制御する仕組みが必要だ。さまざまな社内システムのデータを連携できるセゾンテクノロジーの「HULFT Square」に、AIのオーケストレーション機能を統合した「AI-Startパック」なら、セキュアでガバナンスの効いたAX基盤をスモー",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-18T00:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/14/4565033/s/7d26d1a3b3c49e58.jpg"
+    },
+    {
+      "title": "AIを活用したサイバー攻撃はどのように動作するのか　テスト環境で検証",
+      "url": "https://ascii.jp/elem/000/004/460/4460480/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/14/4564915/s/66a8f558902a70bf.jpg\" width=\"60\" />AIは攻撃者がツールを構築し、オペレーションを実行する方法を再定義しています。攻撃者が既知のフレームワークを超え、独自のツールをオンデマンドで生成した場合、何が起きるのでしょうか？テスト用のActive Directory（AD）環境において、制御された攻撃的演習を実施しました。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-18T00:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/14/4564915/s/66a8f558902a70bf.jpg"
+    },
+    {
+      "title": "残業ゼロを実現した訪問看護ステーションが、kintoneの実績集計を自動化しない理由",
+      "url": "https://ascii.jp/elem/000/004/460/4460360/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/11/4564262/s/57ef96d308aedfac.jpg\" width=\"60\" />2026年11月13日、幕張メッセで開催されたサイボウズの年次イベント「Cybozu Days Japan 2026」で、「kintone AWARD 2026」が開かれた。4番手は、さくらを運営する北海道・東北地区代表のAKASI 代表取締役の菅原晃弘さん。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-18T00:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/11/4564262/s/57ef96d308aedfac.jpg"
+    },
+    {
+      "title": "画像編集機能が大幅にパワーアップした「Nano Banana 3」でクリエイティブの実用性を試してみた",
+      "url": "https://ascii.jp/elem/000/004/460/4460239/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/11/4564054/s/baeba341f5e3ead9.jpg\" width=\"60\" />本連載は生成AIをこれから活用しようとしている方たちのために、生成AIの基本やコピペしてそのまま使えるプロンプトなどを紹介。兎にも角にも生成AIに触り始めることで、AIに対する理解を深め、AIスキルを身につけて欲しい。第83回は、画像編集が進化した「Nano Banana 3」でポスターから販促で使う素材まで作り込む方法について解説する。</p><br clear=\"",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-18T00:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/11/4564054/s/baeba341f5e3ead9.jpg"
+    },
+    {
+      "title": "渋滞を飛び越える“空飛ぶ救急車”はすでに800機受注！ インドの若き頭脳が今「日本のものづくり」を熱烈に求める納得の理由",
+      "url": "https://ascii.jp/elem/000/004/459/4459580/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/09/4563215/s/fee262131c8b23ff.jpg\" width=\"60\" />チェンナイのディープテックを現地取材。サードウェーブも注目する企業価値1.5兆円超の産学連携拠点や、女性エンジニアが躍進する背景を解説。国産RISC-V半導体、3Dプリントロケット、空飛ぶ救急車など注目3社も紹介します。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-18T00:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/09/4563215/s/fee262131c8b23ff.jpg"
+    },
+    {
+      "title": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
+      "summary": "JEITAは記者会見を開催し、フィジカルAIや業界横断のデータ連携、AI投資の持続性とルールづくりについて説明した。世界生産見通しを刷新した「デジタル経済調査レポート」も初公表した。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-17T23:30:00",
+      "image_url": "https://image.itmedia.co.jp/mn/articles/2612/18/cover_news057.jpg",
+      "body_ja": "JEITAは記者会見を開催し、フィジカルAIや業界横断のデータ連携、AI投資の持続性とルールづくりについて説明した。世界生産見通しを刷新した「デジタル経済調査レポート」も初公表した。\n電子情報技術産業協会（JEITA）は2026年12月15日、東京都内とオンラインで記者会見を開き、世界のデジタル市場の動向や同協会の今後の取り組みについて説明した。AI（人工知能）の普及を見据えた日本の産業界の勝ち筋や、産業横断でデータ連携を進める「デジタルエコシステム検討会」の進捗状況についても明らかにした。また併せて、従来の「電子情報産業の世界生産見通し」を刷新した「デジタル経済調査レポート」を初めて公表した。\nJEITA 会長の新野隆氏（NEC 取締役会長）は、2026年の産業界を振り返り、各社が工場やホワイトカラーの業務にAIを導入して生産性を高めており、企業内での活用が急速に進んでいるとの認識を示した。一方で、個社内での最適化は進むものの企業や業界の枠を超えた取り組みには課題が残るとし、「個社を超"
+    },
+    {
+      "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html",
+      "summary": "三菱電機は2026年10月にグループのAI活用を支える「AIエージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得した。なぜ三菱電機は、製造業の中でも先行して「ISO/IEC 42001」の認証取得に取り組んだのだろうか。その狙いや取得に際しての工夫について話を聞いた。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-17T23:00:00",
+      "image_url": "https://image.itmedia.co.jp/mn/articles/2612/18/cover_news063.jpg",
+      "body_ja": "三菱電機は2026年10月にグループのAI活用を支える「AIエージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得した。なぜ三菱電機は、製造業の中でも先行して「ISO/IEC 42001」の認証取得に取り組んだのだろうか。その狙いや取得に際しての工夫について話を聞いた。\n三菱電機は2026年10月にグループのAI活用を支える「AI（人工知能）エージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得したと発表した。なぜ三菱電機は、製造業の中でも先行して「ISO/IEC 42001」の認証取得に取り組んだのだろうか。\nその狙いや取得に際しての「AIならでは」の苦労について、プロジェクトを推進した三菱電機 デジタルイノベーション事業本部 AXイノベーションセンター 基盤開発部 基盤開発グループの吉田昴洋氏、同センター AI技術基盤開発プロジェクトグル"
+    },
+    {
+      "title": "誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+      "summary": "AIの話題が大手メディアに載るようになって4年。今年はAIが職場に入り込み、日本語入力を変え、動画編集を肩代わりし、ついにはメガネにまで乗ってきた。そして個人向けのAIエージェントは、利用者の人となりを「夢」の中で分析し始めている。30年来のATOKユーザーでもある筆者が、自ら試した道具を軸に2026年のAIを振り返る。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-17T23:00:00",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/18/2000004160/10015147/2048",
+      "body_ja": "小寺信良のIT大作戦\n誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る（1/2 ページ）\nAIの話題が大手メディアでも取り上げられるようになったのは、2022年12月ごろの話である。もう4年が経過したわけだが、今年は特にAIに振り回された1年といえるのではないだろうか。職場で導入され、恩恵を受けているという人も多いだろうが、各個人が直接的な被害を受けたという点では、今年9月ごろから始まった一連の情報漏えい事件が思い当たる。とくに「タイムズカー」の免許証情報の漏えいは、集団訴訟にまで発展するといった動きを見せている。\n今回は今年1年、話題になったことや筆者がトライしたことなどを中心に、AIの利用範囲や立ち位置はどのように変化したのかを、カテゴリー別に振り返ってみたい。\n変わる日本語入力のカタチ\nこれは個人的な取り組みだが、2024年5月に『そろそろ「日本語入力」にもAIパワーを注入してみないか？』という記事を書いた。当時AIの中心は生成AIだったが、その加速度的な進化に"
+    },
+    {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-17T22:16:36",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800"
+    },
+    {
+      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+      "summary": "Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやWebサイトで音声入力や文章編集ができるβ版機能「クイック入力」を追加したと発表した。無料プランでも利用できる。スマホアプリには50言語対応の対面リアルタイム翻訳も加わったほか、音声入力は60言語、音声モードは50言語に拡大した。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-17T22:10:50",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/18/2000004168/10015198/2048",
+      "body_ja": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も\n米Anthropicは12月17日（現地時間）、AIアシスタント「Claude」のデスクトップアプリに、声で文章を入力、編集できる新機能「クイック入力」（英語名は「quick write」）をβ版として追加したと発表した。PCで使っているほぼ全てのアプリやWebサイトが対象で、無料プランでも利用できる。スマートフォンアプリには、言語の異なる2人の会話を音声で通訳するリアルタイム翻訳のβ版も加わった。\nクイック入力が使えるのは、個人向けのFree、Pro、Max、Ultraの各プラン。法人向けのTeamとEnterpriseは未対応だ。追加料金についての記載はないが、Claudeへの依頼や、Claudeが整えた音声入力はプランの利用枠を消費する。\n声で他のアプリに入力、返信の下書きも\n利用にはバージョン19.28495.0以降のデスクトップアプリが必要で、macOS 14以降、Windows、L"
+    },
+    {
+      "title": "日本は「世界のデータセンター置き場」として勝てる？　カギは「半導体と電力」",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html",
+      "summary": "AIデータセンターの建設地として、日本が有望視されている。半導体チップの確保では有利にみられているが、電力の確保では課題が残る。データセンターを巡る日本の取り組みを追う。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-17T22:00:00",
+      "image_url": "https://image.itmedia.co.jp/business/articles/2612/18/cover_news020.jpg",
+      "body_ja": "小林暢子\n戦略系コンサルティングファームを経て、BIG4のパートナーを7年半務める。現在フリーの経営コンサルタントとして活動。ビジネススクール卒業後、米国での勤務経験あり。多文化的な視点から、日本語・英語の両方でオピニオンやコラムを執筆中。\n“AI産業の中央銀行”ともいわれる米NVIDIAが揺れている。きっかけは、同社のジェンスン・フアンCEOが私生活を巡る問題で11月12日に辞任を発表したことだった。米議会は12月、3度にわたってフアン氏を聴取し、さらに上院はラトニック商務長官も公聴会に呼んでおり、政府側の対応も問われている。\n公聴会の焦点の一つが、同社の高性能半導体が輸出規制をかいくぐって中国に渡ったのではないかという疑惑だ。フアン氏は上院の公聴会で「残念ながら、当社のチップを搭載したコンピュータが密輸されていると考えている」と証言した。\n半導体チップは、AI時代の希少資源だ。AIチップの争奪戦は、企業間の取引から、国家を巻き込むテーマとなった。米中の覇権争いも、伝統的な軍事力の優劣"
+    },
+    {
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-17T20:58:38",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800"
+    },
+    {
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-17T20:52:29",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679"
+    },
+    {
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-17T19:55:41",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763"
+    },
+    {
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The nex",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-17T19:30:32",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800"
+    },
+    {
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Vol",
+      "source": "MIT Tech Review",
+      "icon": "🔬",
+      "lang": "en",
+      "published": "2026-12-17T18:30:17"
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-17T18:29:37",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800"
+    },
+    {
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-17T18:09:35",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200"
+    },
+    {
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "summary": "The same model powering Muse's voice interactions is now available to developers.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-17T18:00:31",
       "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
     },
     {
-      "title": "小屋作りと小屋ライフの面白さが詰まった人気ムックの最新版『小屋を作る本2027』が12月17日発売",
-      "url": "https://ascii.jp/elem/000/004/461/4461734/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg\" width=\"60\" />小屋作りと小屋ライフの面白さが詰まった人気ムックの最新版『小屋を作る本2027』が12月17日発売</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-17T01:00:00",
-      "image_url": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg"
-    },
-    {
-      "title": "12月22日「冬至」24時間限定！NIPLUXプレゼントキャンペーンを開催～「冬至・湯治」をテーマに、ご自愛バスケアセットをお届け～",
-      "url": "https://ascii.jp/elem/000/004/461/4461733/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg\" width=\"60\" />12月22日「冬至」24時間限定！NIPLUXプレゼントキャンペーンを開催～「冬至・湯治」をテーマに、ご自愛バスケアセットをお届け～</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-17T01:00:00",
-      "image_url": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg"
-    },
-    {
-      "title": "米4州がAI開発大手を提訴　第三者による安全確認まで開発停止を求める",
-      "url": "https://ascii.jp/elem/000/004/461/4461729/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/17/4566647/s/d5b04af2b5c42b27.png\" width=\"60\" />米ロードアイランド州など4州は12月16日、OpenAI、Anthropic、Google、MetaなどのAI開発企業の関連法人を相手取り、ロードアイランド地区の連邦地裁に提訴した。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-17T01:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/17/4566647/s/d5b04af2b5c42b27.png"
-    },
-    {
-      "title": "GIGABYTEの750W電源は8980円前後、ATX 3.1対応の「GP-P750B PG5」",
-      "url": "https://ascii.jp/elem/000/004/461/4461717/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/17/4566610/s/bc1a719a81136478.jpg\" width=\"60\" />GIGABYTEのATX 3.1対応750W電源「GP-P750B PG5」と、RTX 5060 Ti・8GB GDDR7搭載の「GV-N506TWF2MAX-8GD」が12月18日発売。価格は順に8980円前後、10万4300円前後の見込みで、グラフィックボードはAmazonで先行取り扱いとなる。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-17T01:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/17/4566610/s/bc1a719a81136478.jpg"
-    },
-    {
-      "title": "PHPに重大な脆弱性、17日夜に修正版公開へ　影響は特定の環境で",
-      "url": "https://ascii.jp/elem/000/004/461/4461723/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/17/4566645/s/79d6cf894507bf3b.png\" width=\"60\" />PHPのセキュリティーチームは12月16日付で、セキュリティー修正版を日本時間12月17日午後11時から11時30分の間に公開すると予告した。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-17T00:55:00",
-      "image_url": "https://ascii.jp/img/2026/12/17/4566645/s/79d6cf894507bf3b.png"
-    },
-    {
-      "title": "全国100種類の日本茶と出会える専門店「茶淹 - CHAEN」が、名古屋・本山にグランドオープン",
-      "url": "https://ascii.jp/elem/000/004/461/4461736/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg\" width=\"60\" />全国100種類の日本茶と出会える専門店「茶淹 - CHAEN」が、名古屋・本山にグランドオープン</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-17T00:50:57",
-      "image_url": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg"
-    },
-    {
-      "title": "【12月18日・高知開催】香南市長・元葛城市長・ユーグレナ共同創業者らが登壇！地域課題をビジネスに変える共創会議「コモンズコネクト高知」を開催",
-      "url": "https://ascii.jp/elem/000/004/461/4461737/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg\" width=\"60\" />【12月18日・高知開催】香南市長・元葛城市長・ユーグレナ共同創業者らが登壇！地域課題をビジネスに変える共創会議「コモンズコネクト高知」を開催</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-17T00:48:14",
-      "image_url": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg"
-    },
-    {
-      "title": "GMOのレンタルサーバー、3日半超の停止から順次復旧",
-      "url": "https://ascii.jp/elem/000/004/461/4461722/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/17/4566643/s/468fc61d5cc87f2d.png\" width=\"60\" />GMOインターネットは12月17日午前8時、「ConoHa WING」と「お名前.com レンタルサーバー」のWebサイトの表示を順次再開したと発表した。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-17T00:45:00",
-      "image_url": "https://ascii.jp/img/2026/12/17/4566643/s/468fc61d5cc87f2d.png"
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "summary": "Claude can also now live translate a conversation with another person",
       "source": "TechCrunch AI",
       "icon": "🤖",
       "lang": "en",
-      "published": "2026-12-17T00:21:58",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021"
+      "published": "2026-12-17T18:00:08",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675"
     },
     {
-      "title": "Google、「Gemini Live Duplex 1」発表　話しながら聞き、見て反応する全二重AIモデル",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
-      "summary": "Googleは、リアルタイム音声・映像対話モデル「Gemini Live 1」と、同社初の全二重モデル「Gemini Live Duplex 1」を発表した。Duplex 1は話しながら聞き、映像も見て反応でき、第三者評価で1位を獲得。Live 1は同日からGeminiアプリで提供し、Duplex 1はAPIのβ版で公開する。",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the ",
+      "source": "MIT Tech Review",
+      "icon": "🔬",
+      "lang": "en",
+      "published": "2026-12-17T13:10:00"
+    },
+    {
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you ",
+      "source": "MIT Tech Review",
+      "icon": "🔬",
+      "lang": "en",
+      "published": "2026-12-17T11:00:00"
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies",
+      "source": "MIT Tech Review",
+      "icon": "🔬",
+      "lang": "en",
+      "published": "2026-12-17T09:40:09"
+    },
+    {
+      "title": "「AIエージェント」の自律行動、その責任は誰が持つ？　権限設計と管理のポイント【無料資料】",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html",
+      "summary": "AIエージェントに社内システムやデータへのアクセスを許可する場合、どこまで権限を渡せばよいのか。想定外の動作が起きた際の責任は誰が負うのか。こうした検討のポイントをまとめた資料を紹介する。",
       "source": "ITmedia AI+",
       "icon": "🇯🇵",
       "lang": "ja",
-      "published": "2026-12-17T00:05:30",
-      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004104/10015016/2048",
-      "body_ja": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル\n米Googleは12月16日（現地時間）、リアルタイム音声・映像対話モデル「Gemini Live 1」と「Gemini Live Duplex 1」を発表した。いずれも12月2日に発表した「Gemini 4 Live」をベースに改良したモデルだ。特にGemini Live Duplex 1は、ユーザーの話を聞き、カメラや画面共有の映像を理解しながら、同時に話すことができる同社初の全二重（フルデュプレックス）モデルとなる。\n従来の音声対話AIは、応答速度が向上しても、基本的にはユーザーとAIが交互に話す仕組みだった。AIが話している途中でユーザーが相づちを打つと、AIが話を中断してしまうこともあった。\nGemini Live Duplex 1では、ユーザーが話している最中にAIが相づちを打ったり、笑ったりする他、AIの発話中にユーザーが相づちを打っても会話を継続できる。ユーザーの"
+      "published": "2026-12-17T08:30:00",
+      "image_url": "https://image.itmedia.co.jp/ait/articles/2612/17/cover_news032.jpg",
+      "body_ja": "AIエージェントに社内システムやデータへのアクセスを許可する場合、どこまで権限を渡せばよいのか。想定外の動作が起きた際の責任は誰が負うのか。こうした検討のポイントをまとめた資料を紹介する。\nこの記事は会員限定です。会員登録（無料）すると全てご覧いただけます。\n企業では文章作成や情報検索での生成AI活用が広がり、社内システムに接続したAIエージェントに業務の一部を自律的に実行させる動きもある。AIに業務を任せるには、AIがアクセスできるデータや許可する操作の範囲、人の承認を必要とする処理を明確にした上で、想定外の動作が起きた際に誰が対処するかを事前に定める必要がある。\n課題は、AI利用に伴うリスクの把握だ。ITコンサルティングのアルサーガパートナーズが2026年8月、デスクワーク従事者328人を対象に実施したセキュリティ意識調査では、経営者やIT、セキュリティ担当者を含む管理層の55.0％が「自社でリスク評価を一度も行ったことがない」と回答した。管理層の62.3％がAI利用ルールを「未整備"
     },
     {
-      "title": "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html",
-      "summary": "AIの進化により、製造業の製品に組み込まれたソフトウェアが短時間で解析／悪用される危険性が高まっている。仏タレス ソフトウェア収益化部門 バイスプレジデント兼ゼネラルマネジャーのダミアン・ブロット氏と、タレスDISジャパン ソフトウェアマネタイゼーション事業本部長の山下進一氏に、「Sentinel Envelope Plus」による保護策や収益化戦略を聞いた。",
+      "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった　Anthropicが指摘する“真の元凶”",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
+      "summary": "企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。",
       "source": "ITmedia AI+",
       "icon": "🇯🇵",
       "lang": "ja",
-      "published": "2026-12-16T23:00:00",
-      "image_url": "https://image.itmedia.co.jp/mn/articles/2612/17/cover_news039.jpg",
-      "body_ja": "AIの進化により、製造業の製品に組み込まれたソフトウェアが短時間で解析／悪用される危険性が高まっている。仏タレス ソフトウェア収益化部門 バイスプレジデント兼ゼネラルマネジャーのダミアン・ブロット氏と、タレスDISジャパン ソフトウェアマネタイゼーション事業本部長の山下進一氏に、「Sentinel Envelope Plus」による保護策や収益化戦略を聞いた。\n近年、日本国内のみならず世界の主要国で、企業を狙うサイバー攻撃や情報漏えいが相次いでいる。多くの企業が社内ネットワークやデータセンターの防御に注力する一方、製造業の製品に組み込まれたソフトウェアや外部配布アプリケーションはセキュリティの死角になりやすく、AI（人工知能）の進化によって解析や不正利用のリスクが急増している。\n本稿では、「防衛」「航空／宇宙」「サイバー／デジタル」の分野で先端技術を提供するフランスのタレス（Thales） ソフトウェア収益化部門 バイスプレジデント兼ゼネラルマネジャーのダミアン・ブロット氏と、同社日本法"
+      "published": "2026-12-17T05:00:00",
+      "image_url": "https://image.itmedia.co.jp/enterprise/articles/2612/17/cover_news011.jpg",
+      "body_ja": "企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。\nこの記事は会員限定です。会員登録すると全てご覧いただけます。\nAIエージェントの導入が計画通りに進まない場合、エージェント開発以外の部分に時間を費やしているケースもある。\nAnthropicは12月14日（現地時間）、企業のAIエージェント開発が遅れる要因と、本番稼働までに必要な準備を解説した記事を公開した。\n同社によると、エージェント自体の構築の難しさが原因で開発が遅れるケースは少ない。同社で顧客の導入を支援するエンジニア15人に直近の案件を尋ねたところ、14人が同じ問題を挙げた。準備の過程に約5カ月を要した案件もある。\nこの問題は、AIエージェントの用途の偏りにも表れているという。Anthropicの公開APIでエージェントが実行した約100万件のツール呼び出しを分析すると、約半数が"
     },
     {
-      "title": "スパコンの物理計算では間に合わない「目先の豪雨」をAIで予測　ウェザーニューズの開発者が語る、精度向上の難しさと工夫",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000003930/",
-      "summary": "スパコンでも難しい“目先”の気象予測。その壁に、AIで突破口が開きつつある。物理モデルが使えない領域で、AIはなぜ降雨を予測できるのか。実現には何が難しく、どんな工夫をしたのか。開発を担当した同社予報センターの藤野純平氏に聞いた。",
+      "title": "AIエージェントのID管理が「限界」に　大企業の3分の1がブロックチェーン導入へ【IDC予測】",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html",
+      "summary": "IDCは、2030年までに大手企業CISOの3分の1がAIエージェントなどの非人間IDをブロックチェーン台帳で管理すると予測した。2029年には世界で10億を超えるAIエージェントが稼働する見込みだ。人のID管理でさえ追い付かない中、既存の製品では何が足りないのか。",
       "source": "ITmedia AI+",
       "icon": "🇯🇵",
       "lang": "ja",
-      "published": "2026-12-16T23:00:00",
-      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/17/2000003930/10014372/2048",
-      "body_ja": "スパコンの物理計算では間に合わない「目先の豪雨」をAIで予測 ウェザーニューズの開発者が語る、精度向上の難しさと工夫（1/2 ページ）\nゲリラ豪雨や線状降水帯など、短時間で急に発達する大雨の被害が相次いでいる。8月の「令和8年8月千葉豪雨」では千葉市で観測史上1位の雨量を記録し、死者も出る災害となった。こうした雨は、数時間先にどこで降るかを予測することすら難しい。スーパーコンピュータで物理法則を計算する従来の「数値予報モデル」（物理モデル）は計算に時間がかかり、刻々と変わる“目先”の予測には間に合わないからだ。\nその壁に、AIで突破口が開きつつある。ウェザーニューズ（千葉市美浜区）は10月15日、独自開発のAI気象予測モデル「AI-Nowcast」を天気アプリ「ウェザーニュース」に本格実装したと発表した。1〜3時間先の降水量予測に使うもので、同社の検証では、1時間に10mm以上の強い雨の捕捉率が現行モデルに比べて8〜10.1ポイント向上。試験運用中だった千葉豪雨でも、従来の手法が見逃した"
+      "published": "2026-12-17T05:00:00",
+      "image_url": "https://image.itmedia.co.jp/enterprise/articles/2612/16/cover_news096.jpg",
+      "body_ja": "IDCは、2030年までに大手企業CISOの3分の1がAIエージェントなどの非人間IDをブロックチェーン台帳で管理すると予測した。2029年には世界で10億を超えるAIエージェントが稼働する見込みだ。人のID管理でさえ追い付かない中、既存の製品では何が足りないのか。\nこの記事は会員限定です。会員登録すると全てご覧いただけます。\n調査会社のIDCは2026年12月15日（現地時間）、AIエージェントを含む非人間ID（ノンヒューマンID）の管理に関する予測を公表した。2030年までに世界の大手企業（G2000）の最高情報セキュリティ責任者（CISO）のうち3分の1が、非人間ID管理にブロックチェーンベースの台帳を導入するという。2029年までに世界のAIエージェントが10億を超え、既存のID管理では対応できなくなることが理由だ。同予測は同社の2027年予測レポートに基づいている。\nIDCは、非人間IDの統制が欠けていることがAIエージェント活用の足かせになるともみている。同社の別の予測レポー"
     },
     {
-      "title": "大企業を襲う「AI疲れ」　生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html",
-      "summary": "テックタッチが「AI疲れ」に関する調査結果を発表した。業務で生成AIを日常的に利用する大手企業の従業員の約7割が業務時間の短縮を感じる一方、約4割が負担が増加したと回答した。",
+      "title": "ChatGPTに「PayPayプラグイン」　会話に合わせてPayPayクーポン提案、ワンタップで獲得",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/",
+      "summary": "例えば「渋谷でランチ」と相談すれば、渋谷周辺でランチに使えるPayPayクーポンがあれば表示する。PayPayアカウントと連携していればタップするだけで獲得できる。",
       "source": "ITmedia AI+",
       "icon": "🇯🇵",
       "lang": "ja",
-      "published": "2026-12-16T22:45:00",
-      "image_url": "https://image.itmedia.co.jp/ait/articles/2612/17/cover_news024.jpg",
-      "body_ja": "テックタッチが「AI疲れ」に関する調査結果を発表した。業務で生成AIを日常的に利用する大手企業の従業員の約7割が業務時間の短縮を感じる一方、約4割が負担が増加したと回答した。\nこの記事は会員限定です。会員登録（無料）すると全てご覧いただけます。\nテックタッチは2026年11月17日、「AI疲れの実態と原因構造に関する調査」の結果を公表した。同調査は従業員1000人以上の企業に勤務し、業務で生成AIを1日1回以上利用しているビジネスパーソン309人を対象に、2026年10月9〜15日に実施された。\n同調査では、AIへの指示や出力の確認、前提の再説明など「AIを使うための作業」が積み重なって負担が軽減されない状態を「AI疲れ」と位置付けているという。\n同調査の結果によると、生成AIの活用によって担当業務にかかる時間が「30％以上短縮した」（23.9％）と「10〜29％短縮した」（47.9％）の合計が71.8％となり、約7割が時間短縮の効果を実感している結果となった。\n一方で、AIへの指示作り"
-    },
-    {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-16T22:01:11",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024"
-    },
-    {
-      "title": "なぜ、三井不動産は「半導体開発」施設を開くのか　都内の新プロジェクト、その狙いは？",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/17/news044.html",
-      "summary": "三井不動産と東北大学が、東京都内に半導体の開発施設を開く。半導体関連機器を40台以上設置し、クリーンルームなども備える。都内に拠点を構える狙いとは。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-16T22:00:00",
-      "image_url": "https://image.itmedia.co.jp/business/articles/2612/17/cover_news044.jpg",
-      "body_ja": "三井不動産と東北大学は12月16日、半導体の開発・試作施設「東北大学 μSIC TOKYO」（ミュージック トウキョウ、以下「μSIC TOKYO」）を東京都内に開設すると発表した。約40台の半導体関連装置を設置し、半導体メーカーなどが試作や評価に利用できる共用施設として運営する。2027年夏の開業を目指す。\n同施設は、三井不動産が運営する共創拠点「三井リンクラボ東陽町1」（東京都江東区）に開設する。半導体メーカーとユーザー企業がどちらも集まる東京に拠点を構えることで、これまで課題だった「専門設備へのアクセス」「研究開発や人材育成のための場」を提供する狙いだ。\n三井不動産の植田俊社長は、同日の記者発表会で「μSIC TOKYOは、半導体のアイデアを試作品にするための共用施設だ。半導体の試作には、高額な製造装置やクリーンルーム（防塵室）、専門的な技術やノウハウが求められる。これらを共用化し、企業や学術機関に提供することで、技術開発・産学連携・人材育成の価値を連鎖的に生み出す」と説明した。"
-    },
-    {
-      "title": "DeNA「AIにオールイン」してどうなった？　消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html",
-      "summary": "「AIにオールイン」を掲げるDeNAでは、プロジェクトの作業の95％をAIが担うケースも生まれ、営業・開発・デザインの境界線が急速に溶けている。自律型AI「Devin」の全社導入を進めるなか、互いの領域が重なり合う現場で企業はどう組織を編成すべきか。デザイン統括部の久田歩統括部長に、職種を超えた先に残る「思考の癖」の違いと、全社で共有すべき「型」の作り方を聞いた。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-16T22:00:00",
-      "image_url": "https://image.itmedia.co.jp/business/articles/2612/17/cover_news009.jpg",
-      "body_ja": "DeNAは2025年2月、当時会長だった南場智子氏（現社長兼CEO）が「AIにオールインする」と宣言し、全社でAI活用を進めてきた。\n2026年3月には、自律型AIソフトウェアエンジニア「Devin」を全社に導入し、2000人超の社員が使える環境を整えた。営業担当者がエンジニアを介さずにAIと対話し、ソースコードを基に顧客の要望に応える使い方も生まれているという。\nAIの浸透によって、職種ごとの仕事の境界は崩れつつある。南場氏は2026年3月に開いた自社イベントで、プロジェクトによっては作業の95％をAIが担い、エンジニアがコードを書く仕事は激減したと説明した。ツールの側でも、デザイン・プロダクト開発ツール大手の米Figmaが年次カンファレンス「Config 2026」で、デザインとプログラムのコードを同じ画面上で行き来できる機能を発表した。\n企画、デザイン、開発と、工程ごとに担当者が仕事を受け渡してきた分業の前提は、DeNAに限らず多くの企業で揺らいでいる。職種の境界が崩れたとき、企業"
-    },
-    {
-      "title": "Google、サイバー防御特化の「Gemini Titanium」発表　48時間で100件超の未知の脆弱性を発見",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
-      "summary": "Googleは、サイバー防御特化型AIモデル「Gemini Titanium」を発表した。脆弱性の発見や検証、修正パッチ生成に加え、マルウェア解析などにも対応する。先行テストでは48時間で100件超のゼロデイ脆弱性を発見した。悪用防止のため提供先は審査済みの組織に限定する。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-16T21:44:56",
-      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004100/10015001/2048",
-      "body_ja": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見\n米Googleは12月16日（現地時間）、サイバーセキュリティに特化した新たなフロンティアAIモデル「Gemini Titanium」（チタニウム）を発表した。AIを悪用したサイバー攻撃が増加する中、重大な脆弱性の発見から検証、修正までを迅速化し、防御側の能力を高めることを目的とする。Google社内の一部のチームや、厳格な審査を通過したサイバー防御組織への提供を開始した。\nGoogleは9月以降、「Gemini 4 Argon」「Gemini 4 Carbon」「Gemini 4 Hydrogen」と、元素名を冠した汎用AIモデルを相次いで発表してきた。Titaniumはこれらとは異なり、汎用モデルとして安全に提供できる範囲を超えた高度なサイバーセキュリティ能力を備える専用モデルだ。\n脆弱性の発見、悪用可能性の検証、侵入テスト、修正パッチの生成に加え、従来のGeminiモデ"
-    },
-    {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-16T20:48:54",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692"
-    },
-    {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-16T20:40:00",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024"
-    },
-    {
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-16T20:38:07",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653"
-    },
-    {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-16T19:13:34",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800"
-    },
-    {
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-16T18:00:00",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809"
-    },
-    {
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-16T17:39:53",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800"
-    },
-    {
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-16T15:54:58",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882"
+      "published": "2026-12-17T02:37:24",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/17/2000004122/10015041/2048",
+      "body_ja": "Share\nChatGPTに「PayPayプラグイン」 会話に合わせてPayPayクーポン提案、ワンタップで獲得\n                                公開\n                                    \n                            \nPayPayは17日、米OpenAIのチャットAI「ChatGPT」向けに、会話の内容に合った「PayPayクーポン」を表示し、ChatGPT上で獲得できるプラグインの提供を始めた。クーポンの獲得には、PayPayアカウントとの連携と、情報提供への同意が必要。\nChatGPTのチャット画面で「＋」ボタンをタップし、プラグイン一覧から「PayPay」アプリを呼び出した上でチャットすると利用できる。\n例えば「渋谷でランチ」と相談すれば、渋谷周辺でランチに使えるPayPayクーポンがあれば表示する。PayPayアカウントと連携していればタップするだけで獲得でき、対象店舗でのPayPa"
     },
     {
       "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
@@ -345,17 +392,6 @@
       "published": "2026-12-16T10:00:00"
     },
     {
-      "title": "AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
-      "summary": "業務でAIを利用する組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41％にとどまることがGartnerの調査で分かった。実効性のあるガバナンスを阻む最大の障壁として、組織の44％が挙げたのは技術以外の要素だった。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-16T07:00:00",
-      "image_url": "https://image.itmedia.co.jp/enterprise/articles/2612/16/cover_news026.jpg",
-      "body_ja": "業務でAIを利用する組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41％にとどまることがGartnerの調査で分かった。実効性のあるガバナンスを阻む最大の障壁として、組織の44％が挙げたのは技術以外の要素だった。\nこの記事は会員限定です。会員登録すると全てご覧いただけます。\n業務でAIを利用する組織が増える一方、AIを統制する体制の整備は遅れており、AIの効果を算定する際に統制に要する費用を含めていない組織も多い。\n調査会社のGartnerは2026年12月14日（現地時間）、企業のAIガバナンスについての調査結果を発表した。少なくとも1つの業務プロセスでAIを利用している組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備している組織は41％にとどまることが分かった。\nGartnerは、技術的な統制手段を利用できても、それだけでは実効性のあるAIガバナンスにならないと指摘する。回答した組織の44％が最大の障壁に挙げたのは、技術以外の要素だ"
-    },
-    {
       "title": "The Download: Teaching robots to move and the AI clone economy",
       "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Roboti",
@@ -363,15 +399,6 @@
       "icon": "🔬",
       "lang": "en",
       "published": "2026-12-15T13:10:00"
-    },
-    {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders",
-      "source": "MIT Tech Review",
-      "icon": "🔬",
-      "lang": "en",
-      "published": "2026-12-15T08:24:23"
     },
     {
       "title": "シフト作成AIおすすめ10選！ChatGPTで無料で作る手順も解説",
@@ -383,33 +410,6 @@
       "published": "2026-12-14T19:09:33",
       "image_url": "https://ainow.ai/wp-content/uploads/2026/12/thumbnail-9.jpg",
       "body_ja": "シフト作成AIとは、スタッフの希望休や必要人数などの条件をもとに、シフト表のたたき台を自動で作るAIです。ChatGPTのような生成AIと、AIを搭載したシフト管理ツールの2種類があります。\n希望休の回収から人員の過不足調整まで、毎月のシフト作成に何時間も取られている店長や施設管理者の方は多いでしょう。\n自社の勤務ルールに合わないAIを選ぶと、手直しの手間が減らず導入費用が無駄になります。反対に合う方式を選べば、作成時間の短縮と属人化の解消を同時に進められます。\n本記事では、2026年12月時点の公式情報で確認したおすすめツール10選と、ChatGPTで無料でシフトを作る5ステップを中心に解説します。\n読み終えるころには、自社に合う方式を判断し、今日からシフト案づくりを試せるはずです。まずは2種類の違いから確認していきましょう。\nシフト作成AIは生成AI型と専用ツール型の2種類\nシフト作成AIは、無料ですぐ試せる生成AI型と、運用まで任せられる専用ツール型に分かれます。主な違いは以下のと"
-    },
-    {
-      "title": "We might be easier to clone than we think",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New",
-      "source": "MIT Tech Review",
-      "icon": "🔬",
-      "lang": "en",
-      "published": "2026-12-14T18:07:49"
-    },
-    {
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. ",
-      "source": "MIT Tech Review",
-      "icon": "🔬",
-      "lang": "en",
-      "published": "2026-12-14T13:10:00"
-    },
-    {
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st",
-      "source": "MIT Tech Review",
-      "icon": "🔬",
-      "lang": "en",
-      "published": "2026-12-14T10:00:00"
     },
     {
       "title": "自律型AIエージェントとは？任せられる範囲とおすすめツール・事例を解説",
@@ -511,6 +511,6 @@
       "body_ja": "AI人事評価とは、目標設定の添削や実績の整理、評価コメントの下書きをAIに任せ、評価者が最終判断に集中できるようにする仕組みです。\n「評価期間のたびに管理職の負担が大きく、評価のばらつきへの不満も出ている。AIで改善したいが、AIに人を評価させてよいのか判断がつかない」と悩む人事担当者は少なくありません。\nAIは、評価の材料づくりを任せ、処遇の決定は人が担うと線引きすれば、公平性を損なわずに評価工数を減らせます。反対に、線引きをしないまま導入すると、従業員の不信を招き、評価制度そのものが揺らぐでしょう。\n本記事では、評価プロセスを工程ごとに分けた「AIに任せる範囲」の線引きを中心に、国内の導入事例と、そのまま使えるプロンプト例を紹介します。\n読み終えるころには、次の評価期間から試せる業務を選び、経営層や従業員に説明できる導入案を描けるようになります。まずはAI人事評価の仕組みから確認していきましょう。\nAI人事評価とは？AIが評価を支援する仕組み\nAI人事評価とは、評価に必要な情報の収集"
     }
   ],
-  "last_updated": "2026-12-17T11:01:07.934918+09:00",
+  "last_updated": "2026-12-18T10:10:57.859065+09:00",
   "count": 50
 }
