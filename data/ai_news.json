@@ -1,252 +1,363 @@
 {
   "articles": [
     {
-      "title": "LAMZU「Maya X V2」「Maya S V2」国内発売、45〜47gで有線・無線とも最大8000Hz",
-      "url": "https://ascii.jp/elem/000/004/462/4462624/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/21/4568223/s/999e20491b0b99b9.png\" width=\"60\" />LAMZUのゲーミングマウス「Maya X V2」「Maya S V2」が12月24日から国内で順次発売。価格は各2万2000円。X V2は47g、S V2は45g（いずれも±2g）で、新センサー「PAW NEXT I」を搭載し、有線・無線ともに最大8000Hzのポーリングレートに対応する。</p><br clear=\"left\" />",
+      "title": "仕事の効率が上がるなんてレベルじゃない　OpenAIの新モデル「GPT-Ada」が見せた信じがたい能力",
+      "url": "https://ascii.jp/elem/000/004/463/4463031/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/22/4569036/s/6847dfd1f6792b8b.png\" width=\"60\" />仕様書を渡すだけでCPUを設計し、映画の映像を見せれば登場人物や世界観を再現した3Dゲームを作れる。OpenAIが12月21日に発表した新しいAIモデル「GPT-Ada」が、信じられないような作業を次々とこなし、コミュニティを驚かせている。</p><br clear=\"left\" />",
       "source": "ASCII AI",
       "icon": "📡",
       "lang": "ja",
-      "published": "2026-12-21T00:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/21/4568223/s/999e20491b0b99b9.png"
+      "published": "2026-12-22T02:40:00",
+      "image_url": "https://ascii.jp/img/2026/12/22/4569036/s/6847dfd1f6792b8b.png"
     },
     {
-      "title": "Zoom「AI Launchpad」発表、AIスタートアップに最大15万米ドル分の利用クレジット",
-      "url": "https://ascii.jp/elem/000/004/462/4462617/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/21/4568217/s/22bc0526b189d87b.png\" width=\"60\" />Zoomは、音声・言語・会話型AIを開発するスタートアップ向けに「AI Launchpad」を発表。株式提供を求めず、1社あたり最大15万米ドル相当の「Zoom AI Services」利用クレジットを最長12カ月提供する。日本からも応募できる。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-21T00:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/21/4568217/s/22bc0526b189d87b.png"
-    },
-    {
-      "title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開　動画入力にも対応",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
-      "summary": "Metaは、ローカルで動作するオープンウェイトのAIモデル「Muse Glimmer 1.5」を公開した。300億パラメータで動画入力や約105万トークンのコンテキストに対応し、400億未満の同種モデルで性能首位を獲得。4ビット量子化版や推論エンジンも用意し、Apache 2.0で商用利用もできる。",
+      "title": "年末年始は「Claude」の利用枠が2倍に　「Opus 5.6を楽しんで」　有料ユーザー向け",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
+      "summary": "米Anthropicが、AIサービス「Claude」の利用枠を2倍にする期間限定キャンペーンを開催中だ。",
       "source": "ITmedia AI+",
       "icon": "🇯🇵",
       "lang": "ja",
-      "published": "2026-12-20T23:29:15",
-      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/21/2000004215/10015393/2048",
-      "body_ja": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開 動画入力にも対応\n米Metaは12月18日（現地時間）、AIエージェントやコーディング向けのオープンウェイトモデル「Muse Glimmer 1.5」を公開した。パラメータ数300億のマルチモーダルモデルで、Macやコンシューマー向けGPUを1基搭載したPCで動作する。インターネットに接続していない環境でも利用できる。\n上位モデル「Muse Wonder」の知識を蒸留したモデルで、従来の「Muse Glimmer 1.0」と同じパラメータ数ながら、コーディングや複数ステップにわたるタスクの自律的な実行能力を大幅に向上させた。テキストと画像に加えて動画の入力にも対応し、コンテキストウィンドウは約105万トークンに拡大した。出力はテキストのみで、音声の入出力には対応しない。\nソフトウェアの開発やデバッグ、文書やグラフの分析、外部ツールを組み合わせた業務の自動化などに利用できる。Metaは公式ブログで、CSVファイ"
+      "published": "2026-12-22T02:28:52",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/22/2000004276/10015565/2048",
+      "body_ja": "Share\n年末年始は「Claude」の利用枠が2倍に 「Opus 5.6を楽しんで」 有料ユーザー向け（1/2 ページ）\n                                公開\n                                    \n                            \n米Anthropicが、AIサービス「Claude」の利用枠を2倍にする期間限定キャンペーンを開催中だ。2027年1月4日午前9時（日本時間、以下同）まで、5時間および1週間ごとの利用上限に対し、使用量を半分でカウントする。\n対象は、Pro、Max、Ultra、Team、シートベースのEnterpriseプランのユーザーで、自動的に適用される。ただし、26年12月22日午前3時までに登録したアカウント・組織に限る。\nAnthropicは同日、新たなAIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を発表していた。今回のキャンペーンに際"
     },
     {
-      "title": "「AIツールを足しただけ」からどう脱却する？　PoC止まりを越えた企業の共通点",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
-      "summary": "AIツールを導入したのに現場が変わらない企業と、成果を出した企業は何が違うのか。30分かかっていた手続き業務を2分に縮めた企業の事例を基に、PoC（実証実験）を越えるための業務プロセスの見直し方と、人とAIの役割分担の決め方を解説する。",
+      "title": "エージェンティックAIで72％が予算超過　見落とされがちな「推論以外」のコストとは",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
+      "summary": "エージェンティックAIへの支出が過去12カ月間で予算を超過した組織は72％に上ることを、IDCが明らかにした。推論コストは支出の一部にとどまり、品質評価やレッドチーミング、人材の確保にかかる費用を予算計画に計上していない組織が多いという。",
       "source": "ITmedia AI+",
       "icon": "🇯🇵",
       "lang": "ja",
-      "published": "2026-12-20T23:00:00",
-      "image_url": "https://image.itmedia.co.jp/enterprise/articles/2612/18/cover_news006.jpg",
-      "body_ja": "AIツールを導入したのに現場が変わらない企業と、成果を出した企業は何が違うのか。30分かかっていた手続き業務を2分に縮めた企業の事例を基に、PoC（実証実験）を越えるための業務プロセスの見直し方と、人とAIの役割分担の決め方を解説する。\nこの記事は会員限定です。会員登録すると全てご覧いただけます。\n本稿は、アイティメディアが主催したイベント「ITmedia Enterprise IT Summit 2026 Summer」（開催日：2026年8月3〜7日）でイントラマート《2026年10月1日にNTTデータ イントラマートから社名変更》の五十嵐和貴氏（SMC事業本部 ビジネスアライアンス事業部 クラウドセールスグループ クラウドセールスチーム チームリーダー）が「なぜ、AIは経営成果に直結しないのか？ 〜ヒト・AI・業務プロセスをつなぐ実装の壁〜」というテーマで講演した内容を編集部で再構成したものだ。\nAIツールを導入した企業の多くで、効果が個人の作業効率化にとどまり、業務プロセスや経営"
+      "published": "2026-12-22T02:28:00",
+      "image_url": "https://image.itmedia.co.jp/enterprise/articles/2612/22/cover_news029.jpg",
+      "body_ja": "エージェンティックAIへの支出が過去12カ月間で予算を超過した組織は72％に上ることを、IDCが明らかにした。推論コストは支出の一部にとどまり、品質評価やレッドチーミング、人材の確保にかかる費用を予算計画に計上していない組織が多いという。\nエージェンティックAIを業務に利用する組織では、推論コストに加えて、品質評価やレッドチーミング、人材の確保にかかる費用をどのように見積もり、管理するかがIT部門の課題になる。\nIDCによると、過去12カ月間にエージェンティックAIの支出が予算を超えた組織は、世界の全業界で72％だった。26％の組織は超過幅が25％を超え、50％を超えた組織もある。\nIDCのアレッサンドロ・ペリッリ氏（AIエコノミクス担当リサーチバイスプレジデント）によると、予算超過の大半は意図したものではなく、予算を超過する組織は増え続けている。同氏は、推論コストがAI製品やサービスに対する支出全体の一部にすぎず、組織の成熟度によっては、関連コストを予算計画に計上していないケースもある"
     },
     {
-      "title": "日本のAIは米中に振り回され続けるのか　3人の識者に聞く「ソブリンAI」の本当の意味",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
-      "summary": "2026年6月、米国政府は米Anthropicの最先端AIモデルについて外国籍者のアクセス制限を命じた。同盟国であっても、米国製AIを使い続けられる保証はない。そこで注目されるのが「ソブリンAI」だ。国産モデルを作ればいいのか、データを国内に置けば済むのか。政策、モデル開発、企業支援の第一線に立つ3人に聞くと、日本企業が見落としがちな論点が浮かび上がった。",
+      "title": "大塚商会が「AI社員」にAIエージェントを組み込み　メール処理1日100件超、通話分析も自動化",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
+      "summary": "大塚商会の営業支援センターは、RPAなどにも社員IDを割り振り、「AI社員」として業務の一部を担わせている。その第4段階としてAIエージェントの開発を進め、既存システムとの連携やAI社員の管理方法を整備している。",
       "source": "ITmedia AI+",
       "icon": "🇯🇵",
       "lang": "ja",
-      "published": "2026-12-20T23:00:00",
-      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/21/2000004162/10015294/2048",
-      "body_ja": "日本のAIは米中に振り回され続けるのか 3人の識者に聞く「ソブリンAI」の本当の意味（1/3 ページ）\nAIを巡る地政学的な緊張が高まっている。2026年6月、米国政府は米AnthropicのフロンティアAIモデル「Claude Mythos 5」と「Fable 5」について、外国籍者によるアクセスを制限するよう同社に命じた。この措置は一時的なものにとどまったが、各国がAI主権について再考する契機になったとされる。\nまた、26年11月には、米国政府による迂回輸出規制の強化を受け、米NVIDIAが同社製チップを搭載したサーバの東南アジア複数国に向けた出荷を停止するよう、米Dellや米Supermicroなどのパートナーに指示したと報じられた。\nこうした動きを背景に注目されるのが「ソブリンAI」という概念だ。しかし、この言葉が何を意味するのかは必ずしも明確ではない。自国でAIモデルを開発することなのか、国内のデータセンターでAIを運用することなのか。それとも、AIを自らの意思で制御できる状態"
+      "published": "2026-12-22T02:25:00",
+      "image_url": "https://image.itmedia.co.jp/enterprise/articles/2612/22/cover_news031.jpg",
+      "body_ja": "大塚商会の営業支援センターは、RPAなどにも社員IDを割り振り、「AI社員」として業務の一部を担わせている。その第4段階としてAIエージェントの開発を進め、既存システムとの連携やAI社員の管理方法を整備している。\nAIエージェントを業務に組み込む企業では、既存システムとの連携に加え、AIに与える権限の管理や、人が判断、承認する工程の設計が課題になる。\n大塚商会の営業支援センターは、RPAなどにも社員IDを割り振り、認証・権限管理と人による監督の下で業務の一部を担う「AI社員（デジタルワーカー）」と位置付けている。RPA、チャットbot、ワークフローの順に業務の自動化と内製化を進めてきた同センターは現在、第4フェーズとしてAIエージェントの開発と実装に取り組んでいる。この取り組みは、同センターが進める「SSC Smart Work AI Project」の一環だ。\n営業支援センターは、「オフィスまるごと」を掲げる大塚商会の営業活動を後方で支援し、IT商材の問い合わせ対応や事務処理を担う部門"
     },
     {
-      "title": "CFD販売、CrowxisのPlatinum電源2製品とロープロ対応RX 9050を12月25日発売",
-      "url": "https://ascii.jp/elem/000/004/462/4462619/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/21/4568219/s/3c55d22bdf3515e1.jpg\" width=\"60\" />CFD販売は12月25日、CrowxisのPlatinum認証取得ATX電源とロープロファイル対応のRadeon RX 9050搭載ボードを発売。価格は750W電源が1万6980円前後、850W電源が1万8980円前後、8GB GDDR6搭載のRX 9050ボードが4万7800円前後の見込み。</p><br clear=\"left\" />",
+      "title": "【本日発売】具材どっかん！ 丸源ラーメンの「特製肉そば」、味玉もチャーシューも",
+      "url": "https://ascii.jp/elem/000/004/463/4463030/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/08/4562447/s/420beaf729437701.png\" width=\"60\" />丸源ラーメンは12月22日から「特製肉そば」（1089円）を発売します。名物「肉そば」が具だくさんの特別仕様に！</p><br clear=\"left\" />",
       "source": "ASCII AI",
       "icon": "📡",
       "lang": "ja",
-      "published": "2026-12-20T23:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/21/4568219/s/3c55d22bdf3515e1.jpg"
+      "published": "2026-12-22T02:15:00",
+      "image_url": "https://ascii.jp/img/2026/12/08/4562447/s/420beaf729437701.png"
     },
     {
-      "title": "今年のIT障害続発で「電話・FAX」一時復権？／AIトークンの8割はエージェントが消費／「OS・PHPともサポート切れ」環境をPHP脆弱性が直撃、ほか",
-      "url": "https://ascii.jp/elem/000/004/462/4462536/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/19/4567882/s/fca243a02a3f2a46.jpg\" width=\"60\" />2026年の最終回となる今回（2026年12月12日～12月18日）は、AIエージェントが人間をはるかに上回るようになったトークン消費トレンド、「PHP2Shell」脆弱性への対応で浮き彫りとなった“OS・PHPの両方ともEOL”環境の多さ、国内企業の半数が影響を受けた2026年のITサービス／システム障害と「電話・FAX」の一時復権、企業における体系的AIガバナンス",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-20T23:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/19/4567882/s/fca243a02a3f2a46.jpg"
-    },
-    {
-      "title": "ついに本格3DゲームさえAIで作れるように　「GPT-6.3 Astra」の衝撃",
-      "url": "https://ascii.jp/elem/000/004/462/4462563/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/20/4567957/s/fcdd86f8c76d4a65.png\" width=\"60\" />GPT-6.3 Astraを使い、筆者がコードを書かずに3Dシューティングゲーム「雷鳴」を制作。AIの自動レビューと人間が感じる面白さのずれを振り返り、学習データの動向とゲーム制作の今後を考察する。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-20T22:30:00",
-      "image_url": "https://ascii.jp/img/2026/12/20/4567957/s/fcdd86f8c76d4a65.png"
-    },
-    {
-      "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
-      "summary": "Metaは、AIエージェント「Muse」の会話から抽出した興味・関心の情報をInstagramやFacebookと共有する新機能「Interests Connector」を発表した。早ければ2027年3月31日から広告にも活用する。新規ユーザーは初期設定で有効になっており、無効化しても取得済み情報の利用は続く可能性がある。",
+      "title": "Amazon、AIアシスタント「Instinct」と買い物で提携　決済はAmazonで",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
+      "summary": "Amazonは、Spear Street TechnologyのAIアシスタント「Instinct」と提携したと発表した。米国ユーザー向けに、iMessageやRCSでの買い物の相談に対し「Alexa for Shopping」を通じて商品を提案する。決済はAmazonのアプリやWebで行う。",
       "source": "ITmedia AI+",
       "icon": "🇯🇵",
       "lang": "ja",
-      "published": "2026-12-20T22:25:27",
-      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/21/2000004214/10015389/2048",
-      "body_ja": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性\n米Metaは12月18日（現地時間）、パーソナルAIエージェント「Muse」に、ユーザーの興味や関心に関する情報を「Instagram」や「Facebook」などと共有する新機能「Interests Connector」を追加すると発表した。今後数日かけて大半の地域で展開し、早ければ2027年3月31日から広告のパーソナライズにも利用する。日本での提供開始時期は明示していない。\nMuseは、Metaが9月8日に米国で提供を開始したAIエージェントだ。メールの送信や旅行の予約、買い物などを代行するもので、基本機能は無料。10月23日には日本でも提供を開始し、その後も音声対話や画像・動画生成、外部サービスとの連携などの機能を拡充してきた。Metaによると、既に世界で数百万人が利用している。\nInterests Connectorを有効にすると、Museはユーザーとの会話を基に、趣味や嗜好"
+      "published": "2026-12-22T02:14:07",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/22/2000004275/10015564/2048",
+      "body_ja": "Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで\n米Amazonは12月21日（現地時間）、パーソナルAIアシスタント「Instinct」との提携を発表した。Instinctに買い物の相談をすると、Amazonの買い物AI「Alexa for Shopping」の機能を使ったお薦め商品が表示されるようになる。対象は米国のInstinctユーザー全員で、日本ではInstinct自体は使えるものの、この連携は利用できない。\nInstinctは、米新興企業Spear Street Technologyが手掛ける。ユーザーがメッセージで用件を伝えると、飲食店の予約や航空券探し、請求の支払いなどを代行するAIアシスタントだ。\n連携を使うための設定は不要だ。Amazonアカウントを持っていなくても、商品の提案は受けられる。Amazonは対応する窓口としてiMessageとRCSを挙げており、Instinctは自社のiOS／Androidアプリでも使えるとしている"
     },
     {
-      "title": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/",
-      "summary": "「Google Workspace」の開発AI統合やOpenAI「GPT-6.3 Astra」「Skydive」の発表、「Microsoft 365 Copilot」の拡張機能など、情シスやIT担当者が押さえるべき12月11?17日のニュースをピックアップ。重要度順に要点を整理する。",
+      "title": "焼肉食べ放題770円値下げ！ 安楽亭がまた値下げ、本日から新メニューも",
+      "url": "https://ascii.jp/elem/000/004/462/4462868/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/22/4569002/s/4c5027c0eca8026f.jpg\" width=\"60\" />焼肉チェーン「安楽亭」は12月22日より、食べ放題メニューをリニューアルします。デラックスコースは770円値下げ。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-22T02:05:00",
+      "image_url": "https://ascii.jp/img/2026/12/22/4569002/s/4c5027c0eca8026f.jpg"
+    },
+    {
+      "title": "HPEの2027年度方針は「Agentic Enterprise」― 人とAIの協働を支える“自律型IT基盤”へ",
+      "url": "https://ascii.jp/elem/000/004/462/4462626/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/21/4568251/s/054668440860b3a5.jpg\" width=\"60\" />日本ヒューレット・パッカード（HPE）は、2027会計年度（2026年11月～2027年10月期）の事業方針説明会を開催。今期新たに掲げた事業方針は「Empowering transformation towards Agentic Enterprise」だ。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-22T02:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/21/4568251/s/054668440860b3a5.jpg"
+    },
+    {
+      "title": "趣味データの置き場問題、みんなはどうしてる？　筆者は読み出し最大2000MB/秒の「サンディスク エクストリーム ポータブルSSD」で解決",
+      "url": "https://ascii.jp/elem/000/004/462/4462349/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/18/4567502/s/086e8e70bcd147f8.jpg\" width=\"60\" />サンディスクから、読み出し最大2000MB/秒、重さ46.9gの外付けSSD「サンディスク エクストリーム ポータブルSSD」が登場した。イベント撮影からゲームまで、趣味の大容量データを扱う1日に本製品を連れ出し、使い勝手をチェックした。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-22T02:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/18/4567502/s/086e8e70bcd147f8.jpg"
+    },
+    {
+      "title": "最大3回の渡航金支援で欧州進出へ オーストリアのスタートアップ支援プログラム「GO AUSTRIA」",
+      "url": "https://ascii.jp/elem/000/004/462/4462315/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/18/4567451/s/a67b048e2fe92c11.jpg\" width=\"60\" />オーストリアのスタートアップ支援組織「GLOBAL INCUBATOR NETWORK AUSTRIA（GIN Austria）のブースでは、海外スタートアップの進出支援プログラム「GO AUSTRIA」を紹介していた。同プログラムの日本アンバサダーを務めるMarcel RASINGER氏に、最大3回の渡航支援の仕組みと日本企業の活用事例を聞いた。</p><br cl",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-22T02:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/18/4567451/s/a67b048e2fe92c11.jpg"
+    },
+    {
+      "title": "最近、流行りのMetaのAIエージェント「Muse」って何？",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004243/",
+      "summary": "最近、SNSを中心に話題になっているMetaのAIエージェント「Muse」。指示するだけで情報収集やメール送信、外部サービスの操作まで実行できるといいます。機能や仕組みを見ながら、企業での活用方法を考えてみます。",
       "source": "ITmedia AI+",
       "icon": "🇯🇵",
       "lang": "ja",
-      "published": "2026-12-20T22:00:00",
-      "image_url": "https://kn.itmedia.co.jp/kn/article/ogp/2612/21/2000004194/10015274/2048",
-      "body_ja": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ\n「Google Workspace」の開発AI統合やOpenAI「GPT-6.3 Astra」「Skydive」の発表、「Microsoft 365 Copilot」の拡張機能など、情シスやIT担当者が押さえるべき12月11～17日のニュースをピックアップ。重要度順に要点を整理する。\n2026年12月11～17日は、AIエージェントの「長時間・高速な自律稼働」と既存業務基盤への「開発AI統合および管理統制の強化」という2つの動きが重なった。OpenAIは1日以上の自律作業や音声・動画の直接認識に対応する「GPT-6.3 Astra」と、従来の10倍超の速度でPCを操作する「Skydive」を相次いで公開し、Perplexityも複数社モデルを併用できる長時間稼働の開発エージェントを投入した。\n管理面で優先的に確認したいのが「Google Workspace」の更新だ。クラウドの別途設定なしに開発基盤「Google"
+      "published": "2026-12-22T01:38:41",
+      "image_url": "https://kn.itmedia.co.jp/kn/article/ogp/2612/22/2000004243/10015435/2048",
+      "body_ja": "最近、流行りのMetaのAIエージェント「Muse」って何？\n最近、SNSを中心に話題になっているMetaのAIエージェント「Muse」。指示するだけで情報収集やメール送信、外部サービスの操作まで実行できるといいます。機能や仕組みを見ながら、企業での活用方法を考えてみます。\n指示に応じて複数の工程を組み立て、外部のアプリケーションやサービスを操作する「AIエージェント」。その一つとして、最近話題に挙がることが増えているのが、Metaの「Muse」です。\nMuseは、ユーザーから頼まれたことに応じて、作業の手順を考え、一つずつ実行するサービスです。メールを送ったり、Webサイトで情報を調べたり、フォームに入力したりと、チャットで答えるだけでなく、実際の操作までできるのが特徴です。\n2026年9月に発表され、同年10月には日本でも提供が始まりました。また、Metaは小規模事業者向けに、業務ツールとの連携やビジネス向けの機能を追加した「Muse for Small Business」も発表しま"
     },
     {
-      "title": "30万円以下で32GBメモリー＋RX 9060 XT搭載！ ゲーム2本がもらえるキャンペーンも実施中",
-      "url": "https://ascii.jp/elem/000/004/462/4462324/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/18/4567473/s/69e6bec0c97c1bd3.jpg\" width=\"60\" />32GB DDR5メモリーとVRAM 16GBのRadeon RX 9060 XTを標準搭載し、28万9800円で購入できるSTORMのデスクトップPC。対象ゲーム7タイトルから好きな2本を選べる購入特典も用意されています。</p><br clear=\"left\" />",
+      "title": "Meta、「Muse Network」発表　パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+      "summary": "Metaは、家族や同僚のAIエージェント「Muse」と自分のMuseを接続し、日程調整や共同作業を代行させる新機能「Muse Network」を発表した。日本を含む全提供地域で利用でき、Facebookの友達やInstagramの相互フォロー相手と接続できる。相手ごとに共有ルールも細かく設定可能だ。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-22T01:31:26",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/22/2000004273/10015556/2048",
+      "body_ja": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行\n米Metaは12月21日（現地時間）、パーソナルAIエージェント「Muse」の新機能「Muse Network」を発表した。家族や友人、同僚などのMuseと自分のMuseを接続し、AIエージェント同士で情報交換や日程調整、共同プロジェクトの進行などを任せられるようにするものだ。日本を含むMuseの全提供地域で利用可能になる。追加料金の有無や利用上限については明示していない。\nMuseは、Metaが9月に発表したパーソナルAIエージェントだ。メールの送信や旅行の予約、買い物などを代行するもので、基本機能は無料。10月23日には日本でも提供を開始している。\nMuse Networkを利用するには、Museアプリのサイドメニューに追加された「Museのネットワーク」タブから相手を招待するか、Museに招待の送信を依頼する。なりすましを防ぐため、Facebookで友達になっている相手か、"
+    },
+    {
+      "title": "【中高生対象・参加無料】探究学習の「行動」を評価する「探究アクションコンテスト」を大阪で開催",
+      "url": "https://ascii.jp/elem/000/004/463/4463038/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg\" width=\"60\" />【中高生対象・参加無料】探究学習の「行動」を評価する「探究アクションコンテスト」を大阪で開催</p><br clear=\"left\" />",
       "source": "ASCII AI",
       "icon": "📡",
       "lang": "ja",
-      "published": "2026-12-20T22:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/18/4567473/s/69e6bec0c97c1bd3.jpg"
+      "published": "2026-12-22T01:20:00",
+      "image_url": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg"
     },
     {
-      "title": "最短当日着金や最大85％の為替手数料削減を目指す、法人向け海外送金サービス",
-      "url": "https://ascii.jp/elem/000/004/461/4461685/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/16/4566422/s/87dc4c3fb55542ba.jpg\" width=\"60\" />株式会社RemitAidは12月14日、法人向け海外送金サービス「ラクヤス決済 送金」を12月1日に正式提供開始したと発表した。</p><br clear=\"left\" />",
+      "title": "サソリ型の近未来風ゲーミングチェア「ScorpTokyo」、公式サイトを全面リニューアル",
+      "url": "https://ascii.jp/elem/000/004/463/4463091/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg\" width=\"60\" />サソリ型の近未来風ゲーミングチェア「ScorpTokyo」、公式サイトを全面リニューアル</p><br clear=\"left\" />",
       "source": "ASCII AI",
       "icon": "📡",
       "lang": "ja",
-      "published": "2026-12-20T22:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/16/4566422/s/87dc4c3fb55542ba.jpg"
+      "published": "2026-12-22T01:10:00",
+      "image_url": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg"
     },
     {
-      "title": "脳科学デバイスでJR東夜勤社員の仮眠をサポート",
-      "url": "https://ascii.jp/elem/000/004/461/4461674/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/16/4566411/s/1841d8f0121d7d38.jpg\" width=\"60\" />JR東日本スタートアップ株式会社は12月11日、ニューロテクノロジーの社会実装を推進するVIE株式会社への出資を決定したと発表した。</p><br clear=\"left\" />",
+      "title": "Innovation BASE 北海道、札幌市の「大札新パートナーズ」に参画　AI:Promoを活用したSNS発信などを通じ、札幌都心部の再開発と企業誘致をPR",
+      "url": "https://ascii.jp/elem/000/004/463/4463069/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg\" width=\"60\" />Innovation BASE 北海道、札幌市の「大札新パートナーズ」に参画　AI:Promoを活用したSNS発信などを通じ、札幌都心部の再開発と企業誘致をPR</p><br clear=\"left\" />",
       "source": "ASCII AI",
       "icon": "📡",
       "lang": "ja",
-      "published": "2026-12-20T22:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/16/4566411/s/1841d8f0121d7d38.jpg"
+      "published": "2026-12-22T01:10:00",
+      "image_url": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg"
     },
     {
-      "title": "月面を目指す電動バイク、災害救援にも活きる――発災時の初動対応と交通状況把握を支える技術",
-      "url": "https://ascii.jp/elem/000/004/460/4460748/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/14/4565272/s/db22cb6fd394648a.jpg\" width=\"60\" />一般社団法人日本自動車工業会が主催する「Japan Mobility Show Bizweek 2026」が、2026年10月13日から16日までの4日間、幕張メッセにおいてデジタル技術の総合展「CEATEC 2026」と併開催された。</p><br clear=\"left\" />",
+      "title": "江崎グリコと北海道乳業、宮城県～関東間でチルド幹線便の共同輸送を開始",
+      "url": "https://ascii.jp/elem/000/004/463/4463068/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg\" width=\"60\" />江崎グリコと北海道乳業、宮城県～関東間でチルド幹線便の共同輸送を開始</p><br clear=\"left\" />",
       "source": "ASCII AI",
       "icon": "📡",
       "lang": "ja",
-      "published": "2026-12-20T22:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/14/4565272/s/db22cb6fd394648a.jpg"
+      "published": "2026-12-22T01:10:00",
+      "image_url": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg"
     },
     {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表　出力トークン節約でも「Mythos」「Titanium」超えうたう",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/",
+      "summary": "OpenAIがセキュリティ特化モデル「GPT-6.2 Cyber」を発表。攻撃コードの作成能力を測る評価で「Gemini Titanium」「Claude Mythos 5.2」を上回るスコアを、より少ない出力トークンで達成したとうたう。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-22T00:30:17",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/22/2000004271/10015547/2048",
+      "body_ja": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表 出力トークン節約でも「Mythos」「Titanium」超えうたう（1/2 ページ）\n米OpenAIは12月21日（現地時間）、サイバーセキュリティに特化したAIモデル「GPT-6.2 Cyber」（以下、6.2 Cyber）を発表した。脆弱（ぜいじゃく）性を突く攻撃コードの作成能力を測るベンチマークで、米Googleの「Gemini Titanium」や米Anthropicの「Claude Mythos 5.2」（以下、Mythos 5.2）を上回るスコアを、より少ない出力トークンで達成したとうたう。\n6.2 Cyberは、同社が11月に発表した「GPT-6 Cyber」に続くモデル。攻撃コード（エクスプロイト）の発見やバグの修正、自ら作った修正パッチの検証において、同社で最も性能が高いと位置付けている。また、定性評価では「人間の介入がほとんど必要ない」ともしている。\n同社によると、Webブラウザ「Chrome」の既知の"
+    },
+    {
+      "title": "Googleの「Antigravity」にスマホ版登場　クラウドでエージェント実行、ローカルマシンの遠隔操作も",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/",
+      "summary": "Googleが、AIエージェントツール「Google Antigravity」のAndroid／iOS向けアプリを公開。クラウド環境でエージェントにタスクを任せる機能と、ローカルマシンをスマートフォンから遠隔操作する機能を利用できる。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-22T00:05:35",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/22/2000004270/10015544/2048",
+      "body_ja": "Googleの「Antigravity」にスマホ版登場 クラウドでエージェント実行、ローカルマシンの遠隔操作も（1/2 ページ）\n米Googleは12月21日（現地時間）、AIエージェントツール「Google Antigravity」（以下、Antigravity）のiOS／Android向けアプリを公開した。同社が管理するクラウド環境でAIエージェントにタスクを実行させる「リモートエージェント」と、ペアリングしたローカルマシン上のAntigravityを遠隔操作する「リモートコントロール」を利用できる。\nリモートエージェントは、Googleが管理する隔離された環境でタスクを実行する機能。PCを起動しておく必要がなく、開発中のアプリのプレビューもアプリ内で確認できる。「Google Cloud」の「Antigravity Appsプラグイン」を利用すれば、アプリから直接、Google Cloudへのデプロイや管理がが可能だという。\nリモートコントロールでは、アプリをmacOS、Windo"
+    },
+    {
+      "title": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動　第1弾は「GPT-Ada」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
+      "summary": "OpenAIは、一般公開前の最先端AIモデルを企業や研究機関に先行提供し共同開発する新プログラム「OpenAI Voyager」を発表した。第1弾として、同社内で既に活用している新モデル「GPT-Ada」を提供し、GitHub Copilotでも一部法人向けに非公開プレビューを開始。AMDやShopify、マツダなどの活用事例も紹介した。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-21T23:50:14",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/22/2000004267/10015534/2048",
+      "body_ja": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動 第1弾は「GPT-Ada」\n米OpenAIは12月21日（現地時間）、一部の企業や研究機関に最先端のAIモデルを先行提供する新プログラム「OpenAI Voyager」を発表した。一般公開前のAIモデルを使って長年の課題の解決や科学的発見を支援する取り組みだ。第1弾として、同社内で既に活用している新モデル「GPT-Ada」を提供する。\nVoyagerは、AIモデルを提供するだけでなく、OpenAIの研究者がパートナーと共同で新たなAI機能を開発するプログラムでもある。パートナーがモデルを直接利用する場合もあれば、OpenAIの研究者が開発中のモデルを使ってパートナーに代わって実験する場合もある。共同開発の成果は、今後のAIモデルの研究開発にも反映させる。\n先行利用や共同研究の事例として、米AMD、加Shopify、米Epic Games、AI動画生成サービスのHiggsfield、米Diode Compu"
+    },
+    {
+      "title": "OpenAI、新AIモデル「GPT-Ada」発表　半導体設計から宇宙物理学、3Dゲーム開発まで",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
+      "summary": "OpenAIは、「OpenAI Voyager」第1弾の新AIモデル「GPT-Ada」を発表した。半導体設計やソフト開発、ロボット制御、3Dゲーム制作、物理学研究などで高い性能を示し、複数分野で「GPT-6.3 Astra」を上回る。現時点では一般公開せず、審査を通過した企業や研究機関に限定提供する。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
+      "lang": "ja",
+      "published": "2026-12-21T23:48:55",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/22/2000004269/10015540/2048",
+      "body_ja": "OpenAI、新AIモデル「GPT-Ada」発表 半導体設計から宇宙物理学、3Dゲーム開発まで\n米OpenAIは12月21日（現地時間）、新たなAIモデル「GPT-Ada」を発表した。同日発表した最先端AIモデルの先行提供プログラム「OpenAI Voyager」の第1弾となるモデルだ。現行の最上位モデル「GPT-6.3 Astra」を複数の専門分野で上回り、半導体設計やソフトウェア開発、ロボット制御、科学研究などで従来のAIモデルでは困難だった課題に取り組めるという。\nモデル名は、計算機が将来は音楽を作曲することも可能になると考えた19世紀の数学者、エイダ・ラブレスにちなんだものだ。\n半導体設計の評価では、仕様書を基に高性能な64ビットRISC-V CPUコアをゼロから設計させた。要件を満たした設計の推定処理性能は、基準となるCPUコアの平均5.0倍だった。GPT-6.3 Astraでは2.1倍、GPT-6.2 Astraでは1.6倍だった。半導体設計能力を測るSemiAnalysis"
+    },
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
       "source": "TechCrunch AI",
       "icon": "🤖",
       "lang": "en",
-      "published": "2026-12-20T21:48:42",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800"
+      "published": "2026-12-21T21:55:48",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800"
     },
     {
-      "title": "狂乱の1年に何が起きたか、10のグラフで振り返るAIの2026年",
-      "url": "https://ascii.jp/elem/000/004/462/4462621/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2019/11/06/1510916/s/ed8de61ce6796246.png\" width=\"60\" />AIが大規模なサイバー攻撃に使われ、数学の最難問を解き、自らの改良にまで関わり始めた2026年。その一方で、AIブームは一握りの国と企業への権力集中を加速させ、データセンターへの反発や規制の動きも強まった。激動の1年を10枚のグラフで振り返る。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-21T21:35:40",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801"
+    },
+    {
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-21T20:14:47",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698"
+    },
+    {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "summary": "Pricing will remain the same for both models.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-21T19:30:00",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generate",
+      "source": "MIT Tech Review",
+      "icon": "🔬",
+      "lang": "en",
+      "published": "2026-12-21T19:26:41"
+    },
+    {
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-21T18:13:37",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706"
+    },
+    {
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-21T18:05:35",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957"
+    },
+    {
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-21T17:42:29",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602"
+    },
+    {
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-21T17:00:00",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650"
+    },
+    {
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-21T16:42:11",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024"
+    },
+    {
+      "title": "Geminiエージェントとは？3種類の違いと日本での使い方・料金を解説",
+      "url": "https://ainow.ai/2026/12/22/278726/?utm_source=rss&utm_medium=rss&utm_campaign=gemini%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f3%25e7%25a8%25ae%25e9%25a1%259e%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2581%25a8%25e6%2597%25a5%25e6%259c%25ac%25e3%2581%25a7%25e3%2581%25ae%25e4%25bd%25bf%25e3%2581%2584",
+      "summary": "<p>Gemini&#12456;&#12540;&#12472;&#12455;&#12531;&#12488;&#12392;&#12399;&#12289;&#30446;&#27161;&#12434;&#20253;&#12360;&#12427;&#12392;Gemini&#12364;&#20316;&#26989;&#12434;&#20998;&#35299;&#12375;&#12289;&#35519;&#26619;&#12363;&#12425;&#36039;&#26009;&#20316;&#25104;&#12289;&#12513;&#12540;&#125",
+      "source": "AINOW",
+      "icon": "🌸",
       "lang": "ja",
-      "published": "2026-12-20T21:48:00",
-      "image_url": "https://ascii.jp/img/2019/11/06/1510916/s/ed8de61ce6796246.png"
+      "published": "2026-12-21T15:12:08",
+      "image_url": "https://ainow.ai/wp-content/uploads/2026/12/thumbnail-12.jpg",
+      "body_ja": "Geminiエージェントとは、目標を伝えるとGeminiが作業を分解し、調査から資料作成、メールの下書きまでを代わりに進める機能です。\n「Geminiエージェントは自社で使えるのか」「日本でいつから、どのプランで使えるのか」を上司に説明できず悩むDX推進担当者は少なくありません。\n実は、Geminiエージェントには業務向け・個人向け・開発者向けの3種類があり、日本で使えるかどうかも種類ごとに異なります。違いを知らないまま検討を進めると、日本で提供されていない機能を導入候補に挙げてしまうでしょう。\n本記事では、3種類のGeminiエージェントの違いと日本での提供状況を中心に、料金と業務導入時の注意点を解説します。\n読み終えるころには、自社の契約で今すぐ試せるGeminiエージェントを見極め、社内に説明できる状態になります。まずはGeminiエージェントの基本から確認していきましょう。\nGeminiエージェントとは？目標を伝えると作業を代行するAI\nGeminiエージェントとは、質問に答える"
     },
     {
-      "title": "US Senate passes new chip export controls",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "summary": "The House could take up the bill on Monday.",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
       "source": "TechCrunch AI",
       "icon": "🤖",
       "lang": "en",
-      "published": "2026-12-20T21:05:06",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800"
+      "published": "2026-12-21T14:52:36",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675"
     },
     {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type ",
+      "source": "MIT Tech Review",
+      "icon": "🔬",
       "lang": "en",
-      "published": "2026-12-20T17:26:34",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597"
+      "published": "2026-12-21T13:10:00"
     },
     {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
+      "title": "The six worst technologies of 2026",
+      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technolog",
+      "source": "MIT Tech Review",
+      "icon": "🔬",
       "lang": "en",
-      "published": "2026-12-20T16:10:00",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675"
+      "published": "2026-12-21T10:00:00"
     },
     {
-      "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
-      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
-      "summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
+      "title": "離職防止AIの活用法を解説！予兆検知の仕組み・ツール比較と導入の注意点",
+      "url": "https://ainow.ai/2026/12/21/278714/?utm_source=rss&utm_medium=rss&utm_campaign=%25e9%259b%25a2%25e8%2581%25b7%25e9%2598%25b2%25e6%25ad%25a2ai%25e3%2581%25ae%25e6%25b4%25bb%25e7%2594%25a8%25e6%25b3%2595%25e3%2582%2592%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e4%25ba%2588%25e5%2585%2586%25e6%25a4%259c%25e7%259f%25a5%25e3%2581%25ae%25e4%25bb%2595%25e7%25b5%2584%25e3%2581%25bf%25e3%2583%25bb%25e3%2583%2584",
+      "summary": "<p>&#38626;&#32887;&#38450;&#27490;AI&#12392;&#12399;&#12289;&#21220;&#24608;&#12539;&#35413;&#20385;&#12539;&#12469;&#12540;&#12505;&#12452;&#12394;&#12393;&#12398;&#12487;&#12540;&#12479;&#12363;&#12425;&#36864;&#32887;&#12398;&#20104;&#20806;&#12434;&#35211;&#12388;&#12369;&#12289;&#26412;&#20154",
+      "source": "AINOW",
+      "icon": "🌸",
       "lang": "ja",
-      "published": "2026-12-19T23:17:45",
-      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/20/2000004210/10015358/2048",
-      "body_ja": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え\n米GoogleのAI部門Google DeepMindでAIモデルの内部動作を解明する研究チームを率いてきたニール・ナンダ氏は12月18日（現地時間）、Googleを退社したとXへの投稿で明らかにした。AIの高性能化に安全性研究が追い付いていないことを理由に挙げ、AI開発のペースを落とすよう訴えた。今後はAIのリスクを評価する米非営利組織「METR」に参加する。\nナンダ氏は2023年にGoogleに入社し、約3年間にわたって「Mechanistic Interpretability」（機械論的解釈可能性）の研究チームを率いてきた。AIモデルの内部を分析し、どのような仕組みで判断や推論を行っているのかを解明する研究分野だ。\n同氏は英Guardianのインタビューで、AI業界が「AI版チェルノブイリ」ともいうべき重大な事故を引き起こし、世論や規制当局の反発を招く可能性があると警告した。"
-    },
-    {
-      "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
-      "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-19T22:32:15",
-      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/20/2000004209/10015355/2048",
-      "body_ja": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も\n米Anthropicは12月18日（現地時間）、AI研究における「Claude」の利用に関する安全対策を拡大すると発表した。次期「Claude Opus」からLLM（大規模言語モデル）の事前学習に関する研究を制限する他、今後公開するモデルのAI研究開発能力の向上を意図的に抑える。一方、自社内で使う研究用モデルには同様の制限を設けない。この方針に対し、AI業界や米政府関係者から、技術や権力の集中を招くとの批判が上がっている。\n共同創業者で責任あるスケーリング担当責任者のサム・マッキャンドリッシュ氏が公式ブログで説明した。次期Opusでは、LLMの規模を問わず、事前学習用データ、トークナイザー、モデルのアーキテクチャ、最適化アルゴリズム、スケーリングに関する作業をブロックする。強化学習などについては当面、大部分の作業をブロックしないが、将来的には制限対象を拡大する可能性がある。\n制限が発動した"
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-19T20:43:28",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024"
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-19T20:05:57",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
-    },
-    {
-      "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-      "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-19T09:13:57",
-      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004206/10015340/2048",
-      "body_ja": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用\n米OpenAIは12月18日（現地時間）、新たな音声対話AIモデル「GPT-Live-1.2」を発表した。音声の聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重（フルデュプレックス）処理に対応した。ユーザーがスマートフォンのカメラで映しているものを見ながら、自然な会話を続けられる。\n同日から、日本を含むChatGPTの提供地域で、Plus、Pro、Business、Enterpriseの標準音声モデルとして順次提供する。ライブ映像と画面共有はiOSおよびAndroid版ChatGPTで利用できる。CodexやパーソナルAIアシスタント「dot」との音声通話にもGPT-Live-1.2を採用する。無料およびGoプランでは、音声のみをサポートする軽量版の「GPT-Live-1.2 Quip」を提供する。\nOpenAIが7月にリリースした初代「GPT-Live」は、聞き取"
+      "published": "2026-12-21T00:52:50",
+      "image_url": "https://ainow.ai/wp-content/uploads/2026/12/thumbnail-11.jpg",
+      "body_ja": "離職防止AIとは、勤怠・評価・サーベイなどのデータから退職の予兆を見つけ、本人が辞めると決める前にフォローするための仕組みです。\n「面談もサーベイも続けているのに、退職届が出てから初めて本人の不満を知る」という状況に、悩んでいる人事担当者は少なくありません。社員数に対して人事の人数が足りず、誰から声をかけるべきかを管理職の勘に頼っている企業も多いでしょう。\nAIを使えば、本人も自覚していない変化をデータから拾い、フォローの優先順位をつけられます。予兆の段階で動けるかどうかで、採用や引き継ぎにかかるコストと現場の負担は大きく変わります。\n本記事では、AIで離職リスクを検知する仕組みと、自社に合うツールの選び方、導入の5ステップを中心に解説します。\n読み終えるころには、自社に合うツールを2〜3つに絞り込み、上長に出せる導入計画を描けるようになります。まずは離職防止AIの基本から確認していきましょう。\n離職防止AIとは？予兆を検知して定着を支える仕組み\n離職防止AIとは、人事データの変化から退"
     },
     {
       "title": "AIで新卒採用は減少する？業界別データと企業が取るべき採用戦略",
@@ -258,68 +369,6 @@
       "published": "2026-12-19T08:11:28",
       "image_url": "https://ainow.ai/wp-content/uploads/2026/12/thumbnail-10.jpg",
       "body_ja": "「AIで新卒採用が減っている」という報道を受けて、経営層から自社の採用枠を見直すよう求められていないでしょうか。\n国内では約9割の企業が新卒採用数を変えないと答えています。一方で、ソフトウェア・通信や金融の業界、事務・管理系の職種では減少がはっきり表れ始めています。\n全体の数字だけを見て一律に枠を減らすと、数年後に若手と中堅が育たない空白を生みます。\n本記事では、最新調査にもとづく業界・職種別の実態と、企業が新卒採用を減らす理由と減らしすぎるリスクを中心に解説します。\n読み終えるころには、自社の新卒採用計画をどう見直すかの判断軸を持ち、経営層に根拠をもって説明できるようになります。まずは国内外の最新データから確認していきましょう。\nAIによる新卒採用の減少はすでに始まっている\nAIによる新卒採用の減少は、次の4つの動きから読み取れます。\n- 国内企業の約9割は採用数を変えないと回答している\n- 採用数が「減る」と答える企業は半年で増えている\n- メガバンクが新卒採用計画を絞っている\n-"
-    },
-    {
-      "title": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
-      "summary": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-19T04:00:00",
-      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004164/10015187/2048",
-      "body_ja": "AI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割（1/2 ページ）\n外ではノートPCを使い、家や仕事場に戻ったらディスプレイ、キーボード、マウスにつなぐ。コロナ禍以降、こうした使い方はさらに広まった感があります。FMVの2026年冬モデルでは、富士通クライアントコンピューティング（FCCL）初の周辺機器ブランド「FMV Accessory」として、ディスプレイの「FMV Display V」、キーボードの「FMV Keyboard X」、そしてマウスの「FMV Mouse X」が登場しました。\nこれらの製品は、ノートPCの持ち歩きやすさを追求してきたFMVが、戻ってきた後の机の上まで考え始めた、そんな製品群に見えます。その中でも、実際の作業中にいちばん長く手に触れるのはマウスです。価格が1万6500円（税込）のFMV Mouse Xをしばらく使ってみると、まずマウスとしての多機能さが目につきました。その中でもホイールクリックの設"
-    },
-    {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-18T23:43:27",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800"
-    },
-    {
-      "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-      "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-18T22:33:36",
-      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004199/10015300/2048",
-      "body_ja": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供\n米Googleは12月18日（現地時間）、新たなAIモデル「Gemini Helium」（ヘリウム）を発表した。処理速度とコスト効率を重視したモデルで、コーディングや複数のAIエージェントによる並列処理、日常の複雑なタスクなどに適しているという。同日から世界で順次提供を開始した。一般ユーザーは無料版のGeminiアプリでも利用できる。\nGoogleは9月以降、元素名を冠したAIモデルを相次いで発表している。高度な推論を担う「Gemini 4 Argon」や「Gemini 4 Carbon」、16日に発表したサイバー防御特化型の「Gemini Titanium」とは異なり、Heliumは11月に発表した高速・高効率モデル「Gemini 4 Hydrogen」をベースに改良した汎用モデルだ。\nAIモデルの性能を測る「Artificial Analysis Intelligence In"
-    },
-    {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-18T22:19:44",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-18T20:48:26",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-18T16:00:00",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675"
     },
     {
       "title": "The Download: Changing Hollywood’s longevity narrative",
@@ -383,33 +432,6 @@
       "icon": "🔬",
       "lang": "en",
       "published": "2026-12-17T09:40:09"
-    },
-    {
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out th",
-      "source": "MIT Tech Review",
-      "icon": "🔬",
-      "lang": "en",
-      "published": "2026-12-16T14:10:00"
-    },
-    {
-      "title": "Bots have taken over the internet. The data confirms it",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of S",
-      "source": "MIT Tech Review",
-      "icon": "🔬",
-      "lang": "en",
-      "published": "2026-12-16T14:00:00"
-    },
-    {
-      "title": "Modernizing enterprise infrastructure for AI",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
-      "source": "MIT Tech Review",
-      "icon": "🔬",
-      "lang": "en",
-      "published": "2026-12-16T13:30:00"
     },
     {
       "title": "シフト作成AIおすすめ10選！ChatGPTで無料で作る手順も解説",
@@ -487,30 +509,8 @@
       "published": "2026-12-07T17:48:21",
       "image_url": "https://ainow.ai/wp-content/uploads/2026/12/thumbnail-2.jpg",
       "body_ja": "応募者が増えて適性検査の結果を読み込む時間が足りず、面接官ごとの評価のばらつきにも悩んでいる採用担当者は多いでしょう。\nAI適性検査とは、AIが受検データを分析して活躍可能性を予測したり、Web受検の不正を監視したりする適性検査です。Web受検では生成AIに問題を解かせる不正も懸念されており、従来型の検査だけでは結果の信頼性を保ちにくくなっています。\n本記事では、AI適性検査の3つのタイプと選び方、おすすめの7製品を中心に解説します。生成AIによる不正受検に企業がどう備えるべきかも紹介します。\n読み終えたときには、自社の課題に合う製品を2〜3個に絞り込み、社内で導入理由を説明できる状態になっています。まずはAI適性検査と従来の適性検査の違いから確認していきましょう。\nAI適性検査とは？従来の適性検査との違い\nAI適性検査とは、受検結果の分析・予測や受検中の監視にAIを組み込んだ適性検査です。SPIや玉手箱のような従来型は、全国共通の基準で能力や性格を測る点に強みがあります。\n一方、AI適"
-    },
-    {
-      "title": "AI書類選考で採用を効率化する方法とメリット・注意点・導入手順を解説",
-      "url": "https://ainow.ai/2026/12/04/278623/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e6%259b%25b8%25e9%25a1%259e%25e9%2581%25b8%25e8%2580%2583%25e3%2581%25a7%25e6%258e%25a1%25e7%2594%25a8%25e3%2582%2592%25e5%258a%25b9%25e7%258e%2587%25e5%258c%2596%25e3%2581%2599%25e3%2582%258b%25e6%2596%25b9%25e6%25b3%2595%25e3%2581%25a8%25e3%2583%25a1%25e3%2583%25aa%25e3%2583%2583%25e3%2583%2588%25e3%2583%25bb%25e6%25b3%25a8",
-      "summary": "<p>&#24540;&#21215;&#26360;&#39006;&#12398;&#30906;&#35469;&#12395;&#36861;&#12431;&#12428;&#12289;&#38754;&#25509;&#35519;&#25972;&#12420;&#20505;&#35036;&#32773;&#23550;&#24540;&#12395;&#21313;&#20998;&#12394;&#26178;&#38291;&#12434;&#21106;&#12369;&#12390;&#12356;&#12394;&#12356;&#12392;&#24863;&",
-      "source": "AINOW",
-      "icon": "🌸",
-      "lang": "ja",
-      "published": "2026-12-03T16:50:21",
-      "image_url": "https://ainow.ai/wp-content/uploads/2026/12/thumbnail-1.jpg",
-      "body_ja": "応募書類の確認に追われ、面接調整や候補者対応に十分な時間を割けていないと感じる人事担当者は多いでしょう。\nAI書類選考とは、あらかじめ決めた評価基準に沿ってAIが応募書類を一次判定し、最終的な合否を人が判断する仕組みです。正しく設計すれば確認時間を大きく減らせますが、運用を誤るとバイアスや法令違反のリスクを招きます。\n本記事では、AI書類選考の2つの方式と、導入前に押さえるべきリスク対策を中心に解説します。生成AIで今日から試せる評価基準シートとプロンプト例も紹介します。\n読み終えたときには、自社の採用規模に合う方式を選び、上長や法務に導入を提案できる状態になっています。まずはAI書類選考の仕組みから確認していきましょう。\nAI書類選考は応募書類の一次判定を自動化する仕組み\nAI書類選考は、履歴書やエントリーシートをAIが読み取り、評価基準との適合度を判定する仕組みです。合否をすべてAIに任せるのではなく、人の判断を支える一次スクリーニングとして使います。\nAI書類選考で押さえたい論点は"
-    },
-    {
-      "title": "AI人材育成の進め方を5ステップで解説！階層別の育成方法と成功のコツ",
-      "url": "https://ainow.ai/2026/12/04/278611/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e4%25ba%25ba%25e6%259d%2590%25e8%2582%25b2%25e6%2588%2590%25e3%2581%25ae%25e9%2580%25b2%25e3%2582%2581%25e6%2596%25b9%25e3%2582%25925%25e3%2582%25b9%25e3%2583%2586%25e3%2583%2583%25e3%2583%2597%25e3%2581%25a7%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e9%259a%258e%25e5%25b1%25a4%25e5%2588%25a5%25e3%2581%25ae",
-      "summary": "<p>AI&#20154;&#26448;&#32946;&#25104;&#12392;&#12399;&#12289;&#33258;&#31038;&#12398;&#20107;&#26989;&#12420;&#26989;&#21209;&#12395;AI&#12434;&#27963;&#12363;&#12379;&#12427;&#20154;&#26448;&#12434;&#12289;&#31038;&#20869;&#12398;&#25945;&#32946;&#12392;&#23455;&#21209;&#32076;&#39443;&#12434;&#368",
-      "source": "AINOW",
-      "icon": "🌸",
-      "lang": "ja",
-      "published": "2026-12-03T16:12:06",
-      "image_url": "https://ainow.ai/wp-content/uploads/2026/12/thumbnail.jpg",
-      "body_ja": "AI人材育成とは、自社の事業や業務にAIを活かせる人材を、社内の教育と実務経験を通じて計画的に育てる取り組みです。\n「経営層から全社でAI人材を育てるよう指示されたが、誰に何をどの順番で学ばせればよいかわからない」と悩むDX推進や人事の担当者は少なくありません。生成AIの全社研修を一度実施したものの、業務で使う社員が増えずに次の手を探している企業も多いでしょう。\nAI人材育成は、目的と対象層を決め、研修と実務をセットで回すことで成果につながります。反対に、研修を単発で終わらせると現場に定着せず、投じた費用を経営層に説明できなくなるでしょう。\n本記事では、AI人材育成の進め方の5ステップと、経営層から一般社員までの階層別プログラム例を中心に、公的データと国内企業の事例を交えて解説します。\n読み終えるころには、自社の育成計画の骨子を描き、社内に提案できる状態になっているはずです。まずはAI人材育成で育てるべき人材の範囲から確認していきましょう。\nAI人材育成とは？企業が育てるべき人材の範囲"
     }
   ],
-  "last_updated": "2026-12-21T09:53:44.468685+09:00",
+  "last_updated": "2026-12-22T11:59:30.518991+09:00",
   "count": 50
 }
