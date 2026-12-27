@@ -1,64 +1,168 @@
 {
   "articles": [
     {
-      "title": "【本日から】ステーキが1.5倍に！ サーロインもヒレも最大450gがお値段そのまま　あさくま「肉の日」",
-      "url": "https://ascii.jp/elem/000/004/462/4462083/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/26/4571610/s/3ac4a372274cf03c.jpg\" width=\"60\" />ステーキのあさくまは12月26日・27日限定で、サーロイン・テンダーロイン・ランプの3種類を通常価格のまま50％増量。最大450gのステーキを楽しめます。</p><br clear=\"left\" />",
+      "title": "Microsoftがソフトウェア開発者向けのWindowsに本腰を入れる「Project Zenith」",
+      "url": "https://ascii.jp/elem/000/004/464/4464681/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/27/4571778/s/5e5e93fdb5899d40.png\" width=\"60\" />Microsoftは今、Windowsにおいて開発者向けの優れたユーザー体験を構築することに取り組んでいる。そのための計画が「Project Zenith」だ。</p><br clear=\"left\" />",
       "source": "ASCII AI",
       "icon": "📡",
       "lang": "ja",
-      "published": "2026-12-26T01:30:00",
-      "image_url": "https://ascii.jp/img/2026/12/26/4571610/s/3ac4a372274cf03c.jpg"
+      "published": "2026-12-27T01:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/27/4571778/s/5e5e93fdb5899d40.png"
     },
     {
-      "title": "RTX 5060搭載ゲーミングPCが25万9800円！ 年末年始特価",
-      "url": "https://ascii.jp/elem/000/004/464/4464210/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/25/4570660/s/6300859317173d4e.png\" width=\"60\" />ソフマップは2027年1月3日まで「ゲーミングPC年末年始特価」を開催。RTX 5060とRyzen 5 7500F搭載モデルを25万9800円、RTX 5070とRyzen 7 7800X3D搭載モデルを35万9800円で販売する。ノートPCも特価対象となる。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
+      "title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+      "summary": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
       "lang": "ja",
-      "published": "2026-12-26T01:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/25/4570660/s/6300859317173d4e.png"
+      "published": "2026-12-26T23:00:00",
+      "image_url": "https://image.itmedia.co.jp/enterprise/articles/2612/25/cover_news035.jpg",
+      "body_ja": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。\n社内の問い合わせ窓口が業務領域ごとに分かれていると、従業員は相談先を探す必要がある。窓口を運用する部門では、ツール費用や有人対応の工数をいかに抑えるかが課題になる。\n広告大手の電通は、従業員向けサービス基盤「PKSHA AIバックオフィス」を導入し、電通グループおよびdentsu Japan各社の約2万2600人が使うITの問い合わせ窓口と、電通の経理、法務、総務の窓口をコラボレーションツール「Microsoft Teams」（以下、Teams）上に一本化した。既存ツールや領域別の窓口を置き換え、AIの一次対応から有人対応までを1つの画面で受けられるようにした。\n従来は問い合わせ窓口が領域ごとに分かれ、従業員は質問の前に相談先を探し、"
     },
     {
-      "title": "【今月の自作PCレシピ】ガチプレイヤーが選んだ「Path of Exile 2」向け最新ゲーミングPC",
-      "url": "https://ascii.jp/elem/000/004/462/4462560/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/20/4567932/s/da616b9dfcc072e7.jpg\" width=\"60\" />秋葉原の主要パーツショップ店員に聞いたオススメパーツ構成を紹介。コスト重視の激安から、最新ゲームをヌルヌル表示でプレイできるゲーミング構成まで、さまざまなPC構成をお届けしよう。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
+      "title": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+      "summary": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？　阿部淳副社長にインタビューした。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
       "lang": "ja",
-      "published": "2026-12-26T01:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/20/4567932/s/da616b9dfcc072e7.jpg"
+      "published": "2026-12-26T23:00:00",
+      "image_url": "https://image.itmedia.co.jp/business/articles/2612/27/cover_news010.jpg",
+      "body_ja": "2026年に注目を集めたテーマの一つが「フィジカルAI」です。ITmedia ビジネスオンラインは、年初に大手IT企業のトップを取材し、フィジカルAIを巡る展望やビジネス戦略を聞いていました。約1年前、社長が語った見通しとは。インタビュー記事を再掲して紹介します。※記事の初出は1月16日、文中の記述は掲載当時のまま。\n生成AIの熱狂を経て「フィジカルAI」が話題となった2026年。年初に実施した本特集では、日立製作所、NEC、富士通の経営陣に、実社会の「現場」や「身体性」に潜む日本の勝機を聞きました。\nインフラ制御の日立、生体認証のNEC、そして空間認識の富士通。各社が持つフィジカルなアセットとAIを融合させ、米巨大テック企業にはまねできない「日本流」の勝ち筋をどう描いたのでしょうか。年末のいま、3人のリーダーが語った社会実装へのロードマップを振り返ります。\n※本記事は2026年1月に公開した内容の再掲です。\n2030年に「フィジカルAI」市場は20兆円市場へ──。生成AIの次に覇権を握"
     },
     {
-      "title": "Googleフォトは使いにくい──ありがたいけどね。",
-      "url": "https://ascii.jp/elem/000/004/464/4464599/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/25/4571219/s/45670c4600c8c00d.png\" width=\"60\" />Googleフォトの写真、使いたいのに扱いにくいところがある――そんな不満から生まれたChrome拡張「HG3トレイ」。写真や動画の一コマを“仕事の机”のように並べ、X、note、Facebookへ自在に渡せる新しい写真の作業場を紹介します。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
+      "title": "今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+      "summary": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
       "lang": "ja",
-      "published": "2026-12-26T00:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/25/4571219/s/45670c4600c8c00d.png"
+      "published": "2026-12-26T23:00:00",
+      "image_url": "https://image.itmedia.co.jp/business/articles/2612/27/cover_news008.jpg",
+      "body_ja": "2026年、半導体メモリ大手のキオクシアホールディングス（以下、キオクシア）が大きな注目を集めた。時価総額が一時60兆円を突破し、トヨタ自動車を抜いて国内首位に浮上したタイミングもあった。2026年の「新語・流行語大賞」にノミネートされるなど、存在感を放っている。\n同社は、東芝のメモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。ITmedia ビジネスオンラインは、四半期決算や技術説明会などで、キオクシアのビジネス戦略を取材してきた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。\n解説記事\nキオクシアが急成長を遂げられた理由や、半導体メモリの需要が増加しているワケなど、キオクシアを理解するための基礎ポイントを解説している。\n注目を集める半導体メモリ大手のキオクシア。同社はなぜAI需要を取り込めたのか。いま押さえたい基礎知識を解説する。\n＞記事本文はこちら\n『会社四季報』で「爆益」と書かれているキオクシア。IT記者が『会社四季報』"
     },
     {
-      "title": "もうバッテリー交換もできない iPhone XS Maxと6s Plus、アップルの正規修理が終了",
-      "url": "https://ascii.jp/elem/000/004/464/4464586/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/25/4571201/s/e71e21448590f12a.jpg\" width=\"60\" />AppleがiPhone XS MaxとiPhone 6s Plusをオブソリート製品に追加。バッテリー交換や画面修理などの正規修理が終了した。中古で購入する際は、電池の状態と、販売店の保証を確認したい。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
+      "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」　NVIDIAと挑む“脳”の開発",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+      "summary": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
+      "source": "ITmedia AI+",
+      "icon": "🇯🇵",
       "lang": "ja",
-      "published": "2026-12-26T00:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/25/4571201/s/e71e21448590f12a.jpg"
+      "published": "2026-12-26T23:00:00",
+      "image_url": "https://image.itmedia.co.jp/business/articles/2612/27/cover_news009.jpg",
+      "body_ja": "2026年に注目を集めたテーマの一つが「フィジカルAI」です。ITmedia ビジネスオンラインは、年初に大手IT企業のトップを取材し、フィジカルAIを巡る展望やビジネス戦略を聞いていました。約1年前、社長が語った見通しとは。インタビュー記事を再掲して紹介します。※記事の初出は1月13日、文中の記述は掲載当時のまま。\n生成AIの熱狂を経て「フィジカルAI」が話題となった2026年。年初に実施した本特集では、日立製作所、NEC、富士通の経営陣に、実社会の「現場」や「身体性」に潜む日本の勝機を聞きました。\nインフラ制御の日立、生体認証のNEC、そして空間認識の富士通。各社が持つフィジカルなアセットとAIを融合させ、米巨大テック企業にはまねできない「日本流」の勝ち筋をどう描いたのでしょうか。年末のいま、3人のリーダーが語った社会実装へのロードマップを振り返ります。\n※本記事は2026年1月に公開した内容の再掲です。\n2026年の幕開けとともに、AIの潮流はデジタル空間から現実世界へ──。ついに"
     },
     {
-      "title": "チキン12個入りで1200円！ 今年最後の「とりの日」は3日間【本日から】",
-      "url": "https://ascii.jp/elem/000/004/464/4464511/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/25/4571137/s/3012d07e842c60c4.jpg\" width=\"60\" />bb.q CHICKENは12月26日～28日の3日間、「とりの日」を特別開催。人気チキン3種類とディップソース2種類が入った「トリオボックス」を1200円で販売します。</p><br clear=\"left\" />",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-26T21:30:32",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "source": "TechCrunch AI",
+      "icon": "🤖",
+      "lang": "en",
+      "published": "2026-12-26T18:25:12",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859"
+    },
+    {
+      "title": "パソコンショップSEVENの年末セール、RTX 5080搭載ゲーミングPCが特価",
+      "url": "https://ascii.jp/elem/000/004/463/4463987/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/24/4570194/s/a95bd61c4108408f.png\" width=\"60\" />パソコンショップSEVENは、12月27日に24時間限定セールを開催する。Ryzen 9 9900XとGeForce RTX 5080を搭載した「ZEFT R62N」が10万円引きの88万9800円（税抜）に。ゲーミングPCやデスクトップPCなど全10商品を特価で販売する。</p><br clear=\"left\" />",
       "source": "ASCII AI",
       "icon": "📡",
       "lang": "ja",
-      "published": "2026-12-25T23:30:00",
-      "image_url": "https://ascii.jp/img/2026/12/25/4571137/s/3012d07e842c60c4.jpg"
+      "published": "2026-12-26T15:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/24/4570194/s/a95bd61c4108408f.png"
+    },
+    {
+      "title": "いよいよ始まった「グラブルフェス2026」！注目の展示内容を一部紹介",
+      "url": "https://ascii.jp/elem/000/004/464/4464672/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/26/4571711/s/7a926fe6d5ad385a.jpg\" width=\"60\" />CygamesがiOS／Android／AndApp／ブラウザ（Mobage／GREE／DMM／Yahoo! JAPAN）でサービス中の『グランブルーファンタジー』のイベント「グラブルフェス2026」が2026年12月26日と27日の2日間に渡って開催。その会場の模様をお届け！</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-26T13:35:00",
+      "image_url": "https://ascii.jp/img/2026/12/26/4571711/s/7a926fe6d5ad385a.jpg"
+    },
+    {
+      "title": "ワイヤレス全盛のいま、あえて有線！ Boseの「充電いらず」USB-C接続ノイキャンイヤホンが売れている",
+      "url": "https://ascii.jp/elem/000/004/464/4464142/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/24/4570327/s/d319f5c302d65e69.jpg\" width=\"60\" />ボーズの有線イヤホン「Bose Noise Cancelling Wired Earbuds」がAmazonで割引対象。参考価格16,500円から9％オフの15,000円で販売中。USB-C接続で充電不要ながら、ノイズキャンセリング機能を搭載する。過去1か月で1000点以上購入されており、イヤホンの充電を面倒に感じている人にもおすすめだ。</p><br clear=\"",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-26T12:30:00",
+      "image_url": "https://ascii.jp/img/2026/12/24/4570327/s/d319f5c302d65e69.jpg"
+    },
+    {
+      "title": "Core i7搭載の14型ノートPCが3万円オフ！ 16：10液晶で仕事も画像編集も快適に",
+      "url": "https://ascii.jp/elem/000/004/464/4464438/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/25/4571023/s/00b0cae5fb21c9e4.jpg\" width=\"60\" />マウスコンピューターの14型ノートPC「mouse B4-I7U01SR-A」が冬の大感謝セールで3万円オフ。Core i7や16GBメモリーを搭載し、20万6800円から販売中です。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-26T11:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/25/4571023/s/00b0cae5fb21c9e4.jpg"
+    },
+    {
+      "title": "ゲーミングPCを買うなら、所有欲を満たしてくれるデザインにもこだわろう！",
+      "url": "https://ascii.jp/elem/000/004/462/4462994/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/22/4568975/s/ee507e353239aa33.png\" width=\"60\" />せっかくゲーミングPCを購入するなら、性能はもちろん、所有欲を満たしてくれるようなデザインにもこだわりたいところ。デスク周りの雰囲気をガラリと変えてくれそうな1台を紹介しよう。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-26T11:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/22/4568975/s/ee507e353239aa33.png"
+    },
+    {
+      "title": "アイドルの本音が知りたいなら必見！ 「石田萌依の萌えドル放送局！ vol.3」開催",
+      "url": "https://ascii.jp/elem/000/004/462/4462975/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/22/4568901/s/28bdc182e2ad23ef.jpg\" width=\"60\" />ソフマップAKIBA アミューズメント館のトークショー「石田萌依の萌えドル放送局！ vol.3」が12月17日に開催され、石田萌依さん、神楽らん。さん、胡桃めるさん、小枝夢萌さん、さぁやちゃん、桜羽のえるさん、篠原ののかさんの7人が登場した。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-26T10:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/22/4568901/s/28bdc182e2ad23ef.jpg"
+    },
+    {
+      "title": "ORICO、MagSafe対応磁気カードリーダーを発表--SD/TF 3.0デュアル同時読み取り最大104MB/s・ProRes動画直接保存・100W PD充電・幅広い互換性で創作効率を強力サポート",
+      "url": "https://ascii.jp/elem/000/004/464/4464684/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg\" width=\"60\" />ORICO、MagSafe対応磁気カードリーダーを発表--SD/TF 3.0デュアル同時読み取り最大104MB/s・ProRes動画直接保存・100W PD充電・幅広い互換性で創作効率を強力サポート</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-26T09:12:39",
+      "image_url": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "日本コロムビアグループ、魔暦28（2026）年12月17日（木）配信シングル聖飢魔II『押忍-Os-』の全編生成AI活用MVを制作",
+      "url": "https://ascii.jp/elem/000/004/464/4464685/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg\" width=\"60\" />日本コロムビアグループ、魔暦28（2026）年12月17日（木）配信シングル聖飢魔II『押忍-Os-』の全編生成AI活用MVを制作</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-26T09:00:00",
+      "image_url": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "「ソーサリアン」生誕40周年記念！「ソーサリアン・ザ・ボードゲーム」が2027年1月に発売決定！",
+      "url": "https://ascii.jp/elem/000/004/464/4464674/?rss",
+      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/26/4571727/s/586aed18c92ea87e.jpg\" width=\"60\" />2026年12月26日、日本ファルコムは、アクションRPG『ソーサリアン』が2027年で生誕40周年を迎えることを記念し、対戦型ボードゲーム「ソーサリアン・ザ・ボードゲーム」を2027年1月に発売すると発表。価格は7040円となる。</p><br clear=\"left\" />",
+      "source": "ASCII AI",
+      "icon": "📡",
+      "lang": "ja",
+      "published": "2026-12-26T09:00:00",
+      "image_url": "https://ascii.jp/img/2026/12/26/4571727/s/586aed18c92ea87e.jpg"
     },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -91,46 +195,6 @@
       "published": "2026-12-25T22:00:00",
       "image_url": "https://image.itmedia.co.jp/business/articles/2612/26/cover_news007.jpg",
       "body_ja": "2026年に注目を集めたテーマの一つが「フィジカルAI」です。ITmedia ビジネスオンラインは、年初に大手IT企業のトップを取材し、フィジカルAIを巡る展望やビジネス戦略を聞いていました。約1年前、社長が語った見通しとは。インタビュー記事を再掲して紹介します。※記事の初出は1月9日、文中の記述は掲載当時のまま。\n生成AIの熱狂を経て「フィジカルAI」が話題となった2026年。年初に実施した本特集では、日立製作所、NEC、富士通の経営陣に、実社会の「現場」や「身体性」に潜む日本の勝機を聞きました。\nインフラ制御の日立、生体認証のNEC、そして空間認識の富士通。各社が持つフィジカルなアセットとAIを融合させ、米巨大テック企業にはまねできない「日本流」の勝ち筋をどう描いたのでしょうか。年末のいま、3人のリーダーが語った社会実装へのロードマップを振り返ります。\n※本記事は2026年1月に公開した内容の再掲です。\n2026年の幕が開けた――。AIがデジタル空間を飛び出し、実社会そのものを変革す"
-    },
-    {
-      "title": "ホンダ、米国で売るEVがなくなる？ GMとの27年の提携に幕",
-      "url": "https://ascii.jp/elem/000/004/464/4464584/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/25/4571198/s/09cf246590e303ff.jpg\" width=\"60\" />ホンダと米GMが約27年にわたる提携に幕を下ろす。米国で2025年に約3万9000台を販売したEV「プロローグ」は12月末で生産を終了。燃料電池システムの共同生産も終え、ホンダは独自開発に切り替える。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-25T22:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/25/4571198/s/09cf246590e303ff.jpg"
-    },
-    {
-      "title": "16型にRTX 5060！レノボ「Legion 7i Gen 10」は遊びも仕事も本気でいける1台",
-      "url": "https://ascii.jp/elem/000/004/464/4464153/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/24/4570384/s/0bf921ed8ed451e0.png\" width=\"60\" />ゲームも重い作業も、妥協せずに楽しみたい。そんな人にピッタリなのが、レノボの「Legion 7i Gen 10」だ。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-25T22:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/24/4570384/s/0bf921ed8ed451e0.png"
-    },
-    {
-      "title": "Core Ultra 7＆RTX 5080搭載PCが9万円引き！ パソコンショップSEVEN限定セール",
-      "url": "https://ascii.jp/elem/000/004/463/4463606/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/23/4569735/s/d48d4390b6f64b1f.png\" width=\"60\" />パソコンショップSEVENは、12月26日に24時間限定セールを開催する。ゲーミングPCやデスクトップPCなど全10商品が最大9万円オフ。Core Ultra 7 265KFとGeForce RTX 5080を搭載した「ZEFT Z55HS」は74万9800円（税抜）で販売する。対象商品はすべて送料無料。</p><br clear=\"left\" />",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-25T15:00:00",
-      "image_url": "https://ascii.jp/img/2026/12/23/4569735/s/d48d4390b6f64b1f.png"
-    },
-    {
-      "title": "27型の液晶一体型PCが11万7000円！ Ryzen 5・メモリ16GB搭載のレノボ製モデル",
-      "url": "https://ascii.jp/elem/000/004/464/4464223/?rss",
-      "summary": "<p><img align=\"left\" height=\"60\" src=\"https://ascii.jp/img/2026/12/25/4570707/s/31ff5748da0bcc9c.jpg\" width=\"60\" />レノボの液晶一体型PC「IdeaCentre AIO 27ARR9」がAmazonのタイムセール対象。過去価格189,800円から38％オフの117,000円で販売中。27型の非光沢IPS液晶にRyzen 5、メモリ16GB、SSD 512GBを搭載し、HARMANスピーカーや500万画素カメラも内蔵する。HDMI入力端子まで備え、キーボードとマウスも付属。</p><",
-      "source": "ASCII AI",
-      "icon": "📡",
-      "lang": "ja",
-      "published": "2026-12-25T13:30:00",
-      "image_url": "https://ascii.jp/img/2026/12/25/4570707/s/31ff5748da0bcc9c.jpg"
     },
     {
       "title": "Tiny trackers are unlocking the lives of insects",
@@ -186,39 +250,6 @@
       "body_ja": "AIの活用で生まれた余力の振り向け先を尋ねた調査では、「既存業務の品質向上・高度化」が最多でした。余力が担当業務の中で使われていくと、企業には何が起きるのでしょうか。余力を経営資源として配分する考え方を筆者が提言します。\nこれまでどの時代でも、時代に適応した者だけが生き残ってきました。\nテクノロジーの急速な進化、経済見通しの不透明さ、地政学リスクの顕在化、そして前例なき気候変動――。これまでの経験や常識が通用しにくいこの時代は、まさに「新しい乱世」と言えるでしょう。\n今、企業に求められているのは、混迷の中を生き抜いていくために必要な次の一手を見極める力です。そのための羅針盤となるのが、経営とビジネスを根本から変革しうるエンタープライズITなのです。\n本連載では、アイ・ティ・アールの入谷光浩氏（取締役/プリンシパル・アナリスト）がエンタープライズITにまつわるテーマについて、その背景を深掘りしつつ全体像を分かりやすく解説します。「新しい乱世」を生き抜くためのITの羅針盤を、入谷氏とともに探"
     },
     {
-      "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
-      "summary": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-25T00:10:01",
-      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/25/2000004385/10015924/2048",
-      "body_ja": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか（1/2 ページ）\n米Microsoftが「Copilot+ PC」というブランドを2024年に立ち上げてから早2年。AI PCの中でもAI処理性能が高いことをうたうが、生成AI全盛期の現代において「AI処理」と聞いて人々が真っ先に思い浮かべるのは「ChatGPTのようなLLMを実行できるのか」ということだ。\nしかし、実際にCopilot+ PCで実験してみると、LLMはまるで思ったように動かない。スピードが出ないのだ。Copilot+ PCの適合要件の一つは「40TOPS以上のNPU」。要は「1秒間に40×1000ギガ回の演算が可能」ということだから、例えば4B（ビリオン）＝4ギガパラメータ程度のLLMなら1秒間に1万単語（トークン）くらい生成できるのでは──こんな皮算用をしてしまうと痛い目を見ることとなる。\nCopilot+ PC、AIミニスパコン「DGX Spark」、その他米NVIDIAや米AMDのGPUを複数台使ってL"
-    },
-    {
-      "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
-      "summary": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-24T23:30:00",
-      "image_url": "https://image.itmedia.co.jp/mn/articles/2612/25/cover_news051.jpg",
-      "body_ja": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。\nベルギーの半導体研究開発機関であるimecは2026年11月16日、東京都港区で記者会見を開き、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が登壇した。CEO就任後、日本での初会見となった今回は、AI（人工知能）時代に不可欠な「フルスタック開発」への戦略転換を打ち出すとともに、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。約15人の研究者体制で次世代の光インターコネクト技術を開発し、最先端半導体の国産化を目指すRapidusとも連携を深める方針だ。\nヴァンデナメーレ氏は、現在の半導体業界をAIによる革命期と位置付ける。「imecは42年間にわたりコンピュートのスケーリングに取り組んできたが、今よ"
-    },
-    {
-      "title": "7割超「むしろ生成AIで成果物の品質が向上」　最も使った開発／運用工程は？　点検のポイントは？",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html",
-      "summary": "Ninja Codeがエンジニアの生成AI利用に関する調査結果を公表。仕事で生成AIを使った94人のうち、指示や確認・修正を含む実作業時間が減った人は61.7％で、成果物の品質向上を感じた人は74.5％だった。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-24T23:00:00",
-      "image_url": "https://image.itmedia.co.jp/ait/articles/2612/15/cover_news090.jpg",
-      "body_ja": "Ninja Codeがエンジニアの生成AI利用に関する調査結果を公表。仕事で生成AIを使った94人のうち、指示や確認・修正を含む実作業時間が減った人は61.7％で、成果物の品質向上を感じた人は74.5％だった。\nラグザスは2026年11月30日、同社が提供する生成AI・プログラミングのオンラインスクール「Ninja Code」がまとめた「生成AIの利用作業と実作業時間・成果物の品質に関する調査」の結果を公表した。同調査では、AIの出力の速さにとどまらず、指示やレビュー、テスト、修正までを含めた実作業時間と、成果物の品質を確認している。\n同調査は2026年11月20日、インターネットで実施された。対象は事前調査でエンジニアに該当した100人で、本調査で「現在はエンジニアの仕事を担当していない」と答えた9人も含む。なお、時間と品質に関する設問の回答については、直近4週間に仕事で生成AIを使わなかった6人を除いた94人分の結果を集計した。\n94人には、AIを最もよく使った作業1つについて、AI"
-    },
-    {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
@@ -227,17 +258,6 @@
       "lang": "en",
       "published": "2026-12-24T22:32:42",
       "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860"
-    },
-    {
-      "title": "Claude APIの「課金トリック」　同じ単価なのに“請求4倍”のカラクリ：911th Lap",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
-      "summary": "ClaudeのAPIは、同じ料金設定なら、どのモデルを使ってもコストに大差はないはず……と思われるが、実際には4倍もの差がつくことがあるという。あるソフトウェアエンジニアは、そのカラクリを探ろうと自腹で検証してみた。",
-      "source": "ITmedia AI+",
-      "icon": "🇯🇵",
-      "lang": "ja",
-      "published": "2026-12-24T22:00:00",
-      "image_url": "https://kn.itmedia.co.jp/kn/article/ogp/2612/25/2000004372/10006894/2048",
-      "body_ja": "Claude APIの「課金トリック」 同じ単価なのに“請求4倍”のカラクリ：911th Lap\nClaudeのAPIは、同じ料金設定なら、どのモデルを使ってもコストに大差はないはず……と思われるが、実際には4倍もの差がつくことがあるという。あるソフトウェアエンジニアは、そのカラクリを探ろうと自腹で検証してみた。\n生成AIのAPIを選ぶとき、料金表のどこを見るだろうか。100万トークン当たりの入出力料金を見比べて、安いモデルを選ぶ。そんな人も多いはずだ。確かに、トークン単価はAIモデルの利用コストを考える上で重要な目安になる。\nだが、それだけで本当にお得なAIモデルを選べるのだろうか。トークン単価が同じでも、タスクを処理するためのコストには4倍以上の差がつくこともある。こうした課金のカラクリを明らかにしようと、あるソフトウェアエンジニアがAIモデルの性能と利用コストを自腹で検証した。\n米国のソフトウェアエンジニア、ルーカス・シュワブ氏は、自身のブログで「Don't Pay Claude"
     },
     {
       "title": "AIエージェントで文書管理はどう変わる？できることや事例、導入手順を解説",
@@ -376,26 +396,6 @@
       "published": "2026-12-23T10:00:00"
     },
     {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-22T21:13:30",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000"
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "source": "TechCrunch AI",
-      "icon": "🤖",
-      "lang": "en",
-      "published": "2026-12-22T20:43:51",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675"
-    },
-    {
       "title": "The Download: The year’s worst tech and biology’s AI reckoning",
       "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; ",
@@ -511,6 +511,6 @@
       "body_ja": "「エージェンティックAI」という言葉を見かけるものの、AIエージェントと何が違うのか説明できない。本記事では、エージェンティックAIの意味とAIエージェントとの違いを、2026年12月時点の情報をもとに解説します。\nエージェンティックAIとは、人が設定した目標に向けて、AIが自ら計画を立てて行動する仕組みです。展示会やベンダーの資料で目にする機会が増え、AIエージェントとの使い分けに迷っている担当者も多いでしょう。\n言葉の違いを曖昧にしたまま検討を進めると、ベンダーの提案を正しく比較できません。チャットボットに名前を付け替えただけの製品を、高額で導入してしまうおそれもあります。\n本記事では、ガートナーとAWSの定義をもとにエージェンティックAIの位置づけを整理し、ChatGPTの「Work」を例に実際の動きを紹介します。\n読み終えるころには、エージェンティックAIを自分の言葉で説明し、自社で検討すべきかを判断できる状態になっているはずです。\nエージェンティックAIとは目標に向けて自ら動く"
     }
   ],
-  "last_updated": "2026-12-26T11:00:22.878244+09:00",
+  "last_updated": "2026-12-27T10:09:34.833467+09:00",
   "count": 50
 }
